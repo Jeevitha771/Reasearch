@@ -1,5 +1,15 @@
 # FOQFL handoff
 
+## Current deliverable · Phase 21C5
+
+The final corrected manuscript is `results/phase21c5-manuscript/paper.pdf`
+and its rebuild package is
+`results/archives/foqfl-phase21c5-reproducible.zip`. See
+`docs/phases/21C5.md` for the verified review decisions and checks.
+The nine-page PDF was reviewed, the manifest and ZIP verified, and a clean
+source rebuild succeeded. All 280 tests passed with the synthetic WDBC
+guard. Earlier versions remain preserved. Author metadata is pending.
+
 ## Current deliverable · Phase 21C4
 
 The corrected manuscript is `results/phase21c4-manuscript/paper.pdf` and
