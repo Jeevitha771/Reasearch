@@ -1,5 +1,9 @@
 # Evidence and limitations
 
+For the completed Phase 20–21C1 work, see [CURRENT.md](CURRENT.md) and
+the corresponding [phase records](phases/). The Phase 19 evidence below is
+retained for historical context.
+
 ## Phase 19
 
 The fixed-state study used 30 checkpoints from ten Matched Uniform training seeds, three checkpoint positions, ten repeats, five methods and five budgets. It used training and development proxy rows only. No locked holdout scoring occurred. The manifest and compressed state ledgers are under results/phase19-sweep/. Independent verification reconstructed 7,500 rounds and 57,000,000 shots. The 960,000 discarded shots are included in that total. Offline exact diagnostics used 1,530 settings. A failed preflight consumed an additional 1,900,000 shots and 51 settings without a usable state file and is recorded separately.

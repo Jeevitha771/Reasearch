@@ -1,6 +1,23 @@
 # FOQFL handoff
 
-Project C:\CITY\Research\FOQFL on Windows x64. Completed phases 00–19. Phase 19 is DONE. The new fixed-state WDBC budget sweep is under results/phase19-sweep/ and the revised manuscript is results/phase19-manuscript/preview.pdf. Phase 17 is the final phase in the read-only kit. Phase 14 used the synthetic CTG fallback.
+Phase 21C1 is complete. The current manuscript is
+results/phase21c1-manuscript/paper.pdf and the canonical reproducible package is
+results/archives/foqfl-phase21c1-reproducible.zip. See docs/phases/21C1.md for
+the hash audit, clean rebuild and test results. Phase 21B2 and 21C previews
+remain preserved. The earlier results/phase21c1-manuscript.zip lacks the
+generator and archived inputs and is retained as historical evidence.
+
+No new training, sampling or locked-holdout access was performed for the
+manuscript repairs. Keep the WDBC holdout locked. The remaining submission
+issues are author/venue metadata, unresolved DAQFL full-text details and the
+scientific limitations documented in Phase 21C1. Await explicit instructions.
+
+## Previous handoff
+
+
+Project C:\CITY\Research\FOQFL on Windows x64. Completed phases 00–19, **20A1–20A4**, **20B–20E**, **21A**, **21B1**, **21B2**, and **21C (Final Manuscript Corrections)**. Latest revised IEEE manuscript is `results/phase21c-manuscript/paper.pdf` (**7 pages**, `324,550` bytes, Tectonic `0.17.0` offline `--only-cached` build, 0 overfull boxes, 0 undefined citations/refs, all 7 pages visually inspected). Fixed reference author metadata (`coyle2026quiver`, `nguyen2025qflsurvey`, `wdbc1995`), replaced internal phase/code labels with publication prose, shortened abstract, added Table I related-work comparison, and enlarged figure labels (`0` new shots, `0` training, `0` test calls). See docs/phases/21C.md. Prior previews `results/phase21b2-manuscript/paper.pdf` (`313,284` bytes) and `results/phase19-manuscript/preview.pdf` (`507,050` bytes) remain unmodified. Phase 17 is the final phase in the read-only kit. Phase 14 used the synthetic CTG fallback.
+
+Phase 21B1 quantified the cost of certification offline (`0` new shots, `0` test calls): at `m=8` pilot shots (`delta_cell=0.05/48`), **100% of cells (`300/300` blocks)** hit `var_hi=1.0` (mean variance CI width `0.925`). Decomposing conditional MSE gaps shows a clean crossover: **measurement overhead dominates at 1k–2k** (`98.7%–92.6%` vs. `static_weighted`; `78.5%–46.8%` vs. `practical_reg_trace`), while **allocation/guard conservatism dominates at 10k–20k** (`70.1%–84.3%` vs. `static_weighted`; `93.8%–97.1%` vs. `practical_reg_trace`, with plug-in vs. Laplace residual confounding noted). Verified primary arXiv metadata for `arXiv:2508.15998` and `arXiv:2606.09734`. Awaiting explicit instruction for next phase.
 
 Use PowerShell and C:\CITY\Research\FOQFL\.venv\Scripts\python.exe (CPython 3.12.16). Preserve uv.lock, prior results and the read-only kit. Keep the frozen WDBC holdout locked against retuning.
 

@@ -1,0 +1,87 @@
+\relax 
+\citation{chen2021}
+\citation{wireless2026}
+\citation{nguyen2025qflsurvey}
+\citation{qu2025}
+\citation{qu2025}
+\citation{kubler2020}
+\citation{gu2021}
+\citation{moussa2023}
+\citation{coyle2026quiver}
+\citation{nguyen2025qflsurvey}
+\citation{coyle2026quiver}
+\citation{ren2018}
+\citation{sagawa2020}
+\citation{kubler2020}
+\citation{gu2021}
+\citation{moussa2023}
+\citation{coyle2026quiver}
+\citation{wireless2026}
+\citation{qu2025}
+\citation{ren2018}
+\citation{sagawa2020}
+\citation{wdbc1995}
+\citation{schuld2019}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction and Related Work}{1}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces Positioning Against Verified Primary Precedents.}}{1}{}\protected@file@percent }
+\newlabel{tab:relwork}{{I}{1}}
+\citation{clopper1934}
+\citation{bertsimas2004}
+\@writefile{toc}{\contentsline {section}{\numberline {II}Estimator, Covariance, and Conditional Guard}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-A}}Fixed Objective and Parameter-Shift Gradient}{2}{}\protected@file@percent }
+\newlabel{eq:grad}{{1}{2}}
+\newlabel{eq:cov}{{2}{2}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-B}}Clopper--Pearson Box and Robust Guard}{2}{}\protected@file@percent }
+\newlabel{eq:guard}{{3}{2}}
+\@writefile{toc}{\contentsline {section}{\numberline {III}Baseline Allocation Rules}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Trace Failure Diagnosis and Laplace Smoothing}{2}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Federated WDBC simulation pipeline. Separate measurement streams drive training-forward, development-proxy, pilot, and fresh production draws, with every requested shot (including discarded matched-overhead shots) charged to the round ledger.}}{3}{}\protected@file@percent }
+\newlabel{fig:arch}{{1}{3}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Four-qubit PennyLane ansatz with four feature-encoding angles, two layers of independent $R_Y$ rotations ($J=8$ trainable angles), an ordered CNOT ring, and Z-basis readout on wire\nobreakspace  {}3.}}{3}{}\protected@file@percent }
+\newlabel{fig:circuit}{{2}{3}}
+\citation{qu2025}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Paired fixed-state five-budget WDBC sweep (10 seeds $\times $ 3 checkpoints $\times $ 10 repeats $=300$ rounds/budget; $\alpha =0.1$). (a) All-in summed gradient MSE on log--log axes. Naive plug-in trace hits a budget-invariant floor (0.0223) from pilot-zero collapses at $s=2$, eliminated by Laplace smoothing. (b) Paired conditional MSE differences (Guarded minus baseline) with 95\% pointwise seed-block bootstrap CIs.}}{4}{}\protected@file@percent }
+\newlabel{fig:mse}{{3}{4}}
+\@writefile{toc}{\contentsline {section}{\numberline {V}Five-Budget Comparison and Certification Cost}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VI}End-to-End Training and DAQFL-Inspired Proxies}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VII}Robustness Under Non-IID Skew and Noise}{4}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Fixed-State Five-Budget Paired Evaluation (300 Rounds/Budget, All-In Shots). Bold Marks Best Mean MSE per Budget.}}{5}{}\protected@file@percent }
+\newlabel{tab:fixed}{{II}{5}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Offline certification cost audit (zero new shots). (a) Exact decomposition of conditional MSE gaps into overhead vs.\ allocation/guard conservatism (*note: Guarded vs.\ practical regularized trace at matched production budget is confounded with plug-in vs.\ Laplace weights). (b) Clopper--Pearson Pauli variance intervals at $m=8$, $\delta _{\mathrm  {cell}}=0.05/48$: every count $k\in \{0,\ldots  ,8\}$ contains $q=0.5$, saturating $\mathrm  {var}_{\mathrm  {hi}}=1.0$ across 100\% of cells.}}{5}{}\protected@file@percent }
+\newlabel{fig:cost}{{4}{5}}
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Exact Conditional MSE Gap Decomposition.}}{5}{}\protected@file@percent }
+\newlabel{tab:decomp}{{III}{5}}
+\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces End-to-End Training Validation Results (10 Seeds $\times $ 30 Updates; Zero Locked Test Access).}}{5}{}\protected@file@percent }
+\newlabel{tab:e2e}{{IV}{5}}
+\@writefile{toc}{\contentsline {section}{\numberline {VIII}Statistical Audit, Limitations, and Claim Matrix}{5}{}\protected@file@percent }
+\citation{wdbc1995}
+\citation{qu2025}
+\citation{nguyen2025qflsurvey}
+\citation{coyle2026quiver}
+\citation{maurer2009}
+\bibstyle{IEEEtran}
+\bibdata{generated/references}
+\bibcite{chen2021}{1}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces (a) End-to-end validation AP at 5k and 10k shots/round alongside 5k DAQFL-inspired proxies (highlighting the $1/K$ effective-learning-rate drop). (b) Mean directional variance across six robustness regimes (5k shots/round, 5 paired seeds $\times $ 20 updates).}}{6}{}\protected@file@percent }
+\newlabel{fig:e2e}{{5}{6}}
+\@writefile{lot}{\contentsline {table}{\numberline {V}{\ignorespaces Pooled Formal Certificate Audit Across All Guarded Runs.}}{6}{}\protected@file@percent }
+\newlabel{tab:cert}{{V}{6}}
+\@writefile{lot}{\contentsline {table}{\numberline {VI}{\ignorespaces Claim-to-Evidence Summary.}}{6}{}\protected@file@percent }
+\newlabel{tab:claims}{{VI}{6}}
+\@writefile{toc}{\contentsline {section}{\numberline {IX}Design Recommendations and Reproducibility}{6}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{References}{6}{}\protected@file@percent }
+\bibcite{wireless2026}{2}
+\bibcite{nguyen2025qflsurvey}{3}
+\bibcite{qu2025}{4}
+\bibcite{kubler2020}{5}
+\bibcite{gu2021}{6}
+\bibcite{moussa2023}{7}
+\bibcite{coyle2026quiver}{8}
+\bibcite{ren2018}{9}
+\bibcite{sagawa2020}{10}
+\bibcite{wdbc1995}{11}
+\bibcite{schuld2019}{12}
+\bibcite{clopper1934}{13}
+\bibcite{bertsimas2004}{14}
+\bibcite{maurer2009}{15}
+\gdef \@abspage@last{7}

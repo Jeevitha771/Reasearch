@@ -1,0 +1,153 @@
+{
+  "phase": "21C",
+  "title": "Final revised IEEE manuscript corrections",
+  "output_dir": "results/phase21c-manuscript",
+  "new_training": false,
+  "new_sampled_shots": 0,
+  "locked_test_access": false,
+  "prior_manuscripts_preserved": true,
+  "inputs": {
+    "p20a4_primary": {
+      "path": "results/phase20a4-paired-eval/primary-methods.csv",
+      "sha256": "b3aae26fc68476a5aa8d71b63f0321d8232624a3765d12b62086c6f1e01e7d77"
+    },
+    "p20a4_paired": {
+      "path": "results/phase20a4-paired-eval/paired-contrasts.csv",
+      "sha256": "e9ec1e87dcb519ea44c4746c9433bb3b482dab65a4da46c5548f76c1fac8b790"
+    },
+    "p20a4_prot": {
+      "path": "results/phase20a4-paired-eval/protection-and-guarantees.csv",
+      "sha256": "8e21c16b49ba53010fdf43e64d45f81fce0753ae03e88201129f59fb2591ba9e"
+    },
+    "p19_methods": {
+      "path": "results/phase19-manuscript/sweep-methods.csv",
+      "sha256": "07fda6f4ec9f77014d14a702ff64d27278c4b1acd9c9956b1d7e7848c5e018ec"
+    },
+    "p20a1_summary": {
+      "path": "results/phase20a1-trace-diagnosis/summary.json",
+      "sha256": "73571fa922863ace7b4b74e90597871e6af75b84c7672f900883defc39fdf712"
+    },
+    "p20b_methods": {
+      "path": "results/phase20b-training/methods.csv",
+      "sha256": "d9ab17ea1df907fee24af4a41141c1072bfa545f15cf54ed08047b70b8caa4ec"
+    },
+    "p20b_paired": {
+      "path": "results/phase20b-training/paired.csv",
+      "sha256": "3738a7abe9081a2404b5ea4e140bc5f570347707e7d1bf23cf6f1997dedf0329"
+    },
+    "p20c_methods": {
+      "path": "results/phase20c-daqfl/methods.csv",
+      "sha256": "2a4fc7090d57792c9c9399ae29702c255148ca64d7ed6682d94a799bd02f308a"
+    },
+    "p20c_paired": {
+      "path": "results/phase20c-daqfl/paired.csv",
+      "sha256": "50edaf7ef287a46efbb0df3534461b74f7216b835cd30c0cfad27fea9f373467"
+    },
+    "p20d_methods": {
+      "path": "results/phase20d-robustness/methods.csv",
+      "sha256": "8f487be191e9f123916d79cdd25112b4a2238a62e636475a357b106cac6eb106"
+    },
+    "p20e_mult": {
+      "path": "results/phase20e-stats-audit/multiplicity-audit.csv",
+      "sha256": "6d0070fdba7ed7bf3986f2a2b74ffef67c5f6bfffccf8e5775375929629de215"
+    },
+    "p20e_cert": {
+      "path": "results/phase20e-stats-audit/certificate-audit.csv",
+      "sha256": "fba63767a39747495f9979fa4a3631385f19cc72dfa00f3a908eae370ccd5212"
+    },
+    "p20e_claims": {
+      "path": "results/phase20e-stats-audit/claim-to-evidence.csv",
+      "sha256": "db90ffbe9386d13f4d9bf7daee2699db204599a89c292aee8748a9d69a5aa0a9"
+    },
+    "p21b1_overhead": {
+      "path": "results/phase21b1-cert-cost-audit/overhead-quantification.csv",
+      "sha256": "caf282b92093e2fb9b98369d38aec69b04cfd1eebe1b1e82e77844f33480a619"
+    },
+    "p21b1_binding": {
+      "path": "results/phase21b1-cert-cost-audit/constraint-binding.csv",
+      "sha256": "c9d6a36bc8188504b89c82f9f015ae5aec3addc3d1ab8567fa9516206cc04553"
+    },
+    "p21b1_ci": {
+      "path": "results/phase21b1-cert-cost-audit/ci-widths-lookup.csv",
+      "sha256": "d95fbd434c3df6e345dd5ebd54dec5f599ad531fdd518e6b0b2db3bedcc78caa"
+    },
+    "p21b1_decomp": {
+      "path": "results/phase21b1-cert-cost-audit/cost-decomposition.csv",
+      "sha256": "8b233f998fe674e0cdb6d32951c8d57afef4009077bf5b6e9c9f840fe0ef9f33"
+    },
+    "p19_bib": {
+      "path": "results/phase19-manuscript/generated/references.bib",
+      "sha256": "f2f0ae5b7687cb2b84bd19fe755e985c3f405e4695cfea447989043847a43f8b"
+    },
+    "p19_arch": {
+      "path": "results/phase19-manuscript/figures/architecture.pdf",
+      "sha256": "0c38cd9a0cf755516014674a222e3b653c1e23d5e8919aa60fd3d3fe0b6493e3"
+    },
+    "p19_circuit": {
+      "path": "results/phase19-manuscript/figures/pennylane-circuit.pdf",
+      "sha256": "c13a3c597e06efedf94c3837d526532790897a7d64b0d4c04e8ea2ffe43083b4"
+    }
+  },
+  "outputs": {
+    "figures/architecture.pdf": {
+      "sha256": "0c38cd9a0cf755516014674a222e3b653c1e23d5e8919aa60fd3d3fe0b6493e3",
+      "bytes": 24316
+    },
+    "figures/fig1_fixed_state_mse.pdf": {
+      "sha256": "07b9d16f52c0449704e2735f81d2944ce58cf40f3f8f0d984ca052b3caaba07f",
+      "bytes": 57807
+    },
+    "figures/fig1_fixed_state_mse.png": {
+      "sha256": "f0708eee9ed3c3864af16a870dbb9953a06992483874c4e12217cb3a5d5b0a97",
+      "bytes": 204221
+    },
+    "figures/fig2_cert_cost_and_ci.pdf": {
+      "sha256": "d050f2a043a1b705d01e6f8142b0a14b1b6afb4565ddc610efb74fac6f9c4231",
+      "bytes": 76077
+    },
+    "figures/fig2_cert_cost_and_ci.png": {
+      "sha256": "23562aed5a3c60a6f844c44c9fc172c44f685087a652a096ad03a463765232ee",
+      "bytes": 138341
+    },
+    "figures/fig3_e2e_and_robustness.pdf": {
+      "sha256": "b8b26d7549edf1679d3671abc6b0cacc4c577170882302632a02041e6f0ab7ab",
+      "bytes": 55075
+    },
+    "figures/fig3_e2e_and_robustness.png": {
+      "sha256": "2307114d52d56c6c790c07e922588876e40dd1158784990ff62e68ca762ded69",
+      "bytes": 126299
+    },
+    "figures/pennylane-circuit.pdf": {
+      "sha256": "c13a3c597e06efedf94c3837d526532790897a7d64b0d4c04e8ea2ffe43083b4",
+      "bytes": 27102
+    },
+    "generated/references.bib": {
+      "sha256": "9d508f12dc70af1e91c63f222be721c6da23ddb7dd7618c6884d0dcf70bedc90",
+      "bytes": 5866
+    },
+    "paper.aux": {
+      "sha256": "b9453f265ed789eb1699ad46eeeaac23737ed236c90383c8c18a422a6b6c907d",
+      "bytes": 6215
+    },
+    "paper.bbl": {
+      "sha256": "c0b5a96f53173c590a0c425eebe94dcdef404467e6eb2654b6e811e80cd72f13",
+      "bytes": 6297
+    },
+    "paper.blg": {
+      "sha256": "a15d103865c5cce615e08d3944cfa5b802488636c931de4450996b462ef54ee3",
+      "bytes": 390
+    },
+    "paper.log": {
+      "sha256": "a2bcebb480b9c4749cd2d8de8c75a2e5c6fa4877f8bf1dbc78549e1e2d88b57d",
+      "bytes": 12821
+    },
+    "paper.pdf": {
+      "sha256": "b044e11ec04a6bc2e50574800e5e662b7f9d468a313a7c8060d59422def3fc9c",
+      "bytes": 324597
+    },
+    "paper.tex": {
+      "sha256": "c4ef8bc422692a522548b74478e47016a4e4177531451cf948e7e0a44149399b",
+      "bytes": 28102
+    }
+  }
+}

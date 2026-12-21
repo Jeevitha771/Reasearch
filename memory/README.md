@@ -1,5 +1,9 @@
 # FOQFL project memory
 
+## Current handover through Phase 21C1
+
+Start with [current status](CURRENT.md) and [live state](../docs/STATE.md). The earlier Phase 00–19 material below is a historical snapshot. Follow-up phases 20–21C1 have since been completed as recorded in [phase history](phases/).
+
 This directory is the handover entry point for Antigravity. It preserves the recorded project decisions, experiments, checks and evidence through Phase 19. The files under phases and references are snapshots of the project records. Original files remain authoritative.
 
 ## Start here
@@ -7,7 +11,7 @@ This directory is the handover entry point for Antigravity. It preserves the rec
 1. Read [current status](references/STATE.md) and [project guide](PROJECT.md).
 2. Read [evidence and limitations](EVIDENCE.md) and [operations](OPERATIONS.md).
 3. Consult the chronological records below for implementation details, commands, failures and decisions.
-4. Read [follow-up plan](plans/START.md) and [follow-up contract](plans/SPEC.md) before starting any new work. These are proposed tasks. No post-19 phase is recorded as complete.
+4. Read [follow-up plan](plans/START.md) and [follow-up contract](plans/SPEC.md) before starting any new work. These are historical proposals. Consult CURRENT.md and the phase records for completed work.
 5. Use [artifact inventory](ARTIFACTS.md) to locate preserved evidence and verify hashes.
 
 ## Chronological records
