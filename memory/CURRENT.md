@@ -2,7 +2,7 @@
 
 ## Status
 
-Completed through Phase 21C1. Read docs/STATE.md and the corresponding
+Completed through Phase 21C3. Read docs/STATE.md and the corresponding
 docs/phases/ records for the authoritative history. This directory contains
 snapshots of the phase reports, including the Phase 20 experiments and the
 Phase 21 manuscript work. Earlier notes and follow-up prompts describe the
@@ -10,13 +10,12 @@ protocol as originally proposed.
 
 ## Current deliverables
 
-- Final PDF: results/phase21c1-manuscript/paper.pdf
-- Canonical ZIP: results/archives/foqfl-phase21c1-reproducible.zip
-- Generator: scripts/build_phase21c1.py
-- Manifest and rebuild guide: results/phase21c1-manuscript/manifest.json and REBUILD.md
-- Audit and hashes: docs/phases/21C1.md
-- Earlier manuscript versions and ZIPs remain preserved. The standalone
-  results/phase21c1-manuscript.zip lacked the generator and inputs and is currently absent.
+- Final PDF: results/phase21c3-manuscript/paper.pdf (9 pages, 30/30 references cited, hyperref enabled)
+- Canonical ZIP: results/archives/foqfl-phase21c3-reproducible.zip
+- Generator: scripts/build_phase21c3.py
+- Manifest and rebuild guide: results/phase21c3-manuscript/manifest.json and REBUILD.md
+- Audit and hashes: docs/phases/21C3.md
+- Earlier manuscript versions (Phase 19, 21B2, 21C, 21C1, 21C2) and ZIPs remain preserved.
 
 ## Verification
 

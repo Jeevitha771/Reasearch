@@ -1,11 +1,13 @@
 # FOQFL handoff
 
-Phase 21C1 is complete. The current manuscript is
-results/phase21c1-manuscript/paper.pdf and the canonical reproducible package is
-results/archives/foqfl-phase21c1-reproducible.zip. See docs/phases/21C1.md for
-the hash audit, clean rebuild and test results. Phase 21B2 and 21C previews
-remain preserved. The earlier results/phase21c1-manuscript.zip lacks the
-generator and archived inputs. It was observed during the earlier audit and is currently absent.
+Phase 21C3 is complete. The current manuscript is
+results/phase21c3-manuscript/paper.pdf (9 pages, 348,877 bytes, 30/30 verified
+and cited references, clickable hyperref links) and the canonical reproducible
+package is results/archives/foqfl-phase21c3-reproducible.zip (1,230,653 bytes).
+See docs/phases/21C3.md for the 7 verified BibTeX updates, WDBC single-center
+framing fix, scoped novelty claims, Table III CSV check (exact match),
+manifest/ZIP verification and test results. Phase 19, 21B2, 21C, 21C1 and 21C2
+previews remain preserved untouched.
 
 No new training, sampling or locked-holdout access was performed for the
 manuscript repairs. Keep the WDBC holdout locked. The remaining submission
