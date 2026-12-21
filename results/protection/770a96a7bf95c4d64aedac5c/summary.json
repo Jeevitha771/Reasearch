@@ -1,0 +1,455 @@
+{
+  "coverage": [
+    {
+      "cell_delta": 0.05,
+      "m": 1,
+      "method": "clopper_pearson",
+      "minimum_probability_coverage": 0.99,
+      "minimum_variance_coverage": 0.9999999999999998,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.0010416666666666667,
+      "m": 1,
+      "method": "clopper_pearson",
+      "minimum_probability_coverage": 0.9999999999999998,
+      "minimum_variance_coverage": 0.9999999999999998,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.05,
+      "m": 2,
+      "method": "clopper_pearson",
+      "minimum_probability_coverage": 0.9800999999999999,
+      "minimum_variance_coverage": 0.9801999999999998,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.0010416666666666667,
+      "m": 2,
+      "method": "clopper_pearson",
+      "minimum_probability_coverage": 0.9998999999999999,
+      "minimum_variance_coverage": 0.9999999999999998,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.05,
+      "m": 3,
+      "method": "clopper_pearson",
+      "minimum_probability_coverage": 0.9843749999999999,
+      "minimum_variance_coverage": 0.9999999999999998,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.0010416666666666667,
+      "m": 3,
+      "method": "clopper_pearson",
+      "minimum_probability_coverage": 0.9997019999999998,
+      "minimum_variance_coverage": 0.9999999999999998,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.05,
+      "m": 5,
+      "method": "clopper_pearson",
+      "minimum_probability_coverage": 0.9774074999999999,
+      "minimum_variance_coverage": 0.9774374999999998,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.0010416666666666667,
+      "m": 5,
+      "method": "clopper_pearson",
+      "minimum_probability_coverage": 0.9995399999999998,
+      "minimum_variance_coverage": 0.9999999999999996,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.05,
+      "m": 8,
+      "method": "clopper_pearson",
+      "minimum_probability_coverage": 0.9921874999999998,
+      "minimum_variance_coverage": 0.9921874999999998,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.0010416666666666667,
+      "m": 8,
+      "method": "clopper_pearson",
+      "minimum_probability_coverage": 0.99956835,
+      "minimum_variance_coverage": 0.999643653515625,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.05,
+      "m": 10,
+      "method": "clopper_pearson",
+      "minimum_probability_coverage": 0.9785156249999999,
+      "minimum_variance_coverage": 0.9785156249999999,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.0010416666666666667,
+      "m": 10,
+      "method": "clopper_pearson",
+      "minimum_probability_coverage": 0.9995841979980465,
+      "minimum_variance_coverage": 0.9998861508820981,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.05,
+      "m": 20,
+      "method": "clopper_pearson",
+      "minimum_probability_coverage": 0.9586105346679688,
+      "minimum_variance_coverage": 0.9586105346679688,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.0010416666666666667,
+      "m": 20,
+      "method": "clopper_pearson",
+      "minimum_probability_coverage": 0.9995843649811541,
+      "minimum_variance_coverage": 0.9995843689043796,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.05,
+      "m": 2,
+      "method": "empirical_bernstein",
+      "minimum_probability_coverage": 0.9999999999999998,
+      "minimum_variance_coverage": 0.9999999999999998,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.0010416666666666667,
+      "m": 2,
+      "method": "empirical_bernstein",
+      "minimum_probability_coverage": 0.9999999999999998,
+      "minimum_variance_coverage": 0.9999999999999998,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.05,
+      "m": 3,
+      "method": "empirical_bernstein",
+      "minimum_probability_coverage": 0.9999999999999998,
+      "minimum_variance_coverage": 0.9999999999999998,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.0010416666666666667,
+      "m": 3,
+      "method": "empirical_bernstein",
+      "minimum_probability_coverage": 0.9999999999999998,
+      "minimum_variance_coverage": 0.9999999999999998,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.05,
+      "m": 5,
+      "method": "empirical_bernstein",
+      "minimum_probability_coverage": 0.9999999999999996,
+      "minimum_variance_coverage": 0.9999999999999996,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.0010416666666666667,
+      "m": 5,
+      "method": "empirical_bernstein",
+      "minimum_probability_coverage": 0.9999999999999996,
+      "minimum_variance_coverage": 0.9999999999999996,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.05,
+      "m": 8,
+      "method": "empirical_bernstein",
+      "minimum_probability_coverage": 0.9999999999999998,
+      "minimum_variance_coverage": 0.9999999999999998,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.0010416666666666667,
+      "m": 8,
+      "method": "empirical_bernstein",
+      "minimum_probability_coverage": 0.9999999999999998,
+      "minimum_variance_coverage": 0.9999999999999998,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.05,
+      "m": 10,
+      "method": "empirical_bernstein",
+      "minimum_probability_coverage": 0.9999999999999996,
+      "minimum_variance_coverage": 0.9999999999999996,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.0010416666666666667,
+      "m": 10,
+      "method": "empirical_bernstein",
+      "minimum_probability_coverage": 0.9999999999999996,
+      "minimum_variance_coverage": 0.9999999999999996,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.05,
+      "m": 20,
+      "method": "empirical_bernstein",
+      "minimum_probability_coverage": 0.9999999999445207,
+      "minimum_variance_coverage": 0.9999999999999997,
+      "passed": true
+    },
+    {
+      "cell_delta": 0.0010416666666666667,
+      "m": 20,
+      "method": "empirical_bernstein",
+      "minimum_probability_coverage": 0.9999999999999997,
+      "minimum_variance_coverage": 0.9999999999999997,
+      "passed": true
+    }
+  ],
+  "coverage_numeric_tolerance": 1e-12,
+  "coverage_q_grid": [
+    0.0,
+    0.01,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    0.95,
+    0.99,
+    1.0
+  ],
+  "experiments": [
+    {
+      "direction_defined": true,
+      "direction_measured_shots": 128,
+      "direction_norm": 1.0992421631894098,
+      "direction_unit": [
+        0.7012406903104856,
+        0.322191668521034,
+        0.0,
+        -0.322191668521034,
+        0.4548588261473421,
+        -0.26533431525261625,
+        -0.1326671576263081,
+        -0.07580980435789034
+      ],
+      "fallback_reason": null,
+      "ledger": {
+        "discarded_shots": 0,
+        "requests": 5,
+        "stage_shots": {
+          "pilot": 384,
+          "production": 1392,
+          "train_forward": 96,
+          "validation_forward": 32,
+          "validation_shift": 96
+        },
+        "total_shots": 2000
+      },
+      "passed": true,
+      "seed": 11,
+      "simulator_stats": {
+        "cache_hits": 48,
+        "device_batches": 4,
+        "diagnostic_settings": 0,
+        "diagnostic_simulation_seconds": 0.0,
+        "measurement_calls": 5,
+        "measurement_shots": 2000,
+        "sampling_settings": 133,
+        "sampling_simulation_seconds": 0.00991749999957392,
+        "simulated_settings": 85
+      }
+    },
+    {
+      "direction_defined": true,
+      "direction_measured_shots": 128,
+      "direction_norm": 0.43898557303553076,
+      "direction_unit": [
+        0.6644105970267494,
+        0.37966319830099954,
+        -0.47457899787624946,
+        0.18983159915049982,
+        0.37966319830099954,
+        0.0,
+        0.0,
+        0.0949157995752499
+      ],
+      "fallback_reason": null,
+      "ledger": {
+        "discarded_shots": 0,
+        "requests": 5,
+        "stage_shots": {
+          "pilot": 384,
+          "production": 1392,
+          "train_forward": 96,
+          "validation_forward": 32,
+          "validation_shift": 96
+        },
+        "total_shots": 2000
+      },
+      "passed": true,
+      "seed": 22,
+      "simulator_stats": {
+        "cache_hits": 48,
+        "device_batches": 4,
+        "diagnostic_settings": 0,
+        "diagnostic_simulation_seconds": 0.0,
+        "measurement_calls": 5,
+        "measurement_shots": 2000,
+        "sampling_settings": 133,
+        "sampling_simulation_seconds": 0.008599299999332288,
+        "simulated_settings": 85
+      }
+    },
+    {
+      "direction_defined": true,
+      "direction_measured_shots": 128,
+      "direction_norm": 0.44876373392787533,
+      "direction_unit": [
+        -0.4178145108983667,
+        0.0,
+        -0.1856953381770519,
+        0.2321191727213148,
+        -0.6499336836196814,
+        0.4178145108983667,
+        0.3249668418098407,
+        -0.1856953381770519
+      ],
+      "fallback_reason": null,
+      "ledger": {
+        "discarded_shots": 0,
+        "requests": 5,
+        "stage_shots": {
+          "pilot": 384,
+          "production": 1392,
+          "train_forward": 96,
+          "validation_forward": 32,
+          "validation_shift": 96
+        },
+        "total_shots": 2000
+      },
+      "passed": true,
+      "seed": 33,
+      "simulator_stats": {
+        "cache_hits": 48,
+        "device_batches": 4,
+        "diagnostic_settings": 0,
+        "diagnostic_simulation_seconds": 0.0,
+        "measurement_calls": 5,
+        "measurement_shots": 2000,
+        "sampling_settings": 133,
+        "sampling_simulation_seconds": 0.009560299997247057,
+        "simulated_settings": 85
+      }
+    }
+  ],
+  "fixture_95_of_100": {
+    "radius": 0.3362517360555366,
+    "variance_lower": 0.0,
+    "variance_upper": 0.6821878948996037
+  },
+  "round_delta": 0.05,
+  "status": "passed",
+  "width_cell_delta": 0.0010416666666666667,
+  "width_ledger": {
+    "discarded_shots": 0,
+    "requests": 5,
+    "stage_shots": {
+      "pilot": 55488000
+    },
+    "total_shots": 55488000
+  },
+  "width_repeats": 1000,
+  "width_table": [
+    {
+      "clopper_pearson_median_probability_width": 0.8240244202549889,
+      "clopper_pearson_median_variance_width": 0.982673225102521,
+      "empirical_bernstein_median_probability_width": 1.0,
+      "empirical_bernstein_median_variance_width": 1.0,
+      "pilot_shots_per_cell": 8
+    },
+    {
+      "clopper_pearson_median_probability_width": 0.6554456841543761,
+      "clopper_pearson_median_variance_width": 0.9042503377911641,
+      "empirical_bernstein_median_probability_width": 1.0,
+      "empirical_bernstein_median_variance_width": 1.0,
+      "pilot_shots_per_cell": 16
+    },
+    {
+      "clopper_pearson_median_probability_width": 0.49095460357503296,
+      "clopper_pearson_median_variance_width": 0.7156263976893267,
+      "empirical_bernstein_median_probability_width": 1.0,
+      "empirical_bernstein_median_variance_width": 1.0,
+      "pilot_shots_per_cell": 32
+    },
+    {
+      "clopper_pearson_median_probability_width": 0.2864197664055268,
+      "clopper_pearson_median_variance_width": 0.4646766480979947,
+      "empirical_bernstein_median_probability_width": 0.6213317889670348,
+      "empirical_bernstein_median_variance_width": 0.9977352084205549,
+      "pilot_shots_per_cell": 100
+    },
+    {
+      "clopper_pearson_median_probability_width": 0.09057143015918112,
+      "clopper_pearson_median_variance_width": 0.15634320458956752,
+      "empirical_bernstein_median_probability_width": 0.14987402604962508,
+      "empirical_bernstein_median_variance_width": 0.26916430851692713,
+      "pilot_shots_per_cell": 1000
+    }
+  ],
+  "width_true_q": [
+    0.01,
+    0.030851063829787237,
+    0.05170212765957447,
+    0.07255319148936169,
+    0.09340425531914893,
+    0.11425531914893618,
+    0.1351063829787234,
+    0.15595744680851065,
+    0.1768085106382979,
+    0.19765957446808513,
+    0.21851063829787237,
+    0.2393617021276596,
+    0.2602127659574468,
+    0.28106382978723404,
+    0.3019148936170213,
+    0.3227659574468085,
+    0.34361702127659577,
+    0.364468085106383,
+    0.38531914893617025,
+    0.4061702127659575,
+    0.42702127659574474,
+    0.4478723404255319,
+    0.46872340425531916,
+    0.4895744680851064,
+    0.5104255319148936,
+    0.5312765957446809,
+    0.5521276595744681,
+    0.5729787234042554,
+    0.5938297872340426,
+    0.6146808510638299,
+    0.635531914893617,
+    0.6563829787234043,
+    0.6772340425531915,
+    0.6980851063829787,
+    0.718936170212766,
+    0.7397872340425532,
+    0.7606382978723405,
+    0.7814893617021277,
+    0.802340425531915,
+    0.8231914893617022,
+    0.8440425531914895,
+    0.8648936170212767,
+    0.8857446808510638,
+    0.9065957446808511,
+    0.9274468085106383,
+    0.9482978723404256,
+    0.9691489361702128,
+    0.99
+  ]
+}

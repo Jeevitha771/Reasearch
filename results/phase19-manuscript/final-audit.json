@@ -1,0 +1,53 @@
+{
+  "ap_plot": {
+    "practical_uniform": {
+      "interval_pp": [
+        -0.33657863563284973,
+        0.11986934463573697
+      ],
+      "mean_pp": -0.09637778508813866,
+      "seed_differences_pp": {
+        "101": 0.03953113755545967,
+        "102": 0.14880952380952328,
+        "103": -0.5278755513494438,
+        "104": -0.9103812610049999,
+        "105": -0.08739791595285817,
+        "106": -0.17544562528115648,
+        "107": 0.42146235466750115,
+        "108": 0.323033412269913,
+        "109": -0.08616755324016845,
+        "110": -0.10934637235515687
+      }
+    },
+    "uniform_reference": {
+      "interval_pp": [
+        -0.48895476178190955,
+        0.1815456280295372
+      ],
+      "mean_pp": -0.16068014538199948,
+      "seed_differences_pp": {
+        "101": -0.12162539374880321,
+        "102": -0.5026230294559286,
+        "103": -0.0859400598858806,
+        "104": -1.1580509286030383,
+        "105": 0.92508850012466,
+        "106": -0.678357680971764,
+        "107": -0.1637210190257088,
+        "108": 0.432238248359329,
+        "109": -1.1102230246251565e-14,
+        "110": -0.2538100906128493
+      }
+    }
+  },
+  "data_source": "results\\evaluation\\0cb581a12fb5e83c8e76890d\\primary\\training-seal.json",
+  "equation_4": {
+    "adaptive_law_of_total_covariance_max_error": 0.0,
+    "fixed_offline_implementation_max_error": 0.0,
+    "fixed_reduction_max_error": 0.0,
+    "invalid_adaptive_factorization_max_error": 0.17578125,
+    "shared_forward_off_diagonal_example": 0.234375
+  },
+  "test_evaluations_performed": 0,
+  "verified_phase18_numerical_macros": true,
+  "verified_phase18_table_cells": true
+}

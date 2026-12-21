@@ -1,0 +1,206 @@
+\RequirePackage[T1]{fontenc}
+\documentclass[conference]{IEEEtran}
+\usepackage{amsmath,amssymb,booktabs,graphicx,url}
+\newtheorem{proposition}{Proposition}
+\input{generated/evidence.tex}
+\title{Directional Variance Guards for Shot Allocation in Simulated Quantum Federated Learning}
+\author{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Finite measurements make federated variational gradients noisy. We study whether a fixed round budget can support both lower gradient error and control of production variance along an estimated malignant-class validation direction. An allocation minimizes a pilot trace estimate subject to a worst-case directional constraint over simultaneous binomial confidence intervals. An integer audit checks the allocation before fresh production measurements. In CPU-simulated Wisconsin Diagnostic Breast Cancer common states, summed gradient mean squared error was \GuardMSE{} for the guard, \MatchedMSE{} for matched uniform, and \PracticalMSE{} for practical uniform. The exact conditional directional variance increased in \MatchedIncreases{} of \DefinedPairs{} defined comparisons against matched uniform and \PracticalIncreases{} of \DefinedPairs{} against practical uniform. In a separate locked evaluation with \TestSeeds{} paired training seeds on one holdout, guarded minus practical-uniform average precision was \APEffect{} percentage points with an exploratory paired bootstrap interval of $[\APBootLow,\APBootHigh]$ points. The directional guarantee applies to a matched production budget and a frozen estimated direction. The experiments show that paying for adaptation can change the practical comparison.
+\end{abstract}
+
+\begin{IEEEkeywords}
+quantum federated learning, shot allocation, robust optimization, gradient variance, simulated benchmark
+\end{IEEEkeywords}
+
+\section{Introduction and Related Work}
+Quantum federated learning has been studied with simulated local circuits \cite{chen2021} and with finite measurement counts under a range of participation and communication settings \cite{wireless2026}. The DAQFL abstract describes accuracy-based aggregation and local quantum neural networks implemented with variational circuits \cite{qu2025}. The present benchmark keeps training-size aggregation fixed and changes the allocation of measurements. It asks whether one can lower the trace of the gradient covariance while constraining its projection on an estimated rare-class direction, with all requested measurements charged to the round.
+
+Shot-adaptive optimizers already allocate measurements using gradient and variance information. iCANS adapts individual coordinate counts \cite{kubler2020}, gCANS uses a global expected-gain criterion \cite{gu2021}, and Refoqus also samples terms of a quantum machine-learning objective \cite{moussa2023}. These works motivate measurement allocation without establishing a directional constraint for the fixed-budget protocol studied here. The trace baselines below are explicitly defined allocation rules. Results for the named published optimizers are outside the evaluation panel.
+
+Validation gradients also have precedent in example reweighting under class imbalance \cite{ren2018}, and group distributionally robust optimization changes the loss to emphasize worst-group performance \cite{sagawa2020}. The present constraint acts on production noise while retaining the original objective in expectation. The confidence construction uses binomial limits \cite{clopper1934}. Empirical Bernstein intervals \cite{maurer2009} and smaller budgeted uncertainty sets \cite{bertsimas2004} are adjacent design choices. The empirical paper evaluates the full Clopper--Pearson box. We make no priority claim about the broader design space.
+
+\section{Estimator and Covariance}
+\subsection{Fixed training objective}
+Client $i$ has $n_i$ training examples and weight $p_i=n_i/\sum_k n_k$. At shared parameters $\theta$, draw a uniform batch $B_i$ of size $b_i$ and set $c_{ix}=p_i/b_i$ for $x\in B_i$. For a binary label $y\in\{-1,1\}$, use $\ell(f,y)=(f-y)^2/2$ on the Pauli expectation $f$ scale. Let $g_{ix}=\nabla_\theta f_\theta(x)$. Each trainable $R_Y$ occurs once, so its derivative is half the difference between expectation values shifted by $\pm\pi/2$ \cite{schuld2019}.
+
+Use one independent training-forward estimate $\widehat f_{ix}$ to form $r_{ix}=\widehat f_{ix}-y_{ix}$. It is shared across the angles and used for both allocation and estimation. For cell $h=(i,x,j,\sigma)$, let $s_h$ be its production count and $\bar X_h$ the mean of its fresh $\{\! -1,1\!\}$ outcomes. The server's gradient estimate is
+\begin{equation}
+ \widehat G_j=\sum_{i,x\in B_i}\sum_{\sigma=\pm1}
+             \frac{\sigma c_{ix}r_{ix}}{2}\bar X_{ixj\sigma}.
+ \label{eq:gradient}
+\end{equation}
+Each site first forms its own within-batch mean, and the server applies $p_i$ once. It then takes one SGD step. Conditioned on the inputs to the allocation and on the schedule, the mean of \eqref{eq:gradient} is $\sum_{i,x} c_{ix}r_{ix}g_{ix}$ because production is fresh and the counts are positive. Averaging the forward outcomes replaces $r_{ix}$ by $e_{ix}=f_\theta(x)-y_{ix}$. Averaging the uniform batches recovers the training-size-weighted loss gradient. The choice of shot counts therefore changes precision while preserving this mean.
+
+\subsection{Forward and production covariance}
+Fix the batch and parameters. Let $F_{ix}=\operatorname{Var}(\widehat f_{ix})$, and define the diagonal derivative covariance of a fixed schedule by
+\begin{align}
+ [D_{ix}(s)]_{jj}
+ &=\frac14\sum_{\sigma=\pm1}
+                  \frac{1-f_{ixj\sigma}^{\,2}}{s_{ixj\sigma}},\\
+ [D_{ix}(s)]_{jk}&=0 \quad (j\ne k).
+\end{align}
+Conditional independence of production gives $\operatorname{Cov}(\widehat G\mid r,s,\text{pilot and proxy})=\sum_{i,x}c_{ix}^2r_{ix}^2D_{ix}(s)$. For an adaptive schedule $S$, total covariance and independent training-forward errors give
+\begin{align}
+ \operatorname{Cov}(\widehat G\mid B,\theta)
+ &=\sum_{i,x}c_{ix}^2\bigl\{
+     \mathbb E[r_{ix}^{\,2}D_{ix}(S)\mid B,\theta]\nonumber\\
+ &\hspace{2.8cm}+F_{ix}g_{ix}g_{ix}^{\mathsf T}\bigr\}.
+ \label{eq:totalcov}
+\end{align}
+For a fixed schedule the expectation reduces to $(e_{ix}^2+F_{ix})D_{ix}(s)$. This includes the product term $F_{ix}D_{ix}$ and the generally off-diagonal shared-forward term. Equation~\eqref{eq:totalcov} keeps the dependence of the adaptive counts on the residual. The certificate below addresses only the conditional production term.
+
+\section{Conditional Guard}
+The proxy is the normalized finite-shot loss gradient on a small held-out malignant validation draw. Call the resulting unit vector $a$. Freeze $a$, the training batch and the residuals before production. For each cell $h$ define $K_h=(c_{ix}r_{ix}/2)^2$. Then the conditional variance along $a$ is $\sum_h w_h/s_h$ with $w_h=a_j^2K_h(1-f_h^2)$. A separate binomial pilot estimates the positive-outcome probability $q_h$ and hence $1-f_h^2=4q_h(1-q_h)$. Use its plug-in value for the trace weight $v_h$ after scaling by $K_h$.
+
+For $H$ cells, two-sided Clopper--Pearson intervals use error probability $\delta/H$ per cell. Their Bonferroni event has coverage at least $1-\delta$ within the round under the binomial model. The evaluated guard uses $H=\Cells$ and $\delta=\RoundDelta$. Mapping through $4q(1-q)$ and multiplying by $a_j^2K_h$ gives simultaneous coefficient intervals $[L_h,U_h]$. The mapping checks both endpoints and the maximizer $q=1/2$ when it lies in the interval.
+
+Let $s_h^0$ be the matched uniform allocation under the same production total $S_{\mathrm{prod}}$. For $d_h=1/s_h-1/s_h^0$ the largest directional change over the box is
+\begin{equation}
+ R(s)=\sum_h\max\{L_hd_h,U_hd_h\}.
+ \label{eq:budgetguard}
+\end{equation}
+Minimize $\sum_h v_h/s_h$ subject to $R(s)\leq 0$, the production total and count bounds. The positive-count relaxation is convex because the coefficients are nonnegative. Round the relaxed allocation to integers and independently recompute the budget and score. Accept only reference-feasible schedules under a scale-aware numerical tolerance and an estimated trace audit. Otherwise use $s^0$. The box event covers the selected feasible schedule even though the pilot also drives its selection. The claim is a conditional within-round comparison under stationary independent measurements.
+
+\begin{proposition}[Positive overlap with an equal reference]
+Suppose the reference has exactly equal counts $S_{\mathrm{prod}}/H$, the candidate has positive counts summing to the same total, and all intervals contain the same strictly positive $\omega$. Then under zero guard tolerance, only the reference has $R(s)\leq 0$.
+\end{proposition}
+\begin{IEEEproof}
+The constant vector $(\omega,\ldots,\omega)$ is in the box, so
+\[
+ R(s)\ge \omega\left(\sum_h\frac{1}{s_h}
+                         -\frac{H^2}{S_{\mathrm{prod}}}\right).
+\]
+Strict convexity of $s\mapsto 1/s$ gives a positive lower bound for any unequal allocation with the same total. The reference attains zero. This argument requires a strictly positive overlap and an exactly equal reference. A rotating integer remainder in the reference need not satisfy the equal-count hypothesis.
+\end{IEEEproof}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/architecture.pdf}
+\caption{Implemented WDBC pipeline from the frozen cohort split to final readout. The guarded round uses independent training-forward, proxy, pilot and production measurements. The server broadcasts the updated shared parameters. The holdout enters only final scoring.}
+\label{fig:flow}
+\end{figure*}
+
+Figure~\ref{fig:flow} shows the simulated system and round data flow.
+
+\paragraph{Round pseudocode}
+\begin{enumerate}
+ \item Draw the paired client batches. Measure and freeze the training residuals and the validation direction.
+ \item Measure pilot counts. Form the trace weights and the directional box. Reserve the remaining budget for production.
+ \item If the direction is undefined, the positive-overlap condition applies, or solver and integer audits fail, take the matched uniform schedule. Otherwise use the audited integer allocation.
+ \item Measure fresh production shots. Audit total costs, compute \eqref{eq:gradient}, and update the shared parameters.
+\end{enumerate}
+
+\section{Simulation Protocol}
+We use the publicly archived Wisconsin Diagnostic Breast Cancer (WDBC) benchmark \cite{wdbc1993} as distributed by scikit-learn. Client institutions and measurements are simulated. We fit standardization, principal components and angle ranges on training only. The circuit uses $R_Y$ feature encodings and two trainable $R_Y$ layers interleaved with CNOT rings, with one Pauli-$Z$ readout on \Qubits{} qubits and \Angles{} trainable angles. The non-IID split uses \Clients{} sites, Dirichlet concentration \Skew{}, and \BatchSize{} training example per site per round. Training uses \LearningRate{} SGD step size and \ProxyExamples{} malignant validation examples per direction draw.
+
+Figures~\ref{fig:circuit} and~\ref{fig:hospitals} show the implemented circuit and the locked cohort's simulated training sites.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/pennylane-circuit.pdf}
+\caption{PennyLane WDBC ansatz queued by the implemented circuit. Four input angles encode the features. Two layers apply independent Y rotations and an ordered CNOT ring. The simulator samples the Z-basis outcome distribution on wire 3.}
+\label{fig:circuit}
+\end{figure*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/hospital-class-distribution.pdf}
+\caption{Training class counts by simulated hospital for the locked WDBC cohort. The Dirichlet label-skew partition used a concentration of 0.1 and split and hospital seed \HoldoutSplit{}.}
+\label{fig:hospitals}
+\end{figure}
+
+Table~\ref{tab:budget} distinguishes the matched comparators from the practical ones. Matched uniform and matched trace pay for the same direction and pilot measurements as the guard. Matched trace uses a square-root allocation under the same count bounds without a directional constraint. Practical trace skips direction measurement and practical uniform skips both direction and pilots. This gives the practical references more production shots at the same round cost. All rounds charge actual shots, including discarded outcomes.
+
+The development diagnostics use \DevSeeds{} split seeds, \CommonStates{} common states in total and \FullRepeats{} full draws per state. They compare allocations at fixed parameters with paired forward outcomes and a common estimated direction. Exact expectations and gradient references are offline. For each seed, the dimensionless MSE is the summed squared-error mean divided by the mean squared exact gradient norm over the checkpoints. We average these ratios across seeds.
+
+The locked cohort uses split \HoldoutSplit{} with \TrainRows{} training, \ValidationRows{} validation and \TestRows{} test examples. \TestSeeds{} fresh paired training seeds use the final model after \TrainRounds{} updates. Holdout scores come from \TestShotsPerRow{} shots per example with separate paired evaluation seeds after all training records were sealed. The locked panel includes guarded, matched uniform and practical uniform. The direction uses a malignant subset of development validation, and transforms and optimization choices are frozen before held-out scoring. Average precision (AP) uses unthresholded scores and precision weighted by recall increments. Malignant recall and macro-F1 use the fixed score threshold of \ScoreThreshold{}. We report the frozen paired $t$ interval and an exploratory percentile bootstrap of whole seed-level differences.
+
+\section{Results}
+\input{generated/tables.tex}
+
+\subsection{Training and development validation trajectories}
+
+Figure~\ref{fig:loss} estimates the pre-update loss on each sampled training batch from the recorded forward outcome counts. For $n$ shots with $K$ outcomes disagreeing with the signed label, $2K(K-1)/[n(n-1)]$ estimates half the squared Pauli residual without the plug-in shot bias. Client batch means use the same training-size weights as the gradient. Changing batches contribute to the round-to-round fluctuations.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/training-batch-loss.pdf}
+\caption{Pre-update training-batch loss across ten paired seeds of the locked run. Lines are unsmoothed means. Shading is the pointwise 95\% bootstrap interval over seeds on the fixed cohort.}
+\label{fig:loss}
+\end{figure}
+
+The locked training run omitted per-round validation scoring. Figure~\ref{fig:validation} uses the earlier exploratory WDBC pilot, whose validation metric pool was separate from the direction proxy pool.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/development-validation.pdf}
+\caption{Recorded exact-simulator validation metrics in the development pilot at initialization and after each update. Curves are means across three paired split seeds on 60 validation cases per split. Shading spans the observed seed range.}
+\label{fig:validation}
+\end{figure*}
+
+\subsection{Shared-state error and protected variance}
+Guarded lowered summed gradient MSE relative to matched uniform on the audited common states (Table~\ref{tab:mse}). Practical uniform achieved the lowest mean MSE. The distinction matters because its saved overhead returned to production. Figure~\ref{fig:common} shows seed-level conditional variance contrasts. In Table~\ref{tab:variance}, the guard had \MatchedIncreases{} observed increases against matched uniform over \DefinedPairs{} defined draws. The actual variance increased in \PracticalIncreases{} defined comparisons against practical uniform. The cutoff for a directional increase was $10^{-\HarmPower}$.
+
+Among \CommonDraws{} full guarded draws, \ForcedUniform{} returned the reference by the overlap condition and \UndefinedDraws{} had undefined direction. Numerical and rounding fallback counts were \NumericFallbacks{} and \RoundingFallbacks{}. Across the fixed-state records, \CoveredFamilies{} of \DefinedFamilies{} protected families covered the exact coefficient vector. The audit found \CoveredViolations{} guard violations among covered families. These are dependent repeated-measurement observations, and the guard's matched-budget scope is narrower than a statement about training accuracy.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/protected-directional-variance.pdf}
+\caption{Exact conditional production variance along the estimated direction. Points are means of paired guarded-minus-reference differences within each development seed. The dashed line marks zero. Increases count changes above the audit cutoff among the 268 defined draws for each reference.}
+\label{fig:common}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/measurement-budget.pdf}
+\caption{Actual per-round training shots across the 900 locked checkpoints. Every method used 2,000 shots per round. Hatched stages were measured and discarded by matched uniform.}
+\label{fig:measurements}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/shot-allocation.pdf}
+\caption{Recorded production shots at the first round of locked training seed 101, with the same selection for all methods. Each cell sums shots at both parameter-shift signs for one hospital and angle. The scale is common across methods.}
+\label{fig:allocation}
+\end{figure}
+
+Figures~\ref{fig:measurements} and~\ref{fig:allocation} show the recorded budget and one paired example of the per-client allocation.
+
+\subsection{Locked holdout and measured costs}
+Table~\ref{tab:holdout} shows the three locked methods. The primary guarded-minus-practical AP contrast was \APEffect{} points. The frozen paired $t$ interval was $[\APTLow,\APTHigh]$, and the exploratory paired bootstrap interval was $[\APBootLow,\APBootHigh]$ points. Both intervals span zero. Figure~\ref{fig:holdout} displays the individual seed differences. The purpose is a paired finite-shot comparison on a single cohort.
+
+All \CompletedCells{} planned test cells completed. The locked training and evaluation ledgers record \TrainingTotal{} and \EvaluationTotal{} measurements respectively. The recorded per-round training time sums to \TrainingTime{} s, and recorded final readout time totals \EvaluationTime{} s. These are local CPU simulator measurements. The common-state exact diagnostics used \ExactSettings{} settings and are separate from measurement costs. The phase-16 archive reproduces the primary AP contrast from the frozen seed aggregates.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{generated/heldout-ap.png}
+\caption{Held-out paired AP differences. The last row shows means with exploratory percentile bootstrap intervals over whole seeds.}
+\label{fig:holdout}
+\end{figure}
+
+Figure~\ref{fig:confusion} summarizes the recorded confusion matrices at the fixed threshold. The retained evaluation files contain aggregate counts and AP. Precision--recall and ROC curves would require the case-level score ordering.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/holdout-confusion.pdf}
+\caption{Locked WDBC confusion matrices with malignant predictions at score \ScoreThreshold{} or higher. Each cell shows the percentage within a true class and the mean count per training seed in parentheses. The same \TestRows{} held-out cases were scored by each of the \TestSeeds{} paired runs per method.}
+\label{fig:confusion}
+\end{figure*}
+
+\section{Limitations, Ethics, and Availability}
+The guard protects an estimated direction, which can be noisy with a tiny validation proxy. Its guarantee is relative to matched uniform on a single production budget and depends on coefficient coverage. Uncertainty in the direction, full training variance, optimization trajectories and recall require separate evidence. A budgeted Gamma restriction of the box changes which realizations are covered. Our inference concerns a small set of seeds, and the held-out interval describes variability conditional on one cohort. Earlier alternative development splits overlap that cohort, as documented in the split audit. External clinical or hardware generalization requires separate studies.
+
+The data originate from a public benchmark. The model is a simulator research example. The simulated sites provide no evidence about patient privacy or hospital deployment. The experiment supplies no clinical recommendation or assessment of hardware speed. The provenance register identifies verified claims and remaining source-access items.
+
+Runnable source, the frozen holdout protocol, verified aggregate results and figure hashes are retained in the local archive. No held-out case-level scores are in the manuscript package. The DAQFL weighting formula, any additional client-count normalization, and the local training workflow require verification against the full article. The DAQFL-inspired smoke methods were excluded from the locked panel and are described as proxies in the project records.
+
+\section{Conclusion}
+A full-box guard provides a checked conditional variance comparison at equal production cost in this simulation. Practical uniform achieves lower common-state gradient MSE after reclaiming overhead, and the held-out paired AP interval spans zero. The difference between the two uniform references is essential for assessing whether an allocation is worth its measurement cost.
+
+\bibliographystyle{IEEEtran}
+\bibliography{generated/references}
+\end{document}

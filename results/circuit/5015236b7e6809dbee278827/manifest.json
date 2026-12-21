@@ -1,0 +1,44 @@
+{
+  "ansatz": {
+    "angles": 8,
+    "backend": "default.qubit",
+    "encoding": "RY",
+    "layers": 2,
+    "qubits": 4,
+    "readout": "Z(3)",
+    "ring": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "rotations": "independent RY per wire per layer"
+  },
+  "cases": 12,
+  "code_version": "0.1.0+5d407357378d2f2f20884bc42e0b8d842bea8b087bbca6be1384302626b73201",
+  "environment": {
+    "interpreter": "C:\\CITY\\Research\\FOQFL\\.venv\\Scripts\\python.exe",
+    "machine": "AMD64",
+    "numpy": "2.5.5",
+    "pennylane": "0.45.1",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 189 Stepping 1, GenuineIntel",
+    "python": "3.12.16 (main, Dec 15 2026, 20:46:48) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "method": "circuit_check",
+  "repeats": 5,
+  "run_id": "5015236b7e6809dbee278827",
+  "seed": 11
+}

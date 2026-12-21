@@ -1,0 +1,224 @@
+{
+  "completed_cells": 30,
+  "discarded_training_shots": 153600,
+  "evaluation_exact_settings": 0,
+  "evaluation_seconds": 0.2640237999949022,
+  "evaluation_shots": 2641920,
+  "excluded_methods": [
+    "trace-only arms",
+    "classical",
+    "optional adaptive and noisy variants",
+    "synthetic CTG"
+  ],
+  "failed_cells": [],
+  "guard_statuses": {
+    "guarded": 300
+  },
+  "paired_guarded_minus_baseline": {
+    "practical_uniform": {
+      "by_seed": {
+        "101": {
+          "average_precision": 0.0003953113755545967,
+          "macro_f1": 0.01461938444697064,
+          "malignant_recall": 0.03125
+        },
+        "102": {
+          "average_precision": 0.0014880952380952328,
+          "macro_f1": 0.0,
+          "malignant_recall": 0.0
+        },
+        "103": {
+          "average_precision": -0.0052787555134944375,
+          "macro_f1": 0.0,
+          "malignant_recall": 0.0
+        },
+        "104": {
+          "average_precision": -0.00910381261005,
+          "macro_f1": 0.011788674401048804,
+          "malignant_recall": 0.0
+        },
+        "105": {
+          "average_precision": -0.0008739791595285817,
+          "macro_f1": -0.02956940617665338,
+          "malignant_recall": -0.0625
+        },
+        "106": {
+          "average_precision": -0.0017544562528115648,
+          "macro_f1": 0.0,
+          "malignant_recall": 0.0
+        },
+        "107": {
+          "average_precision": 0.0042146235466750115,
+          "macro_f1": 0.0,
+          "malignant_recall": 0.0
+        },
+        "108": {
+          "average_precision": 0.00323033412269913,
+          "macro_f1": 0.0,
+          "malignant_recall": 0.0
+        },
+        "109": {
+          "average_precision": -0.0008616755324016845,
+          "macro_f1": 0.0,
+          "malignant_recall": 0.0
+        },
+        "110": {
+          "average_precision": -0.0010934637235515687,
+          "macro_f1": -0.0031805468876406895,
+          "malignant_recall": -0.03125
+        }
+      },
+      "intervals": {
+        "average_precision": {
+          "ci95": [
+            -0.003762977325721374,
+            0.0018354216239586012
+          ],
+          "mean_difference": -0.0009637778508813866,
+          "negative": 6,
+          "pairs": 10,
+          "positive": 4,
+          "ties": 0
+        },
+        "macro_f1": {
+          "ci95": [
+            -0.009007712670846001,
+            0.0077393338275910765
+          ],
+          "mean_difference": -0.0006341894216274624,
+          "negative": 2,
+          "pairs": 10,
+          "positive": 2,
+          "ties": 6
+        },
+        "malignant_recall": {
+          "ci95": [
+            -0.023883785537973927,
+            0.011383785537973928
+          ],
+          "mean_difference": -0.00625,
+          "negative": 2,
+          "pairs": 10,
+          "positive": 1,
+          "ties": 7
+        }
+      }
+    },
+    "uniform_reference": {
+      "by_seed": {
+        "101": {
+          "average_precision": -0.0012162539374880321,
+          "macro_f1": 0.01461938444697064,
+          "malignant_recall": 0.03125
+        },
+        "102": {
+          "average_precision": -0.005026230294559286,
+          "macro_f1": 0.0,
+          "malignant_recall": 0.0
+        },
+        "103": {
+          "average_precision": -0.000859400598858806,
+          "macro_f1": 0.0,
+          "malignant_recall": 0.0
+        },
+        "104": {
+          "average_precision": -0.011580509286030383,
+          "macro_f1": -0.013431266947924847,
+          "malignant_recall": -0.03125
+        },
+        "105": {
+          "average_precision": 0.0092508850012466,
+          "macro_f1": 0.0,
+          "malignant_recall": 0.0
+        },
+        "106": {
+          "average_precision": -0.00678357680971764,
+          "macro_f1": -0.014077185843980766,
+          "malignant_recall": -0.03125
+        },
+        "107": {
+          "average_precision": -0.001637210190257088,
+          "macro_f1": 0.01425076935216607,
+          "malignant_recall": 0.03125
+        },
+        "108": {
+          "average_precision": 0.00432238248359329,
+          "macro_f1": -0.01461938444697064,
+          "malignant_recall": -0.03125
+        },
+        "109": {
+          "average_precision": -1.1102230246251565e-16,
+          "macro_f1": 0.0,
+          "malignant_recall": 0.0
+        },
+        "110": {
+          "average_precision": -0.002538100906128493,
+          "macro_f1": -0.0031805468876406895,
+          "malignant_recall": -0.03125
+        }
+      },
+      "intervals": {
+        "average_precision": {
+          "ci95": [
+            -0.005703548794723071,
+            0.0024899458870830814
+          ],
+          "mean_difference": -0.0016068014538199948,
+          "negative": 8,
+          "pairs": 10,
+          "positive": 2,
+          "ties": 0
+        },
+        "macro_f1": {
+          "ci95": [
+            -0.00915487243941774,
+            0.005867226373941694
+          ],
+          "mean_difference": -0.0016438230327380232,
+          "negative": 4,
+          "pairs": 10,
+          "positive": 2,
+          "ties": 4
+        },
+        "malignant_recall": {
+          "ci95": [
+            -0.023883785537973927,
+            0.011383785537973928
+          ],
+          "mean_difference": -0.00625,
+          "negative": 4,
+          "pairs": 10,
+          "positive": 2,
+          "ties": 4
+        }
+      }
+    }
+  },
+  "pending_shards": [],
+  "planned_cells": 30,
+  "shard": "primary",
+  "skipped_cells": [],
+  "status": "complete",
+  "test_means": {
+    "guarded_box": {
+      "average_precision": 0.9236585586795234,
+      "macro_f1": 0.849252550518019,
+      "malignant_recall": 0.7125
+    },
+    "practical_uniform": {
+      "average_precision": 0.9246223365304047,
+      "macro_f1": 0.8498867399396465,
+      "malignant_recall": 0.71875
+    },
+    "uniform_reference": {
+      "average_precision": 0.9252653601333435,
+      "macro_f1": 0.8508963735507569,
+      "malignant_recall": 0.71875
+    }
+  },
+  "test_size": 86,
+  "training_rounds": 900,
+  "training_seconds": 20.8542041000037,
+  "training_shots": 1800000,
+  "recorded_failed_attempts": []
+}

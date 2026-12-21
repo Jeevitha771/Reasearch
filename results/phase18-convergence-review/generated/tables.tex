@@ -1,0 +1,66 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{All-in measurements per training round}
+\label{tab:budget}
+\begin{tabular}{lrrrrr}
+\toprule
+Method & Fwd. & Dir. & Pilot & Prod. & Total \\
+\midrule
+Guarded & 96 & 128 & 384 & 1,392 & 2,000 \\
+Matched uniform & 96 & 128 & 384 & 1,392 & 2,000 \\
+Matched trace & 96 & 128 & 384 & 1,392 & 2,000 \\
+Practical trace & 96 & 0 & 384 & 1,520 & 2,000 \\
+Practical uniform & 96 & 0 & 0 & 1,904 & 2,000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Common-state gradient MSE}
+\label{tab:mse}
+\begin{tabular}{lrrr}
+\toprule
+Method & Summed & Per angle & Normalized \\
+\midrule
+Guarded & 0.05110 & 0.00639 & 0.209 \\
+Matched uniform & 0.06275 & 0.00784 & 0.257 \\
+Matched trace & 0.07130 & 0.00891 & 0.290 \\
+Practical trace & 0.06806 & 0.00851 & 0.279 \\
+Practical uniform & 0.04821 & 0.00603 & 0.197 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Exact conditional protected variance}
+\label{tab:variance}
+\begin{tabular}{lrrrr}
+\toprule
+Uniform & Guarded & Reference & $\Delta$ & Increases \\
+\midrule
+Practical uniform & 0.00520 & 0.00510 & +0.00011 & 166/268 \\
+Matched uniform & 0.00520 & 0.00699 & -0.00178 & 0/268 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Locked holdout means over paired seeds}
+\label{tab:holdout}
+\begin{tabular}{lrrr}
+\toprule
+Method & AP & Malig. recall & Macro-F1 \\
+\midrule
+Guarded & 0.924 & 0.713 & 0.849 \\
+Matched uniform & 0.925 & 0.719 & 0.851 \\
+Practical uniform & 0.925 & 0.719 & 0.850 \\
+\bottomrule
+\end{tabular}
+\end{table}

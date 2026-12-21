@@ -1,0 +1,69 @@
+{
+  "complete_class_counts": {
+    "Normal": 46,
+    "Pathological": 46,
+    "Suspect": 45
+  },
+  "complete_records": 137,
+  "conflicting_feature_groups": 1,
+  "conflicting_rows_removed": 2,
+  "duplicate_feature_groups": 2,
+  "excluded_columns": [
+    "patient_id",
+    "FileName",
+    "CLASS",
+    "SUSP"
+  ],
+  "grouping_column": "patient_id",
+  "incomplete_rows_removed": 1,
+  "missing_by_field": {
+    "AC": 0,
+    "ALTV": 0,
+    "ASTV": 0,
+    "DL": 0,
+    "DP": 0,
+    "DS": 0,
+    "FM": 0,
+    "LB": 1,
+    "MLTV": 0,
+    "MSTV": 0,
+    "Max": 0,
+    "Mean": 0,
+    "Median": 0,
+    "Min": 0,
+    "Mode": 0,
+    "NSP": 0,
+    "Nmax": 0,
+    "Nzeros": 0,
+    "Tendency": 0,
+    "UC": 0,
+    "Variance": 0,
+    "Width": 0
+  },
+  "missing_group_keys": 0,
+  "pathological_proxy_size": 2,
+  "raw_records": 138,
+  "repeated_group_keys": 45,
+  "retained": 134,
+  "retained_class_counts": {
+    "Normal": 44,
+    "Pathological": 45,
+    "Suspect": 45
+  },
+  "retained_groups": 43,
+  "same_label_duplicate_rows_removed": 1,
+  "sha256": "13b73d1c6aef3e7c3776e3b2122919a52b612b4689658cf23f1fbccf2822804f",
+  "site_sizes": [
+    38,
+    30,
+    30
+  ],
+  "split_sizes": {
+    "test": 18,
+    "train": 98,
+    "validation": 18
+  },
+  "transform_fit_rows": 98,
+  "transform_fit_split": "train",
+  "validation_evaluation_size": 15
+}

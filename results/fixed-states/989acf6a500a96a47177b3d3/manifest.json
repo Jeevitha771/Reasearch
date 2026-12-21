@@ -1,0 +1,50 @@
+{
+  "experiment": "fixed_states",
+  "partition": "dirichlet",
+  "config": {
+    "dataset": "wdbc",
+    "clients": 3,
+    "batch_size": 1,
+    "qubits": 4,
+    "angles": 8,
+    "rounds": 30,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "label_skew_alpha": 0.1,
+    "learning_rate": 0.1,
+    "shots_per_round": 2000,
+    "forward_shots": 32,
+    "proxy_examples": 2,
+    "proxy_forward_shots": 16,
+    "proxy_shots_per_sign": 3,
+    "direction_threshold": 1e-10,
+    "pilot_shots_per_sign": 8,
+    "min_production_per_sign": 2
+  },
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "checkpoints": [
+    0,
+    2,
+    4
+  ],
+  "full_repeats": 30,
+  "production_resamples": 2000,
+  "code_version": "0.1.0+212506bf4744295c59e78c6f213219a3157483eb8b73d26e9070ef0b4623c50a",
+  "run_id": "989acf6a500a96a47177b3d3",
+  "interpreter": "C:\\CITY\\Research\\FOQFL\\.venv\\Scripts\\python.exe",
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "pennylane": "0.45.1",
+    "cvxpy": "1.10.0",
+    "clarabel": "0.11.1"
+  }
+}

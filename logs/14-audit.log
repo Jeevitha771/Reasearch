@@ -1,0 +1,8 @@
+Audited 3 CTG arms with 144 shifted cells each and 6,000 measured shots.
+Traceback (most recent call last):
+  File "C:\CITY\Research\FOQFL\scripts\check_ctg.py", line 87, in <module>
+    parity(*args.wdbc_parity)
+  File "C:\CITY\Research\FOQFL\scripts\check_ctg.py", line 76, in parity
+    assert untimed(old / name) == untimed(new / name), name
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: summary.json

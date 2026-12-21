@@ -1,0 +1,58 @@
+{
+  "audit": {
+    "duplicate_feature_groups": 0,
+    "duplicate_id_groups": null,
+    "excluded_conflicting_groups": [],
+    "excluded_repeats": [],
+    "raw_counts": {
+      "benign": 357,
+      "malignant": 212
+    },
+    "raw_records": 569,
+    "raw_to_signed": [
+      1,
+      -1
+    ],
+    "retained": 569
+  },
+  "code_version": "0.1.0+4ef7e72518373a15ea92a15f3b71ddb28cd90df638d9b6147baec3b8a185f95b",
+  "config": {
+    "angles": 8,
+    "batch_size": 1,
+    "clients": 3,
+    "dataset": "wdbc",
+    "direction_threshold": 1e-10,
+    "forward_shots": 32,
+    "label_skew_alpha": 0.1,
+    "learning_rate": 0.1,
+    "min_production_per_sign": 2,
+    "pilot_shots_per_sign": 8,
+    "proxy_examples": 2,
+    "proxy_forward_shots": 16,
+    "proxy_shots_per_sign": 3,
+    "qubits": 4,
+    "rounds": 30,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "shots_per_round": 2000
+  },
+  "max_attempts": 1000,
+  "method": "data",
+  "min_site_size": 10,
+  "numpy_version": "2.5.5",
+  "partition_attempts": {
+    "dirichlet": 1,
+    "iid": 1,
+    "oncology": 1
+  },
+  "run_id": "9211614bb358ee3f99c8bc96",
+  "sealed_test": 86,
+  "seed": 22,
+  "sklearn_version": "1.10.0",
+  "train": 398,
+  "validation": 85,
+  "validation_malignant": 32
+}

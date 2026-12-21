@@ -1,0 +1,134 @@
+{
+  "conditions": {
+    "anchor": {
+      "break_even_max_total": 3099.7160734076756,
+      "break_even_median_total": 2042.786894494413,
+      "break_even_min_total": 1911.3072488924327,
+      "break_even_usable_rounds": 6,
+      "diagnostics": {
+        "decision_seconds": 8.837552399985725,
+        "ideal_exact_settings": 816,
+        "noisy_exact_settings": 996,
+        "offline_seconds": 1.1131511000130558
+      },
+      "frozen_rounds": 6,
+      "guarded_directional_violations_vs_matched": 0,
+      "guarded_lower_conditional_trace_vs_practical": 1,
+      "guarded_mean_validation_ap": 0.5853770003603894,
+      "guarded_minus_matched_noisy_mse": -0.00040526765940969027,
+      "guarded_minus_practical_conditional_trace": 0.007386789937766647,
+      "guarded_minus_practical_noisy_mse": 0.01459810449806326,
+      "guarded_mse_vs_ideal": 0.05953065521197223,
+      "guarded_mse_vs_noisy": 0.051339807690041775,
+      "guarded_statuses": {
+        "guarded": 6
+      },
+      "measured_shots": 56000,
+      "noisy_to_ideal_mse": 0.006741128361716635,
+      "practical_mean_validation_ap": 0.5869064199823757,
+      "seeds": [
+        11
+      ],
+      "wall_seconds": 10.019255899998825
+    },
+    "budget-20000": {
+      "break_even_max_total": 18805.282141174364,
+      "break_even_median_total": 18205.66337154016,
+      "break_even_min_total": 17298.52846195986,
+      "break_even_usable_rounds": 6,
+      "diagnostics": {
+        "decision_seconds": 8.045442700000422,
+        "ideal_exact_settings": 816,
+        "noisy_exact_settings": 996,
+        "offline_seconds": 1.021794400010549
+      },
+      "frozen_rounds": 6,
+      "guarded_directional_violations_vs_matched": 0,
+      "guarded_lower_conditional_trace_vs_practical": 6,
+      "guarded_mean_validation_ap": 0.5826044929226751,
+      "guarded_minus_matched_noisy_mse": -0.0017235725509196038,
+      "guarded_minus_practical_conditional_trace": -0.00044188791294846446,
+      "guarded_minus_practical_noisy_mse": -2.9592344308287046e-06,
+      "guarded_mse_vs_ideal": 0.012800028075605027,
+      "guarded_mse_vs_noisy": 0.004777676248179004,
+      "guarded_statuses": {
+        "guarded": 6
+      },
+      "measured_shots": 560000,
+      "noisy_to_ideal_mse": 0.0068988002976329565,
+      "practical_mean_validation_ap": 0.581587457580697,
+      "seeds": [
+        11
+      ],
+      "wall_seconds": 9.081252800002403
+    },
+    "five-sites": {
+      "break_even_max_total": 2171.394788894434,
+      "break_even_median_total": 2087.4009283982045,
+      "break_even_min_total": 1915.66256247042,
+      "break_even_usable_rounds": 6,
+      "diagnostics": {
+        "decision_seconds": 10.399178200001188,
+        "ideal_exact_settings": 1360,
+        "noisy_exact_settings": 1540,
+        "offline_seconds": 1.0646442000070238
+      },
+      "frozen_rounds": 6,
+      "guarded_directional_violations_vs_matched": 0,
+      "guarded_lower_conditional_trace_vs_practical": 2,
+      "guarded_mean_validation_ap": 0.5542912958450699,
+      "guarded_minus_matched_noisy_mse": -0.01093135594500695,
+      "guarded_minus_practical_conditional_trace": 0.0019110732341692937,
+      "guarded_minus_practical_noisy_mse": 0.008872634707575433,
+      "guarded_mse_vs_ideal": 0.09066502331741502,
+      "guarded_mse_vs_noisy": 0.07427483262472312,
+      "guarded_statuses": {
+        "guarded": 6
+      },
+      "measured_shots": 56000,
+      "noisy_to_ideal_mse": 0.020176836746399345,
+      "practical_mean_validation_ap": 0.5533554867388186,
+      "seeds": [
+        11
+      ],
+      "wall_seconds": 11.47534540000197
+    },
+    "refresh-five": {
+      "break_even_max_total": 2043.8385804365864,
+      "break_even_median_total": 1970.3369282328654,
+      "break_even_min_total": 1805.7502289837953,
+      "break_even_usable_rounds": 6,
+      "diagnostics": {
+        "decision_seconds": 5.947465200006263,
+        "ideal_exact_settings": 816,
+        "noisy_exact_settings": 996,
+        "offline_seconds": 1.0362888000163366
+      },
+      "frozen_rounds": 6,
+      "guarded_directional_violations_vs_matched": 0,
+      "guarded_lower_conditional_trace_vs_practical": 4,
+      "guarded_mean_validation_ap": 0.5846773501854768,
+      "guarded_minus_matched_noisy_mse": -0.011023929801217722,
+      "guarded_minus_practical_conditional_trace": -0.0009451326990401737,
+      "guarded_minus_practical_noisy_mse": 0.0012868420365515015,
+      "guarded_mse_vs_ideal": 0.04428932967303788,
+      "guarded_mse_vs_noisy": 0.03802854522853001,
+      "guarded_statuses": {
+        "guarded": 6
+      },
+      "measured_shots": 56000,
+      "noisy_to_ideal_mse": 0.006741128361716635,
+      "practical_mean_validation_ap": 0.5869064199823757,
+      "seeds": [
+        11
+      ],
+      "wall_seconds": 6.997397299994191
+    }
+  },
+  "projected_full_seconds_at_two_seeds": 244.22613409998303,
+  "seconds_per_case_seed": 9.393312849999347,
+  "standalone_noise_check_shots": 240000,
+  "status": "passed",
+  "total_measured_shots": 728000,
+  "wall_seconds": 37.57325139999739
+}

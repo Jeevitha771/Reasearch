@@ -1,0 +1,49 @@
+{
+  "code_version": "0.1.0+a314a6916e32b12b0775847666b14c99efb5da04ddf7fda55c5233023da868b3",
+  "common_state_audit_id": null,
+  "config": {
+    "angles": 8,
+    "batch_size": 1,
+    "clients": 3,
+    "dataset": "wdbc",
+    "direction_threshold": 1e-10,
+    "forward_shots": 32,
+    "label_skew_alpha": 0.1,
+    "learning_rate": 0.1,
+    "min_production_per_sign": 2,
+    "pilot_shots_per_sign": 8,
+    "proxy_examples": 2,
+    "proxy_forward_shots": 16,
+    "proxy_shots_per_sign": 3,
+    "qubits": 4,
+    "rounds": 2,
+    "seeds": [
+      11
+    ],
+    "shots_per_round": 2000
+  },
+  "config_sha256": "efbcd299c9ce0d11baf53e185bf1a67a7023390dc694a3b33a81bf31ee9a1f98",
+  "evaluation_draw": 4294967295,
+  "evaluation_size": 60,
+  "experiment": "wdbc_training_pilot",
+  "initialization": "uniform[-0.5,0.5], initialization stream address (0,)",
+  "interpreter": "C:\\CITY\\Research\\FOQFL\\.venv\\Scripts\\python.exe",
+  "metric_scope": "exploratory_development_validation",
+  "partition": "dirichlet",
+  "python_version": [
+    3,
+    12,
+    16
+  ],
+  "rng_resume": "stream addresses derived from root seed and absolute round index",
+  "run_id": "b381b50381c976f781ac5e58",
+  "score_rule": "(1+f)/2, malignant at score >= 0.5",
+  "versions": {
+    "clarabel": "0.11.1",
+    "cvxpy": "1.10.0",
+    "numpy": "2.5.5",
+    "pennylane": "0.45.1",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1"
+  }
+}

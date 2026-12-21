@@ -1,0 +1,69 @@
+{
+  "arms": {
+    "guarded_box": {
+      "evaluation_cost": {
+        "exact_settings": 0,
+        "measurement_calls": 1,
+        "seconds": 0.005396399996243417,
+        "shots": 88064
+      },
+      "metrics": {
+        "average_precision": 0.8778024639370783,
+        "confusion": {
+          "fn": 10,
+          "fp": 3,
+          "tn": 51,
+          "tp": 22
+        },
+        "macro_f1": 0.8294431731502669,
+        "malignant_recall": 0.6875,
+        "score_ties_at_half": 0
+      }
+    },
+    "practical_uniform": {
+      "evaluation_cost": {
+        "exact_settings": 0,
+        "measurement_calls": 1,
+        "seconds": 0.007814299999154173,
+        "shots": 88064
+      },
+      "metrics": {
+        "average_precision": 0.8830812194505727,
+        "confusion": {
+          "fn": 10,
+          "fp": 3,
+          "tn": 51,
+          "tp": 22
+        },
+        "macro_f1": 0.8294431731502669,
+        "malignant_recall": 0.6875,
+        "score_ties_at_half": 1
+      }
+    },
+    "uniform_reference": {
+      "evaluation_cost": {
+        "exact_settings": 0,
+        "measurement_calls": 1,
+        "seconds": 0.056941399998322595,
+        "shots": 88064
+      },
+      "metrics": {
+        "average_precision": 0.8786618645359371,
+        "confusion": {
+          "fn": 10,
+          "fp": 3,
+          "tn": 51,
+          "tp": 22
+        },
+        "macro_f1": 0.8294431731502669,
+        "malignant_recall": 0.6875,
+        "score_ties_at_half": 0
+      }
+    }
+  },
+  "evaluation_seed": 15003,
+  "seed": 103,
+  "test_size": 86,
+  "training_seal_sha256": "f49be30ab04080b9867697e9885db08dab2f16d423061825765c58f42be05528",
+  "training_sha256": "0686d09842f6bd9bc530acff8e951961cdefb83f25ba42683eb2836cd56bdeff"
+}

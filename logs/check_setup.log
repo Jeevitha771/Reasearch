@@ -1,0 +1,35 @@
++ python -m foqfl --help
+usage: python -m foqfl [-h] {doctor,validate-config,reserve} ...
+
+Setup checks and result reservations for the CPU benchmark.
+
+positional arguments:
+  {doctor,validate-config,reserve}
+    doctor              check development imports and solve a small cone
+                        problem
+    validate-config     show planned per-round costs
+    reserve             create a new manifest without running training
+
+options:
+  -h, --help            show this help message and exit
++ python -m foqfl doctor
+Python 3.12.16 (C:\CITY\Research\FOQFL\.venv\Scripts\python.exe)
+foqfl 0.1.0
+numpy 2.5.5
+scipy 1.18.1
+scikit-learn 1.10.0
+PennyLane 0.45.1
+cvxpy 1.10.0
+clarabel 0.11.1
+pytest 9.2.0
+PyYAML 6.0.5
+matplotlib 3.11.2
+Installed solvers: CLARABEL, SCS, SCIPY, HIGHS, OSQP
+CLARABEL conic check: optimal, objective 5.00000000
++ python -m foqfl validate-config --config configs/pilot.yaml
+Production per round {'guarded_box': 1392, 'uniform_reference': 1392, 'trace_reference': 1392, 'practical_trace': 1520, 'practical_uniform': 1904}
++ python -m foqfl validate-config --config configs/smoke.yaml
+Production per round {'guarded_box': 192, 'uniform_reference': 192, 'trace_reference': 192, 'practical_trace': 320, 'practical_uniform': 704}
++ python -m pytest -q
+...........................                                              [100%]
+27 passed in 1.58s

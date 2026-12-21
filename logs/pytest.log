@@ -1,0 +1,72 @@
+.....................F...F.                                              [100%]
+================================== FAILURES ===================================
+____________ test_invalid_yaml[clients: 1\\nclients: 2-duplicate] _____________
+
+tmp_path = WindowsPath('C:/Users/JeevithaKypa/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{bf6e2ecb-d00a-4368-a099-e2b8d1f44a33}/Temp/pytest-of-JeevithaKypa/pytest-0/test_invalid_yaml_clients__1__0')
+content = 'clients: 1\\nclients: 2', message = 'duplicate'
+
+    @pytest.mark.parametrize("content, message", [
+        ("[]", "mapping"), ("clients: 1", "missing"), ("[", "invalid YAML"),
+        ("clients: 1\\nclients: 2", "duplicate"),
+        ((CONFIGS / "pilot.yaml").read_text() + "\\ntypo: 42", "unknown"),
+    ])
+    def test_invalid_yaml(tmp_path, content, message):
+        path = tmp_path / "invalid.yaml"
+        path.write_text(content, encoding="utf-8")
+>       with pytest.raises(ValueError, match=message):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'duplicate'
+E         Actual message: 'invalid YAML in C:\\Users\\JeevithaKypa\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{bf6e2ecb-d00a-4368-a099-e2b8d1f44a33}\\Temp\\pytest-of-JeevithaKypa\\pytest-0\\test_invalid_yaml_clients__1__0\\invalid.yaml'
+
+tests\test_config.py:79: AssertionError
+__________________ test_run_identity_and_exclusive_creation ___________________
+
+self = WindowsPath('C:/Users/JeevithaKypa/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{bf6e2ecb-d00a-4368-...eevithaKypa/pytest-0/test_run_identity_and_exclusiv0/43f85c617829cba732de0952c9a82c1948a9490f2724c972d24fb61701b8cf22')
+mode = 511, parents = True, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 206] The filename or extension is too long: 'C:\\Users\\JeevithaKypa\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{bf6e2ecb-d00a-4368-a099-e2b8d1f44a33}\\Temp\\pytest-of-JeevithaKypa\\pytest-0\\test_run_identity_and_exclusiv0\\43f85c617829cba732de0952c9a82c1948a9490f2724c972d24fb61701b8cf22'
+
+.tools\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py:1311: FileNotFoundError
+
+During handling of the above exception, another exception occurred:
+
+tmp_path = WindowsPath('C:/Users/JeevithaKypa/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{bf6e2ecb-d00a-4368-a099-e2b8d1f44a33}/Temp/pytest-of-JeevithaKypa/pytest-0/test_run_identity_and_exclusiv0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000014A659CBAD0>
+
+    def test_run_identity_and_exclusive_creation(tmp_path, monkeypatch):
+        config = load_config(PILOT)
+        method = Method.GUARDED
+>       folder = runs.reserve_run(tmp_path, config, method, 11)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_reproducibility.py:47: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\foqfl\runs.py:45: in reserve_run
+    folder.mkdir(parents=True, exist_ok=False)
+.tools\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py:1316: in mkdir
+    self.mkdir(mode, parents=False, exist_ok=exist_ok)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('C:/Users/JeevithaKypa/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{bf6e2ecb-d00a-4368-...eevithaKypa/pytest-0/test_run_identity_and_exclusiv0/43f85c617829cba732de0952c9a82c1948a9490f2724c972d24fb61701b8cf22')
+mode = 511, parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 206] The filename or extension is too long: 'C:\\Users\\JeevithaKypa\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{bf6e2ecb-d00a-4368-a099-e2b8d1f44a33}\\Temp\\pytest-of-JeevithaKypa\\pytest-0\\test_run_identity_and_exclusiv0\\43f85c617829cba732de0952c9a82c1948a9490f2724c972d24fb61701b8cf22'
+
+.tools\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py:1311: FileNotFoundError
+=========================== short test summary info ===========================
+FAILED tests/test_config.py::test_invalid_yaml[clients: 1\\nclients: 2-duplicate]
+FAILED tests/test_reproducibility.py::test_run_identity_and_exclusive_creation
+2 failed, 25 passed in 1.92s

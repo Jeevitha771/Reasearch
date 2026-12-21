@@ -1,0 +1,1097 @@
+{
+  "fallback_category": null,
+  "initial_validation": {
+    "device_batches": 1,
+    "exact_settings": 60,
+    "metrics": {
+      "average_precision": 0.46882010407390307,
+      "confusion": {
+        "fn": 12,
+        "fp": 18,
+        "tn": 19,
+        "tp": 11
+      },
+      "macro_f1": 0.4909502262443439,
+      "malignant_recall": 0.4782608695652174,
+      "score_ties_at_half": 0
+    },
+    "seconds": 0.0126317000031122
+  },
+  "ledger": [
+    {
+      "actual_shots": 32,
+      "context": {
+        "angle": null,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": null,
+        "stage": "train_forward"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 11,
+      "repetitions": 1,
+      "request": 0,
+      "shots_per_repeat": 32
+    },
+    {
+      "actual_shots": 32,
+      "context": {
+        "angle": null,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": null,
+        "stage": "train_forward"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 14,
+      "repetitions": 1,
+      "request": 0,
+      "shots_per_repeat": 32
+    },
+    {
+      "actual_shots": 32,
+      "context": {
+        "angle": null,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": null,
+        "stage": "train_forward"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 17,
+      "repetitions": 1,
+      "request": 0,
+      "shots_per_repeat": 32
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 0,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 33,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 0,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 12,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 1,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 13,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 1,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 9,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 2,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 13,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 2,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 24,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 3,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 7,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 3,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 18,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 4,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 15,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 4,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 17,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 5,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 23,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 5,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 16,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 6,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 17,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 6,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 25,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 7,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 12,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 7,
+        "client": 0,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 25,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 0,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 14,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 0,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 23,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 1,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 25,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 1,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 21,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 2,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 11,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 2,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 19,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 3,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 16,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 3,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 30,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 4,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 25,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 4,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 19,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 5,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 21,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 5,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 16,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 6,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 21,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 6,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 26,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 7,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 15,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 40,
+      "context": {
+        "angle": 7,
+        "client": 1,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 19,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 40
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 0,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 21,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 0,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 19,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 1,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 13,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 1,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 22,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 2,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 33,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 2,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 4,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 3,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 20,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 3,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 21,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 4,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 15,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 4,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 23,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 5,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 25,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 5,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 19,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 6,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 4,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 6,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 32,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 7,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": 1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 20,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    },
+    {
+      "actual_shots": 39,
+      "context": {
+        "angle": 7,
+        "client": 2,
+        "example": 0,
+        "method": "practical_uniform",
+        "round": 0,
+        "sign": -1,
+        "stage": "production"
+      },
+      "kind": "ShotRecord",
+      "plus_counts": 23,
+      "repetitions": 1,
+      "request": 1,
+      "shots_per_repeat": 39
+    }
+  ],
+  "round": {
+    "actual_stage_shots": {
+      "pilot": 0,
+      "production": 1904,
+      "train_forward": 96,
+      "validation_forward": 0,
+      "validation_shift": 0
+    },
+    "allocation": {
+      "fallback_reason": null,
+      "guard": {
+        "passed": null,
+        "role": "unavailable",
+        "tolerance": null,
+        "worst_change": null
+      },
+      "mode": "uniform",
+      "reason": "requested_reference",
+      "reference": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39
+      ],
+      "reference_trace_point": null,
+      "shots": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39,
+        39
+      ],
+      "solver": "none",
+      "solver_status": "not_run",
+      "status": "uniform_reference",
+      "trace_point": null
+    },
+    "allocation_cache_hit": false,
+    "batch_digest": "beb0260eaacd657a0c506e4d1be045ae4ada9337d9f83cccbba89e6abe4023e6",
+    "client_sizes": [
+      12,
+      229,
+      157
+    ],
+    "comparison_budget": "practical",
+    "direction": null,
+    "discarded_shots": 0,
+    "forward_positive_counts": [
+      11,
+      14,
+      17
+    ],
+    "gradient": [
+      -0.15301809528411284,
+      0.13173076923076923,
+      -0.3648011693080788,
+      -0.1558441244684963,
+      0.15335692887514496,
+      -0.0008884567066100024,
+      0.2104929696559722,
+      -0.009036770390413583
+    ],
+    "hypothetical": false,
+    "learning_rate": 0.1,
+    "measurement_accounting": "actual",
+    "method": "practical_uniform",
+    "planned_budget": {
+      "cells": 48,
+      "direction": 0,
+      "forward": 96,
+      "pilots": 0,
+      "production": 1904
+    },
+    "replicate": null,
+    "round_index": 0,
+    "seed": 11,
+    "theta_new": [
+      -0.09516170368675395,
+      -0.33603550657144277,
+      -0.21737715221298526,
+      0.3132184940540458,
+      0.03671172358223814,
+      0.3216620200692612,
+      -0.35863379858769173,
+      -0.27460068112464653
+    ],
+    "theta_old": [
+      -0.11046351321516523,
+      -0.32286242964836587,
+      -0.25385726914379314,
+      0.2976340816071962,
+      0.05204741646975264,
+      0.3215731743986002,
+      -0.3375845016220945,
+      -0.2755043581636879
+    ],
+    "total_shots": 2000,
+    "weights": [
+      0.03015075376884422,
+      0.5753768844221105,
+      0.3944723618090452
+    ]
+  },
+  "training_seconds": 0.008554300002288073,
+  "validation": {
+    "device_batches": 1,
+    "exact_settings": 60,
+    "metrics": {
+      "average_precision": 0.4814337237681906,
+      "confusion": {
+        "fn": 11,
+        "fp": 17,
+        "tn": 20,
+        "tp": 12
+      },
+      "macro_f1": 0.5248868778280543,
+      "malignant_recall": 0.5217391304347826,
+      "score_ties_at_half": 0
+    },
+    "seconds": 0.009734999999636784
+  }
+}

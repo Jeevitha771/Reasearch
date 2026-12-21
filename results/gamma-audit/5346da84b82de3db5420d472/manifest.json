@@ -1,0 +1,58 @@
+{
+  "checkpoints": [
+    0,
+    2
+  ],
+  "code_version": "0.1.0+3e7f768a2dc2a0c10bade8db9d5e64290b888475284a0d22b4e13d49330510e5",
+  "comparison": "paired against matched production uniform within each pilot level",
+  "config": {
+    "angles": 8,
+    "batch_size": 1,
+    "clients": 3,
+    "dataset": "wdbc",
+    "direction_threshold": 1e-10,
+    "forward_shots": 32,
+    "label_skew_alpha": 0.1,
+    "learning_rate": 0.1,
+    "min_production_per_sign": 2,
+    "pilot_shots_per_sign": 8,
+    "proxy_examples": 2,
+    "proxy_forward_shots": 16,
+    "proxy_shots_per_sign": 3,
+    "qubits": 4,
+    "rounds": 30,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "shots_per_round": 2000
+  },
+  "experiment": "gamma_frozen_audit",
+  "gamma_fractions": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "intervals": [
+    "clopper_pearson",
+    "empirical_bernstein"
+  ],
+  "partition": "dirichlet",
+  "pilot_counts_per_sign": [
+    4,
+    8,
+    16
+  ],
+  "repeats": 6,
+  "round_delta": 0.05,
+  "run_id": "5346da84b82de3db5420d472",
+  "scope": "simulated fixed states and validation directions, no training comparison",
+  "versions": {
+    "clarabel": "0.11.1",
+    "cvxpy": "1.10.0",
+    "numpy": "2.5.5",
+    "pennylane": "0.45.1",
+    "scipy": "1.18.1"
+  }
+}

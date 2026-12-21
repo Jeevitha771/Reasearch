@@ -1,0 +1,144 @@
+{
+  "environment": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.5.5",
+    "pennylane": "0.45.1",
+    "scikit-learn": "1.10.0"
+  },
+  "figures": {
+    "architecture": {
+      "derivation": "Diagram of the implemented WDBC preparation, guarded round and locked final readout.",
+      "source": [
+        "src/foqfl/data.py",
+        "src/foqfl/federated.py",
+        "src/foqfl/evaluation.py",
+        "results\\evaluation\\0cb581a12fb5e83c8e76890d\\protocol.json"
+      ]
+    },
+    "development-validation": {
+      "derivation": "Use recorded exact-simulator development validation metrics at initialization and after each update, for all five pilot methods. Plot mean and descriptive min-max across three paired split seeds. Validation metric pool is separate from the direction proxy pool.",
+      "source": [
+        "results\\training\\107fcea5b4c4f8dd\\80096ebdb661d471186d4c7d\\summary.json",
+        "results\\training\\107fcea5b4c4f8dd\\80096ebdb661d471186d4c7d\\seed-*\\METHOD\\round-*.json"
+      ]
+    },
+    "holdout-confusion": {
+      "derivation": "Average the ten sealed confusion count matrices by method at the locked threshold. Show percentages by true class and mean counts per seed on the same repeated cohort.",
+      "source": [
+        "results\\evaluation\\0cb581a12fb5e83c8e76890d\\primary\\test-results\\seed-*.json",
+        "results\\evaluation\\0cb581a12fb5e83c8e76890d\\primary\\completion-lock.json"
+      ]
+    },
+    "hospital-class-distribution": {
+      "derivation": "Counts per simulated training hospital. Verify site size, membership and training labels.",
+      "source": [
+        "Archived seed-11 distribution.csv and indices.json",
+        "results\\evaluation\\0cb581a12fb5e83c8e76890d\\primary\\run-manifest.json"
+      ]
+    },
+    "measurement-budget": {
+      "derivation": "Reconcile actual shots in all 900 sealed ledgers. Group validation-forward and validation-shift shots as the proxy stage. Hatching marks unused but charged matched-uniform overhead.",
+      "source": [
+        "results\\evaluation\\0cb581a12fb5e83c8e76890d\\primary\\training-seal.json",
+        "results\\evaluation\\0cb581a12fb5e83c8e76890d\\protocol.json"
+      ]
+    },
+    "pennylane-circuit": {
+      "derivation": "Queue the actual ansatz and probability measurement in a PennyLane tape. Use symbolic feature and angle labels. Verify the gate order and wires against the receipt.",
+      "source": [
+        "src/foqfl/quantum.py",
+        "results\\circuit\\5015236b7e6809dbee278827\\manifest.json"
+      ]
+    },
+    "protected-directional-variance": {
+      "derivation": "Use audited fixed-state exact conditional variance changes. Plot the recorded seed means and the zero-difference line, with counts above the 1e-12 cutoff across defined draws.",
+      "source": [
+        "results\\analysis\\e334ba396a71751f6f41525e\\summary.json"
+      ]
+    },
+    "shot-allocation": {
+      "derivation": "Use the smallest locked training seed and first round for every method. Sum actual production shots over both signs and all sampled examples within hospital and angle.",
+      "source": [
+        "results\\evaluation\\0cb581a12fb5e83c8e76890d\\primary\\training\\seed-101\\METHOD\\round-0000.json",
+        "results\\evaluation\\0cb581a12fb5e83c8e76890d\\primary\\training-seal.json"
+      ]
+    },
+    "training-batch-loss": {
+      "derivation": "Using the sealed training-forward counts and replayed batch identities, estimate each pre-update half squared loss as 2*K*(K-1)/(n*(n-1)), where K is the count of Pauli outcomes disagreeing with the label. Take the training-size-weighted batch mean. Plot unsmoothed means and pointwise 95% bootstrap intervals over the ten paired seeds.",
+      "resampling": {
+        "percentiles": [
+          2.5,
+          97.5
+        ],
+        "replicates": 10000,
+        "seed": 18018
+      },
+      "source": [
+        "results\\evaluation\\0cb581a12fb5e83c8e76890d\\primary\\training-seal.json",
+        "Archived training indices and public WDBC training labels"
+      ]
+    }
+  },
+  "inputs": {
+    "manuscript/paper.tex": "fef4eeb1bc81bc2cf11218991152809a2c1c786d0cf31a048aed96a66b482f55",
+    "results/analysis/e334ba396a71751f6f41525e/manifest.json": "381b2312d3e81506eb1ac26241a883b40feb21de1d16bf05f51cdf05de4b319d",
+    "results/analysis/e334ba396a71751f6f41525e/summary.json": "637f88e86c8b1e89101503a7d8ca2a349e86b70eb603516481ae7a729af5bfea",
+    "results/circuit/5015236b7e6809dbee278827/manifest.json": "f1acc16b0f9af2901afcd5a98737557cfc81f9a6b05350d33848781c25ed819a",
+    "results/data/c23af14f0b95b59b4f58b7cc/distribution.csv": "0ef947c0a9a352df2766475fe0fec6029dc39ec58f247ffea25fbbff755a59b2",
+    "results/data/c23af14f0b95b59b4f58b7cc/indices.json": "85f75ae37939223f303b175d77ee82bfc224fa51f6756c6f3dfe5238c1986d57",
+    "results/data/c23af14f0b95b59b4f58b7cc/manifest.json": "3732c5df5f58ea8b75f70aa849931e9eb6655bebc742e028231587118f87ed61",
+    "results/evaluation/0cb581a12fb5e83c8e76890d/primary/completion-lock.json": "0b5acddfd1404016e778424d1d0a1b85a21ab9f083621179c3bd31d8ccac5138",
+    "results/evaluation/0cb581a12fb5e83c8e76890d/primary/run-manifest.json": "597ecd2698c24e99ac03ee6d578268fb2e31f6275d4ae91d176640eb74aa21e6",
+    "results/evaluation/0cb581a12fb5e83c8e76890d/primary/training-seal.json": "f49be30ab04080b9867697e9885db08dab2f16d423061825765c58f42be05528",
+    "results/evaluation/0cb581a12fb5e83c8e76890d/protocol.json": "8759e8c469a04e841dfe54b5abb0486f60910ad108fd2d0108228f40ebf21752",
+    "results/pilot-report/107fcea5b4c4f8dd/manifest.json": "6125a9df428dd1678e545ee969560bc597a4ca2f0a335c0d53bc6e81e8e948f7",
+    "results/training/107fcea5b4c4f8dd/80096ebdb661d471186d4c7d/manifest.json": "4681bb34d8bc846fd24e0a9b7197b97483d93dffc8a6503c37e290a2c24fd086",
+    "results/training/107fcea5b4c4f8dd/80096ebdb661d471186d4c7d/summary.json": "b1b4b22c5ce43f273a96c97e3f5237dc803b7822d88db021fcbeed5bd975b8b2",
+    "scripts/build_phase18.py": "b5ba70e70a0de82de2cf424396c59b491dd14e36d5a54c1e458a9aa48e39147e",
+    "scripts/phase18_evidence.py": "ca8b21f321c64f076433d153db2e631f0b37dab91296d0b61939b10140e6d675",
+    "scripts/phase18_plots.py": "778ea51a8f9ecb0f9c9bc67751dec083e71923487bf8f8164f0cc4bb4f7f4fd2",
+    "src/foqfl/data.py": "4618aac8224893caf7bc487d6bf8e72f9a1f477249b10434efc425925e0f9990",
+    "src/foqfl/evaluation.py": "73dc2952cd4ae9a43e836be0444110d6deea903dde44cc8120fcfc17e1cdc7ff",
+    "src/foqfl/federated.py": "547293af0cd356d3fe51fa8081ec46f44b32b94e6520434e6a2b1b23e1ab8bae",
+    "src/foqfl/quantum.py": "5987492aad4a4957d517364b3345fd2c042356881bb432867a839ed12a987e78"
+  },
+  "output_sha256": {
+    "evidence.json": "c2f647330ed2ad9467e9a88558c6452fbc4e22671c352a0f276da0f681a13a9c",
+    "figure-data.json": "d5022935b84905ed37f3709e7384c9d6277854f0dd203ccad4c28e552e04bb64",
+    "figures/architecture.pdf": "0c38cd9a0cf755516014674a222e3b653c1e23d5e8919aa60fd3d3fe0b6493e3",
+    "figures/architecture.png": "9438a855db4e8dd987ea523822bea48268bb37e9ac5de8b17d893cab16940b1c",
+    "figures/development-validation.pdf": "5f075b399a18d99d6e83c25669a40084152faaf91ff1ce5dc04ee19c63dc61fd",
+    "figures/development-validation.png": "5f4d68cba213e012513a821a1d64305eaf87bc950415935f098771e822f0b6c6",
+    "figures/holdout-confusion.pdf": "cadc40fe53e33657741d72ff8c3edc52a381d455aec06798218bea357924e62a",
+    "figures/holdout-confusion.png": "e766a4e7fe005fcdcc60e9def8d1fcb25466c441981cb60b8f96c07d0e7b525c",
+    "figures/hospital-class-distribution.pdf": "d585786c008130f33be4c336143b8613c4f2f14e9277d0c709b34cd4155f1fe0",
+    "figures/hospital-class-distribution.png": "049a4acaf8b5f31252541c7fd2a9513be3cef73c8f41752da52073960764dab2",
+    "figures/measurement-budget.pdf": "326e02b8a5cb888ea13cab5aa5c2fd9c671619a2ccc5eb5ced76de0de9826c26",
+    "figures/measurement-budget.png": "df8de2a7b704be1e25c8eefab04cb5e2e36f22467c8eceae590fbdea74a7f2c6",
+    "figures/pennylane-circuit.pdf": "c13a3c597e06efedf94c3837d526532790897a7d64b0d4c04e8ea2ffe43083b4",
+    "figures/pennylane-circuit.png": "094764c506dcdaf81686283fcbe3a5d2e42ec85b8f618126d0404569bd4f2f1e",
+    "figures/protected-directional-variance.pdf": "3d606883c2861463386214c593bcdc35e6c0212348052be8167246d82df33d3a",
+    "figures/protected-directional-variance.png": "fa33711c93622cd0f2f35997fab7d150c7befaa580162baaa305918513f4465b",
+    "figures/shot-allocation.pdf": "d165a864881c625ac9028faeefddd5c7f35cc42de05c6ad389a13305656df1ec",
+    "figures/shot-allocation.png": "a46d9abbab41e4f53c6db092ed121172b1184efc118e3a07b0104e229970221f",
+    "figures/training-batch-loss.pdf": "b24abcda0e41effbddef54a2dc5466c2a69ba0369067a0fbd26b8bb16f1dc002",
+    "figures/training-batch-loss.png": "a51b8c0684ac6ac96658d0af7bdcd3804e11118a54376c0ebdcd13fb6f336808",
+    "generated/common-states.png": "7fef7a6acd72c872060a70a6944fe99d966509559a55dd1e347f0bcd17239d8b",
+    "generated/evidence.tex": "82ba4978895794bf99ad3dfd5dd901d9bbf2c0aea4c5ee851a3017684d374b31",
+    "generated/heldout-ap.png": "154d5213d6e5322d1e007fdbb2366ae48da664c18aff718c4922aca80a50466e",
+    "generated/references.bib": "f2f0ae5b7687cb2b84bd19fe755e985c3f405e4695cfea447989043847a43f8b",
+    "generated/tables.tex": "9349a3a11bdc191f8bb80514ee240012688d29635a2ad5aaa85cdb7cebb276f0",
+    "preview.tex": "343e48c4b960fe3e7d6bea2f095c07963618c8fa44028d6cb7992ab89da4561d",
+    "sources.csv": "e9348a90bba55ae2e1c34d27ce24666c424353f3d08ec16544e689dc3eb64d2d"
+  },
+  "phase": 18,
+  "png_dpi": 600,
+  "study": "WDBC simulation",
+  "test_evaluations_performed": 0,
+  "training_labels_sha256": "6525cd97104182bd1e9ff63848f52145cb45973c4b9fe64cef38cd7ce2ab2c75",
+  "unavailable": {
+    "fixed_training_set_loss": "Only sampled training-forward measurements are available across rounds.",
+    "locked_validation_trajectories": "Locked training checkpoints contain no validation metrics.",
+    "precision_recall_and_roc": "The locked test and development validation results save metrics and confusion counts but omit case-level scores."
+  }
+}

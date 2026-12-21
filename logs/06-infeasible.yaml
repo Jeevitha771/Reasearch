@@ -1,0 +1,18 @@
+dataset: wdbc
+clients: 3
+batch_size: 1
+qubits: 4
+angles: 8
+rounds: 30
+seeds: [11, 22, 33]
+label_skew_alpha: 0.1
+learning_rate: 0.1
+shots_per_round: 703
+forward_shots: 32
+proxy_examples: 2
+proxy_forward_shots: 16
+proxy_shots_per_sign: 3
+direction_threshold: 1.0e-10
+pilot_shots_per_sign: 8
+min_production_per_sign: 2
+

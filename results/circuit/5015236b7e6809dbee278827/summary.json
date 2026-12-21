@@ -1,0 +1,197 @@
+{
+  "absolute_tolerance": 1e-05,
+  "benchmark": {
+    "after_warm_stats": [
+      {
+        "cache_hits": 34,
+        "device_batches": 2,
+        "diagnostic_settings": 68,
+        "diagnostic_simulation_seconds": 0.003712700003234204,
+        "measurement_calls": 0,
+        "measurement_shots": 0,
+        "sampling_settings": 0,
+        "sampling_simulation_seconds": 0.0,
+        "simulated_settings": 34
+      },
+      {
+        "cache_hits": 34,
+        "device_batches": 2,
+        "diagnostic_settings": 68,
+        "diagnostic_simulation_seconds": 0.0037132000034034718,
+        "measurement_calls": 0,
+        "measurement_shots": 0,
+        "sampling_settings": 0,
+        "sampling_simulation_seconds": 0.0,
+        "simulated_settings": 34
+      },
+      {
+        "cache_hits": 34,
+        "device_batches": 2,
+        "diagnostic_settings": 68,
+        "diagnostic_simulation_seconds": 0.0039949999991222285,
+        "measurement_calls": 0,
+        "measurement_shots": 0,
+        "sampling_settings": 0,
+        "sampling_simulation_seconds": 0.0,
+        "simulated_settings": 34
+      },
+      {
+        "cache_hits": 34,
+        "device_batches": 2,
+        "diagnostic_settings": 68,
+        "diagnostic_simulation_seconds": 0.004999400000087917,
+        "measurement_calls": 0,
+        "measurement_shots": 0,
+        "sampling_settings": 0,
+        "sampling_simulation_seconds": 0.0,
+        "simulated_settings": 34
+      },
+      {
+        "cache_hits": 34,
+        "device_batches": 2,
+        "diagnostic_settings": 68,
+        "diagnostic_simulation_seconds": 0.0035602000025392044,
+        "measurement_calls": 0,
+        "measurement_shots": 0,
+        "sampling_settings": 0,
+        "sampling_simulation_seconds": 0.0,
+        "simulated_settings": 34
+      }
+    ],
+    "cold_stats": [
+      {
+        "cache_hits": 0,
+        "device_batches": 2,
+        "diagnostic_settings": 34,
+        "diagnostic_simulation_seconds": 0.003712700003234204,
+        "measurement_calls": 0,
+        "measurement_shots": 0,
+        "sampling_settings": 0,
+        "sampling_simulation_seconds": 0.0,
+        "simulated_settings": 34
+      },
+      {
+        "cache_hits": 0,
+        "device_batches": 2,
+        "diagnostic_settings": 34,
+        "diagnostic_simulation_seconds": 0.0037132000034034718,
+        "measurement_calls": 0,
+        "measurement_shots": 0,
+        "sampling_settings": 0,
+        "sampling_simulation_seconds": 0.0,
+        "simulated_settings": 34
+      },
+      {
+        "cache_hits": 0,
+        "device_batches": 2,
+        "diagnostic_settings": 34,
+        "diagnostic_simulation_seconds": 0.0039949999991222285,
+        "measurement_calls": 0,
+        "measurement_shots": 0,
+        "sampling_settings": 0,
+        "sampling_simulation_seconds": 0.0,
+        "simulated_settings": 34
+      },
+      {
+        "cache_hits": 0,
+        "device_batches": 2,
+        "diagnostic_settings": 34,
+        "diagnostic_simulation_seconds": 0.004999400000087917,
+        "measurement_calls": 0,
+        "measurement_shots": 0,
+        "sampling_settings": 0,
+        "sampling_simulation_seconds": 0.0,
+        "simulated_settings": 34
+      },
+      {
+        "cache_hits": 0,
+        "device_batches": 2,
+        "diagnostic_settings": 34,
+        "diagnostic_simulation_seconds": 0.0035602000025392044,
+        "measurement_calls": 0,
+        "measurement_shots": 0,
+        "sampling_settings": 0,
+        "sampling_simulation_seconds": 0.0,
+        "simulated_settings": 34
+      }
+    ],
+    "elapsed_seconds": [
+      0.003929800001060357,
+      0.003890800002409378,
+      0.004186899997876026,
+      0.005208800001128111,
+      0.0037324000004446134
+    ],
+    "examples": 2,
+    "median_seconds": 0.003929800001060357,
+    "operation": "exact loss gradient, independent cold scopes then one warm repeat each",
+    "repeats": 5
+  },
+  "checks": [
+    {
+      "max_f_gradient_error": 6.117744089095822e-10,
+      "max_loss_gradient_error": 4.778442641573122e-10,
+      "per_angle_max_abs_derivative": [
+        0.5581684749784621,
+        0.7099840916517048,
+        0.37006520865584475,
+        0.31787216366606524,
+        0.5252471866798146,
+        0.7480165504165606,
+        0.5539092377049529,
+        0.76665508433545
+      ],
+      "readout_flip": 0.0,
+      "stats": {
+        "cache_hits": 192,
+        "device_batches": 18,
+        "diagnostic_settings": 588,
+        "diagnostic_simulation_seconds": 0.03780429999824264,
+        "measurement_calls": 0,
+        "measurement_shots": 0,
+        "sampling_settings": 0,
+        "sampling_simulation_seconds": 0.0,
+        "simulated_settings": 396
+      }
+    },
+    {
+      "max_f_gradient_error": 3.7599989788361654e-10,
+      "max_loss_gradient_error": 4.2147618728449743e-10,
+      "per_angle_max_abs_derivative": [
+        0.3683911934857849,
+        0.46858950049012515,
+        0.2442430377128575,
+        0.20979562801960294,
+        0.34666314320867764,
+        0.49369092327492997,
+        0.3655800968852689,
+        0.505992355661397
+      ],
+      "readout_flip": 0.17,
+      "stats": {
+        "cache_hits": 192,
+        "device_batches": 18,
+        "diagnostic_settings": 588,
+        "diagnostic_simulation_seconds": 0.04725430000326014,
+        "measurement_calls": 0,
+        "measurement_shots": 0,
+        "sampling_settings": 0,
+        "sampling_simulation_seconds": 0.0,
+        "simulated_settings": 396
+      }
+    }
+  ],
+  "finite_difference_step": 1e-06,
+  "light_cone_per_angle_max_commutator_norm": [
+    3.4304039242196467,
+    3.790060976029633,
+    3.083008573719713,
+    3.898569417471418,
+    4.0,
+    4.0,
+    4.0,
+    4.0
+  ],
+  "status": "passed",
+  "synthetic_cases": 12
+}

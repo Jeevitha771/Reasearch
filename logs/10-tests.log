@@ -1,0 +1,22 @@
+........................................................................ [ 35%]
+........................................................................ [ 70%]
+........F...................................................             [100%]
+================================== FAILURES ===================================
+__________________ test_streams_are_addressed_independently ___________________
+
+    def test_streams_are_addressed_independently():
+        def draw(stage, *indices):
+            return rng(11, stage, *indices).bytes(32)
+    
+        before = {stage: draw(stage, 0) for stage in Stream}
+>       assert len(set(before.values())) == 7
+E       assert 9 == 7
+E        +  where 9 = len({b'\x01\x03\xf9#\rb\xac\xe2\\K\xa2\xf74\x8f\x95sM\xb2\x14\x15\xd4\xb2Y\xab\xf7\x1bPpQag\xea', b'\x19\x9b\x08\x99j\xf5\...x10\x1dO\xc3h#", b'}\x03g|\xab\xac\xc3\xe4\xd2S\x08\xe9\xbe}\xb56\x92\xf9\xd92s\x14\xde\xd3o\r\x0bt\x8b\x9cb\xe9', ...})
+E        +    where {b'\x01\x03\xf9#\rb\xac\xe2\\K\xa2\xf74\x8f\x95sM\xb2\x14\x15\xd4\xb2Y\xab\xf7\x1bPpQag\xea', b'\x19\x9b\x08\x99j\xf5\...x10\x1dO\xc3h#", b'}\x03g|\xab\xac\xc3\xe4\xd2S\x08\xe9\xbe}\xb56\x92\xf9\xd92s\x14\xde\xd3o\r\x0bt\x8b\x9cb\xe9', ...} = set(dict_values([b'\xba\xdd:ev\xa1\xbb!\x83\x99+K9\xeev\x11\x0f\x1b\xfeO\x85\xeaS\xa4;\xafp\xa4\xaf[\xb0\xe8', b'\x81\xc5\...xb2Y\xab\xf7\x1bPpQag\xea', b"Q\xb4\xb2L\xa5\xaa9+\xfa|\xd4\xc5`'\x82z}\x9a\xab\xe8\x14a\xa7\xe9\xf8!\x10\x1dO\xc3h#"]))
+E        +      where dict_values([b'\xba\xdd:ev\xa1\xbb!\x83\x99+K9\xeev\x11\x0f\x1b\xfeO\x85\xeaS\xa4;\xafp\xa4\xaf[\xb0\xe8', b'\x81\xc5\...xb2Y\xab\xf7\x1bPpQag\xea', b"Q\xb4\xb2L\xa5\xaa9+\xfa|\xd4\xc5`'\x82z}\x9a\xab\xe8\x14a\xa7\xe9\xf8!\x10\x1dO\xc3h#"]) = <built-in method values of dict object at 0x000002C88F062200>()
+E        +        where <built-in method values of dict object at 0x000002C88F062200> = {<Stream.SPLIT: 1>: b'\xba\xdd:ev\xa1\xbb!\x83\x99+K9\xeev\x11\x0f\x1b\xfeO\x85\xeaS\xa4;\xafp\xa4\xaf[\xb0\xe8', <Str...eam.VALIDATION: 4>: b'F+z\xe4T\x03\xc8\x97\xa6\x9fG\xdf\xadL\x13N\xf33\xbaJ\x98-N\x92\xee\xc6\r\xb6.\x1f\x9c\xa4', ...}.values
+
+tests\test_reproducibility.py:23: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_reproducibility.py::test_streams_are_addressed_independently
+1 failed, 203 passed in 26.61s

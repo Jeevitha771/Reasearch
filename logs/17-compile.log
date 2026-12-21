@@ -1,0 +1,97 @@
+note: Running TeX ...
+Fontconfig error: Cannot load default config file: No such file: (null)
+note: downloading amsmath.sty
+warning: failure fetching "amsmath.sty" from network (1/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: No such host is known. (os error 11001)
+warning: failure fetching "amsmath.sty" from network (2/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: No such host is known. (os error 11001)
+warning: failure fetching "amsmath.sty" from network (3/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: No such host is known. (os error 11001)
+warning: open of input amsmath.sty failed
+caused by: failed to download "amsmath.sty"; please check your network connection.
+note: downloading amsmath.sty
+warning: failure fetching "amsmath.sty" from network (1/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: No such host is known. (os error 11001)
+warning: failure fetching "amsmath.sty" from network (2/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: No such host is known. (os error 11001)
+warning: failure fetching "amsmath.sty" from network (3/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: No such host is known. (os error 11001)
+warning: open of input amsmath.sty failed
+caused by: failed to download "amsmath.sty"; please check your network connection.
+note: downloading amsmath.sty
+warning: failure fetching "amsmath.sty" from network (1/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: No such host is known. (os error 11001)
+warning: failure fetching "amsmath.sty" from network (2/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: No such host is known. (os error 11001)
+warning: failure fetching "amsmath.sty" from network (3/3)
+caused by: error sending request for url (https://relay.fullyjustified.net/default_bundle_v33.tar)
+caused by: client error (Connect)
+caused by: dns error
+caused by: No such host is known. (os error 11001)
+warning: open of input amsmath.sty failed
+caused by: failed to download "amsmath.sty"; please check your network connection.
+error: paper.tex:3: ! LaTeX Error: File `amsmath.sty' not found.
+note: Writing `results/manuscript/a05ce8e2d05c55358e299bdc\paper.log` (2.4892578125 KiB)
+error: something bad happened inside XeTeX; its output follows:
+
+===============================================================================
+(paper.tex
+LaTeX2e <2021-11-15> patch level 1
+L3 programming layer <2022-02-24> (IEEEtran.cls
+Document Class: IEEEtran 2015/08/26 V1.8b by Michael Shell
+-- See the "IEEEtran_HOWTO" manual for usage information.
+-- http://www.michaelshell.org/tex/ieeetran/
+
+LaTeX Font Warning: Font shape `TU/ptm/m/n' undefined
+(Font)              using `TU/lmr/m/n' instead on input line 503.
+
+-- Using 8.5in x 11in (letter) paper.
+-- Using DVI output.
+-- This is a 10 point document.
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/n' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/m/it' undefined
+(Font)              using `TU/ptm/m/n' instead on input line 1090.
+
+
+LaTeX Font Warning: Font shape `TU/ptm/bx/it' undefined
+(Font)              using `TU/ptm/bx/n' instead on input line 1090.
+
+)
+! ! LaTeX Error: File `amsmath.sty' not found..
+\@missingfileerror ...or: File `#1.#2' not found.}
+                                                  
+l.3 \newtheorem
+               {proposition}{Proposition}
+No pages of output.
+Transcript written on paper.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified

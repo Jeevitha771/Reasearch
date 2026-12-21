@@ -1,0 +1,48 @@
+{
+  "coverage_violations": 0,
+  "covered": 1500,
+  "fallbacks": 2,
+  "forced_uniform": 0,
+  "high_guard_vs_practical_mse": {
+    "high": -0.00023660512944703838,
+    "low": -0.0013582697246709338,
+    "mean": -0.0007542379753331522
+  },
+  "low_guard_vs_practical_mse": {
+    "high": 0.07264806357715797,
+    "low": 0.040737154635518094,
+    "mean": 0.053260117416717934
+  },
+  "matched_directional_better": 5,
+  "matched_mse_better": 5,
+  "median_ratio_range": [
+    3.212502319918879,
+    3.38831990705529
+  ],
+  "practical_directional_better": 4,
+  "practical_expected_mse_better": 4,
+  "practical_mse_better": 4,
+  "practical_mse_budgets_favor_guard": [
+    5000,
+    10000,
+    20000
+  ],
+  "practical_mse_budgets_favor_uniform": [
+    1000
+  ],
+  "practical_mse_budgets_span_zero": [
+    2000
+  ],
+  "practical_mse_interval_favors_guard": 3,
+  "practical_mse_interval_favors_uniform": 1,
+  "trace_comparisons": {
+    "practical_trace": {
+      "directional_variance": 4,
+      "mse": 4
+    },
+    "trace_reference": {
+      "directional_variance": 5,
+      "mse": 5
+    }
+  }
+}

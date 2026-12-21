@@ -1,0 +1,427 @@
+{
+  "analysis_id": "e334ba396a71751f6f41525e",
+  "figure_hashes": {
+    "common-states.png": "7fef7a6acd72c872060a70a6944fe99d966509559a55dd1e347f0bcd17239d8b",
+    "heldout-ap.png": "154d5213d6e5322d1e007fdbb2366ae48da664c18aff718c4922aca80a50466e"
+  },
+  "inputs": {
+    "docs/sources.csv": "df48cce85fbccf14ed9bba97de1ec07f71bcba7d3637f97295935fea47fe77a8",
+    "manuscript/paper.tex": "0420578551d6a1bfef7d3f7eec77fe99877ba102464d9f994db5ad80ad55c0f8",
+    "results/analysis/e334ba396a71751f6f41525e/manifest.json": "381b2312d3e81506eb1ac26241a883b40feb21de1d16bf05f51cdf05de4b319d",
+    "results/analysis/e334ba396a71751f6f41525e/summary.json": "637f88e86c8b1e89101503a7d8ca2a349e86b70eb603516481ae7a729af5bfea",
+    "results/evaluation/0cb581a12fb5e83c8e76890d/primary/completion-lock.json": "0b5acddfd1404016e778424d1d0a1b85a21ab9f083621179c3bd31d8ccac5138",
+    "results/evaluation/0cb581a12fb5e83c8e76890d/protocol.json": "8759e8c469a04e841dfe54b5abb0486f60910ad108fd2d0108228f40ebf21752",
+    "results/fixed-states/989acf6a500a96a47177b3d3/manifest.json": "cea5d022c62dd80c00669f6124a817db90d40d7cf6ca5ba4e930b8d0cf77d8f4",
+    "results/pilot-report/107fcea5b4c4f8dd/summary.json": "8a5ca30ac58a4d06ea3461de8fc4e852bcfed27f9b2686d96bf17a429d2afa52",
+    "scripts/audit_result_sources.py": "c5e6a15bca608079154895715e1cef759bac9496765a304ff86c53a11a745a92",
+    "src/foqfl/protection.py": "32a58f7e332dc792901eb615ac58365e6b89c8f64d0ecd08e95f5a58afe3451d"
+  },
+  "source_review": {
+    "cited_keys": [
+      "bertsimas2004",
+      "chen2021",
+      "clopper1934",
+      "gu2021",
+      "kubler2020",
+      "maurer2009",
+      "moussa2023",
+      "qu2025",
+      "ren2018",
+      "sagawa2020",
+      "schuld2019",
+      "wdbc1993",
+      "wireless2026"
+    ],
+    "entries": 13,
+    "unresolved": [
+      "gemini_leads",
+      "qu2025",
+      "qu_daqfl_equations"
+    ]
+  },
+  "status": "passed",
+  "study": "simulated WDBC",
+  "tables": {
+    "tab:budget": {
+      "headings": [
+        "Method",
+        "Fwd.",
+        "Dir.",
+        "Pilot",
+        "Prod.",
+        "Total"
+      ],
+      "rows": [
+        [
+          "Guarded",
+          "96",
+          "128",
+          "384",
+          "1,392",
+          "2,000"
+        ],
+        [
+          "Matched uniform",
+          "96",
+          "128",
+          "384",
+          "1,392",
+          "2,000"
+        ],
+        [
+          "Matched trace",
+          "96",
+          "128",
+          "384",
+          "1,392",
+          "2,000"
+        ],
+        [
+          "Practical trace",
+          "96",
+          "0",
+          "384",
+          "1,520",
+          "2,000"
+        ],
+        [
+          "Practical uniform",
+          "96",
+          "0",
+          "0",
+          "1,904",
+          "2,000"
+        ]
+      ],
+      "source": "phase-09 stage summary checked against frozen protocol"
+    },
+    "tab:holdout": {
+      "headings": [
+        "Method",
+        "AP",
+        "Malig. recall",
+        "Macro-F1"
+      ],
+      "rows": [
+        [
+          "Guarded",
+          "0.924",
+          "0.713",
+          "0.849"
+        ],
+        [
+          "Matched uniform",
+          "0.925",
+          "0.719",
+          "0.851"
+        ],
+        [
+          "Practical uniform",
+          "0.925",
+          "0.719",
+          "0.850"
+        ]
+      ],
+      "source": "locked endpoint means"
+    },
+    "tab:mse": {
+      "headings": [
+        "Method",
+        "Summed",
+        "Per angle",
+        "Normalized"
+      ],
+      "rows": [
+        [
+          "Guarded",
+          "0.05110",
+          "0.00639",
+          "0.209"
+        ],
+        [
+          "Matched uniform",
+          "0.06275",
+          "0.00784",
+          "0.257"
+        ],
+        [
+          "Matched trace",
+          "0.07130",
+          "0.00891",
+          "0.290"
+        ],
+        [
+          "Practical trace",
+          "0.06806",
+          "0.00851",
+          "0.279"
+        ],
+        [
+          "Practical uniform",
+          "0.04821",
+          "0.00603",
+          "0.197"
+        ]
+      ],
+      "source": "phase-16 fixed MSE"
+    },
+    "tab:variance": {
+      "headings": [
+        "Uniform",
+        "Guarded",
+        "Reference",
+        "$\\Delta$",
+        "Increases"
+      ],
+      "rows": [
+        [
+          "Practical uniform",
+          "0.00520",
+          "0.00510",
+          "+0.00011",
+          "166/268"
+        ],
+        [
+          "Matched uniform",
+          "0.00520",
+          "0.00699",
+          "-0.00178",
+          "0/268"
+        ]
+      ],
+      "source": "phase-16 fixed directional audit"
+    }
+  },
+  "values": {
+    "APBootHigh": {
+      "formatted": "+0.12",
+      "raw": 0.11986934463573697,
+      "source": "paired primary AP APBootHigh, converted to percentage points"
+    },
+    "APBootLow": {
+      "formatted": "-0.34",
+      "raw": -0.33657863563284973,
+      "source": "paired primary AP APBootLow, converted to percentage points"
+    },
+    "APEffect": {
+      "formatted": "-0.10",
+      "raw": -0.09637778508813866,
+      "source": "paired primary AP APEffect, converted to percentage points"
+    },
+    "APTHigh": {
+      "formatted": "+0.18",
+      "raw": 0.18354216239586013,
+      "source": "paired primary AP APTHigh, converted to percentage points"
+    },
+    "APTLow": {
+      "formatted": "-0.38",
+      "raw": -0.3762977325721374,
+      "source": "paired primary AP APTLow, converted to percentage points"
+    },
+    "Angles": {
+      "formatted": "8",
+      "raw": 8,
+      "source": "protocol config.angles"
+    },
+    "BatchSize": {
+      "formatted": "1",
+      "raw": 1,
+      "source": "protocol config.batch_size"
+    },
+    "Cells": {
+      "formatted": "48",
+      "raw": 48,
+      "source": "frozen production-cell budget"
+    },
+    "Clients": {
+      "formatted": "3",
+      "raw": 3,
+      "source": "protocol config.clients"
+    },
+    "CommonDraws": {
+      "formatted": "270",
+      "raw": 270,
+      "source": "phase-16 summary fixed full_groups"
+    },
+    "CommonStates": {
+      "formatted": "9",
+      "raw": 9,
+      "source": "phase-16 summary fixed states"
+    },
+    "CompletedCells": {
+      "formatted": "30",
+      "raw": 30,
+      "source": "locked summary completed_cells"
+    },
+    "CoveredFamilies": {
+      "formatted": "831",
+      "raw": 831,
+      "source": "phase-16 summary fixed covered families"
+    },
+    "CoveredViolations": {
+      "formatted": "0",
+      "raw": 0,
+      "source": "phase-16 summary fixed covered guard violations"
+    },
+    "DefinedFamilies": {
+      "formatted": "831",
+      "raw": 831,
+      "source": "phase-16 summary fixed defined families"
+    },
+    "DefinedPairs": {
+      "formatted": "268",
+      "raw": 268,
+      "source": "phase-16 summary fixed defined directional pairs"
+    },
+    "DevSeeds": {
+      "formatted": "3",
+      "raw": 3,
+      "source": "fixed-state manifest seeds"
+    },
+    "EvaluationTime": {
+      "formatted": "0.26",
+      "raw": 0.2640237999949022,
+      "source": "locked summary evaluation_seconds"
+    },
+    "EvaluationTotal": {
+      "formatted": "2,641,920",
+      "raw": 2641920,
+      "source": "locked summary evaluation_shots"
+    },
+    "ExactSettings": {
+      "formatted": "5,355",
+      "raw": 5355,
+      "source": "phase-16 summary fixed offline exact settings"
+    },
+    "ForcedUniform": {
+      "formatted": "1",
+      "raw": 1,
+      "source": "phase-16 summary fixed full draws forced uniform"
+    },
+    "FullRepeats": {
+      "formatted": "30",
+      "raw": 30,
+      "source": "fixed-state manifest full_repeats"
+    },
+    "GuardMSE": {
+      "formatted": "0.05110",
+      "raw": 0.05109537658609733,
+      "source": "phase-16 fixed.mean_mse.guarded_box"
+    },
+    "HarmPower": {
+      "formatted": "12",
+      "raw": 12,
+      "source": "phase-16 directional tolerance source"
+    },
+    "HoldoutSplit": {
+      "formatted": "11",
+      "raw": 11,
+      "source": "protocol split.split_seed"
+    },
+    "LearningRate": {
+      "formatted": "0.1",
+      "raw": 0.1,
+      "source": "protocol config.learning_rate"
+    },
+    "MatchedIncreases": {
+      "formatted": "0",
+      "raw": 0,
+      "source": "phase-16 summary fixed matched directional increases"
+    },
+    "MatchedMSE": {
+      "formatted": "0.06275",
+      "raw": 0.06274946029584674,
+      "source": "phase-16 fixed.mean_mse.uniform_reference"
+    },
+    "NumericFallbacks": {
+      "formatted": "0",
+      "raw": 0,
+      "source": "phase-16 summary fixed numerical fallbacks"
+    },
+    "PracticalIncreases": {
+      "formatted": "166",
+      "raw": 166,
+      "source": "phase-16 summary fixed practical directional increases"
+    },
+    "PracticalMSE": {
+      "formatted": "0.04821",
+      "raw": 0.048206838536969394,
+      "source": "phase-16 fixed.mean_mse.practical_uniform"
+    },
+    "ProxyExamples": {
+      "formatted": "2",
+      "raw": 2,
+      "source": "protocol config.proxy_examples"
+    },
+    "Qubits": {
+      "formatted": "4",
+      "raw": 4,
+      "source": "protocol config.qubits"
+    },
+    "RoundDelta": {
+      "formatted": "0.05",
+      "raw": 0.05,
+      "source": "protection.summarize_pilots round_delta default"
+    },
+    "RoundingFallbacks": {
+      "formatted": "0",
+      "raw": 0,
+      "source": "phase-16 summary fixed rounding fallbacks"
+    },
+    "ScoreThreshold": {
+      "formatted": "0.5",
+      "raw": 0.5,
+      "source": "protocol evaluation threshold"
+    },
+    "Skew": {
+      "formatted": "0.1",
+      "raw": 0.1,
+      "source": "protocol config.label_skew_alpha"
+    },
+    "TestRows": {
+      "formatted": "86",
+      "raw": 86,
+      "source": "phase-16 verified test split size"
+    },
+    "TestSeeds": {
+      "formatted": "10",
+      "raw": 10,
+      "source": "phase-16 paired AP seed count"
+    },
+    "TestShotsPerRow": {
+      "formatted": "1,024",
+      "raw": 1024,
+      "source": "protocol evaluation.shots_per_row"
+    },
+    "TrainRounds": {
+      "formatted": "30",
+      "raw": 30,
+      "source": "protocol config.rounds"
+    },
+    "TrainRows": {
+      "formatted": "398",
+      "raw": 398,
+      "source": "phase-16 verified train split size"
+    },
+    "TrainingTime": {
+      "formatted": "20.85",
+      "raw": 20.8542041000037,
+      "source": "locked summary training_seconds"
+    },
+    "TrainingTotal": {
+      "formatted": "1,800,000",
+      "raw": 1800000,
+      "source": "locked summary training_shots"
+    },
+    "UndefinedDraws": {
+      "formatted": "2",
+      "raw": 2,
+      "source": "phase-16 summary fixed undefined direction"
+    },
+    "ValidationRows": {
+      "formatted": "85",
+      "raw": 85,
+      "source": "phase-16 verified validation split size"
+    }
+  }
+}

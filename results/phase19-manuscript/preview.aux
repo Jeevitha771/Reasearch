@@ -1,0 +1,90 @@
+\relax 
+\citation{chen2021}
+\citation{wireless2026}
+\citation{qu2025}
+\citation{kubler2020}
+\citation{gu2021}
+\citation{moussa2023}
+\citation{ren2018}
+\citation{sagawa2020}
+\citation{clopper1934}
+\citation{maurer2009}
+\citation{bertsimas2004}
+\citation{schuld2019}
+\@writefile{toc}{\contentsline {section}{\numberline {I}Introduction and Related Work}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {II}Estimator and Covariance}{1}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-A}}Fixed training objective}{1}{}\protected@file@percent }
+\newlabel{eq:gradient}{{1}{1}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {II-B}}Forward and production covariance}{1}{}\protected@file@percent }
+\citation{wdbc1993}
+\newlabel{eq:totalcov}{{4}{2}}
+\@writefile{toc}{\contentsline {section}{\numberline {III}Conditional Guard}{2}{}\protected@file@percent }
+\newlabel{eq:budgetguard}{{5}{2}}
+\@writefile{toc}{\contentsline {paragraph}{\numberline {\mbox  {III-}0a}Round pseudocode}{2}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {IV}Simulation Protocol}{2}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces WDBC pipeline from the fixed cohort split to final scoring. Training-forward, proxy, pilot and production draws use separate streams. Production outcomes are fresh conditional on the assigned counts. The server broadcasts the updated parameters for the next round.}}{3}{}\protected@file@percent }
+\newlabel{fig:flow}{{1}{3}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces PennyLane WDBC ansatz queued by the implemented circuit. Four input angles encode the features. Two layers apply independent Y rotations and an ordered CNOT ring. The simulator samples the Z-basis outcome distribution on wire 3.}}{3}{}\protected@file@percent }
+\newlabel{fig:circuit}{{2}{3}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Training class counts by simulated hospital for the locked WDBC cohort. The Dirichlet partition used concentration 0.1{} and seed 11{} for the cohort split and hospital partition.}}{4}{}\protected@file@percent }
+\newlabel{fig:hospitals}{{3}{4}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Pre-update training-batch loss across ten paired seeds of the locked run. Lines are unsmoothed means, and markers show selected recorded rounds. Shading is the pointwise 95\% bootstrap interval over seeds on the fixed cohort. The inset enlarges the marked rounds and shows the same means. The small differences on the full scale are genuine.}}{4}{}\protected@file@percent }
+\newlabel{fig:loss}{{4}{4}}
+\@writefile{toc}{\contentsline {section}{\numberline {V}Results}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-A}}Training and development validation trajectories}{4}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {I}{\ignorespaces All-in measurements per training round}}{4}{}\protected@file@percent }
+\newlabel{tab:budget}{{I}{4}}
+\@writefile{lot}{\contentsline {table}{\numberline {II}{\ignorespaces Common-state gradient MSE}}{4}{}\protected@file@percent }
+\newlabel{tab:mse}{{II}{4}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-B}}Shared-state error and protected variance}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-C}}Locked holdout and measured costs}{4}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Exact-simulator validation metrics in the exploratory pilot at initialization and after each update. Means and observed seed ranges use three paired splits, each with 60 reporting cases. Methods share an initialization within each split. Many thresholded outcomes tie across methods. Insets enlarge the marked windows and show the same means.}}{5}{}\protected@file@percent }
+\newlabel{fig:validation}{{5}{5}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Guarded minus each baseline for pre-update sampled training-batch loss. The dashed line marks zero. Ribbons are pointwise 95\% percentile intervals for the mean over ten paired training seeds.}}{5}{}\protected@file@percent }
+\newlabel{fig:loss-paired}{{6}{5}}
+\@writefile{lot}{\contentsline {table}{\numberline {III}{\ignorespaces Exact conditional protected variance}}{5}{}\protected@file@percent }
+\newlabel{tab:variance}{{III}{5}}
+\@writefile{lot}{\contentsline {table}{\numberline {IV}{\ignorespaces Locked holdout means over paired seeds}}{5}{}\protected@file@percent }
+\newlabel{tab:holdout}{{IV}{5}}
+\@writefile{lot}{\contentsline {table}{\numberline {V}{\ignorespaces Mean gradient MSE in the paired budget sweep by method. G is Guarded, MU and PU are matched and practical uniform, and MT and PT are matched and practical trace.}}{5}{}\protected@file@percent }
+\newlabel{tab:sweep}{{V}{5}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Development validation contrasts after each number of completed updates, including initialization. Curves give mean guarded-minus-baseline differences in percentage points and ribbons give the observed range across three paired splits. All panels in a row share a scale. Dashed lines mark zero.}}{6}{}\protected@file@percent }
+\newlabel{fig:validation-paired}{{7}{6}}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Exact conditional production variance along the estimated direction. Points are means of paired guarded-minus-reference differences within each development seed. The dashed line marks zero. Increases are differences above the audit cutoff among 268{} defined draws per reference. The horizontal scale is in thousandths of squared gradient units.}}{6}{}\protected@file@percent }
+\newlabel{fig:common}{{8}{6}}
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces Measured training shots per round across the 900 locked checkpoints. Each method used 2,000 shots per round. Hatching marks the proxy and pilot measurements charged and discarded by matched uniform.}}{6}{}\protected@file@percent }
+\newlabel{fig:measurements}{{9}{6}}
+\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces Production shots per hospital and angle, summed over examples in the round batch and over both shifts. Panel (a) uses the same seed and round for all methods. Panel (b) averages 300 logged rounds per method, covering 30{} rounds for each of 10{} training seeds. Both panels share the same color scale.}}{7}{}\protected@file@percent }
+\newlabel{fig:allocation}{{10}{7}}
+\@writefile{lof}{\contentsline {figure}{\numberline {11}{\ignorespaces Locked holdout average precision (AP) differences in percentage points for Guarded relative to each uniform baseline. Points show the 10{} paired training seeds. The summary panel shows mean differences and exploratory 95\% percentile bootstrap intervals over whole seed pairs on the same cohort. Dashed lines mark zero.}}{7}{}\protected@file@percent }
+\newlabel{fig:holdout}{{11}{7}}
+\@writefile{lof}{\contentsline {figure}{\numberline {12}{\ignorespaces Confusion matrices on the same 86{} locked cases across 10{} trained seeds per method. A score of 0.5{} or higher predicts malignant. Each cell shows the percentage within the true class and the mean count per training seed in parentheses.}}{7}{}\protected@file@percent }
+\newlabel{fig:confusion}{{12}{7}}
+\@writefile{lof}{\contentsline {figure}{\numberline {13}{\ignorespaces Paired fixed-state WDBC sweep. Error is squared gradient error relative to the exact batch gradient. Protected variance is the exact conditional production variance along the shared estimated direction on defined draws. Time is the mean of per-seed median CPU simulator round times. Ribbons are pointwise 95\% seed-block bootstrap intervals over 10 seeds.}}{8}{}\protected@file@percent }
+\newlabel{fig:sweep-performance}{{13}{8}}
+\@writefile{lof}{\contentsline {figure}{\numberline {14}{\ignorespaces Paired guarded-minus-baseline effects for summed gradient MSE and protected variance. Dashed lines mark zero. Ribbons are pointwise 95\% percentile intervals resampling whole seed blocks with their checkpoints and repeats. The right panel enlarges the practical-uniform MSE contrast from 2,000 shots onward.}}{8}{}\protected@file@percent }
+\newlabel{fig:sweep-paired}{{14}{8}}
+\@writefile{lof}{\contentsline {figure}{\numberline {15}{\ignorespaces Directional increases count differences above the same audit cutoff relative to each uniform reference, among defined paired draws. The scheduler panel uses a smaller vertical scale to show reference returns, including forced uniform and fallback. Fallback covers numerical, rounding and undefined-direction outcomes.}}{8}{}\protected@file@percent }
+\newlabel{fig:sweep-risk}{{15}{8}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {\mbox  {V-D}}Paired development shot-budget sweep}{8}{}\protected@file@percent }
+\bibstyle{IEEEtran}
+\bibdata{generated/references}
+\bibcite{chen2021}{1}
+\bibcite{wireless2026}{2}
+\bibcite{qu2025}{3}
+\bibcite{kubler2020}{4}
+\bibcite{gu2021}{5}
+\bibcite{moussa2023}{6}
+\bibcite{ren2018}{7}
+\bibcite{sagawa2020}{8}
+\bibcite{clopper1934}{9}
+\bibcite{maurer2009}{10}
+\bibcite{bertsimas2004}{11}
+\bibcite{schuld2019}{12}
+\bibcite{wdbc1993}{13}
+\@writefile{toc}{\contentsline {section}{\numberline {VI}Discussion}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VII}Limitations, Ethics, and Availability}{9}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {VIII}Conclusion}{9}{}\protected@file@percent }
+\newlabel{page:refs}{{VIII}{9}}
+\@writefile{toc}{\contentsline {section}{References}{9}{}\protected@file@percent }
+\gdef \@abspage@last{9}

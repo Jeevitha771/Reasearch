@@ -1,0 +1,52 @@
+........FF.......                                                        [100%]
+================================== FAILURES ===================================
+_ test_gamma_small_integer_allocations_against_exhaustive_optimum[v1-lo1-hi1-caps1-1.5] _
+
+gamma = 1.5, v = [4, 13, 1], lo = [0.15, 0.6, 0.4], hi = [0.45, 0.8, 0.55]
+caps = [5, 6, 7]
+
+    @pytest.mark.parametrize("gamma", [0., 0.5, 1.5, 3.])
+    @pytest.mark.parametrize("v, lo, hi, caps", [
+        ([1, 9, 4], [0, .05, .85], [.2, .6, 1.], [9, 9, 9]),
+        ([4, 13, 1], [.15, .6, .4], [.45, .8, .55], [5, 6, 7]),
+    ])
+    def test_gamma_small_integer_allocations_against_exhaustive_optimum(gamma, v, lo, hi, caps):
+        result = allocate_gamma(v, 12, lower=lo, upper=hi, gamma=gamma, maximum=caps)
+        assert result.dcp and result.solver_status in ("optimal", "optimal_inaccurate")
+        assert result.status != AllocationStatus.NUMERICAL_FALLBACK
+        feasible = []
+        for counts in product(*(range(2, cap + 1) for cap in caps)):
+            if sum(counts) == 12 and gamma_change(counts, result.reference, lo, hi, gamma) <= result.tolerance:
+                feasible.append(trace_objective(v, counts))
+>       assert len(feasible) > 1
+E       assert 1 > 1
+E        +  where 1 = len([4.5])
+
+tests\test_gamma.py:50: AssertionError
+_ test_gamma_small_integer_allocations_against_exhaustive_optimum[v1-lo1-hi1-caps1-3.0] _
+
+gamma = 3.0, v = [4, 13, 1], lo = [0.15, 0.6, 0.4], hi = [0.45, 0.8, 0.55]
+caps = [5, 6, 7]
+
+    @pytest.mark.parametrize("gamma", [0., 0.5, 1.5, 3.])
+    @pytest.mark.parametrize("v, lo, hi, caps", [
+        ([1, 9, 4], [0, .05, .85], [.2, .6, 1.], [9, 9, 9]),
+        ([4, 13, 1], [.15, .6, .4], [.45, .8, .55], [5, 6, 7]),
+    ])
+    def test_gamma_small_integer_allocations_against_exhaustive_optimum(gamma, v, lo, hi, caps):
+        result = allocate_gamma(v, 12, lower=lo, upper=hi, gamma=gamma, maximum=caps)
+        assert result.dcp and result.solver_status in ("optimal", "optimal_inaccurate")
+        assert result.status != AllocationStatus.NUMERICAL_FALLBACK
+        feasible = []
+        for counts in product(*(range(2, cap + 1) for cap in caps)):
+            if sum(counts) == 12 and gamma_change(counts, result.reference, lo, hi, gamma) <= result.tolerance:
+                feasible.append(trace_objective(v, counts))
+>       assert len(feasible) > 1
+E       assert 1 > 1
+E        +  where 1 = len([4.5])
+
+tests\test_gamma.py:50: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_gamma.py::test_gamma_small_integer_allocations_against_exhaustive_optimum[v1-lo1-hi1-caps1-1.5]
+FAILED tests/test_gamma.py::test_gamma_small_integer_allocations_against_exhaustive_optimum[v1-lo1-hi1-caps1-3.0]
+2 failed, 15 passed in 10.47s

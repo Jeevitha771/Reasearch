@@ -1,0 +1,191 @@
+{
+  "frozen_utc": "2026-12-20T14:40:10.649782+00:00",
+  "panel_id": "0cb581a12fb5e83c8e76890d",
+  "plan": {
+    "code_version": "0.1.0+774b4130f797fb98799a88057a88ec432d5e7beeba2468763c1833417d47dd9a",
+    "config": {
+      "angles": 8,
+      "batch_size": 1,
+      "clients": 3,
+      "dataset": "wdbc",
+      "direction_threshold": 1e-10,
+      "forward_shots": 32,
+      "label_skew_alpha": 0.1,
+      "learning_rate": 0.1,
+      "min_production_per_sign": 2,
+      "pilot_shots_per_sign": 8,
+      "proxy_examples": 2,
+      "proxy_forward_shots": 16,
+      "proxy_shots_per_sign": 3,
+      "qubits": 4,
+      "rounds": 30,
+      "seeds": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "shots_per_round": 2000
+    },
+    "config_sha256": "395c312151dd955f1895c8e103200522a6fb90142d4d5637c4383c79b29cf4e8",
+    "eligible_methods": [
+      "guarded_box",
+      "uniform_reference",
+      "practical_uniform"
+    ],
+    "environment": {
+      "clarabel": "0.11.1",
+      "cvxpy": "1.10.0",
+      "numpy": "2.5.5",
+      "pennylane": "0.45.1",
+      "python": "3.12.16",
+      "scikit-learn": "1.10.0",
+      "scipy": "1.18.1"
+    },
+    "evaluation": {
+      "malignant_at_or_above": 0.5,
+      "primary": {
+        "contrast": [
+          "guarded_box",
+          "practical_uniform"
+        ],
+        "estimator": "mean seed-level paired difference",
+        "metric": "average_precision"
+      },
+      "reports": "aggregate metrics, costs and timings only, no held-out rows, labels or predictions",
+      "rng_address": [
+        0
+      ],
+      "rng_pairing": "same independent evaluation seed and row order for the three methods within each seed",
+      "rng_stream": "FINAL_EVALUATION",
+      "score": "(1+f_hat)/2",
+      "secondary_contrast": [
+        "guarded_box",
+        "uniform_reference"
+      ],
+      "secondary_metrics": [
+        "malignant_recall",
+        "macro_f1"
+      ],
+      "shots_per_row": 1024,
+      "stage": "one finite-shot final readout on every held-out row after the training seal",
+      "uncertainty": "two-sided 95% paired Student t intervals across training seeds, conditional on one cohort"
+    },
+    "evaluation_seeds": {
+      "101": 15001,
+      "102": 15002,
+      "103": 15003,
+      "104": 15004,
+      "105": 15005,
+      "106": 15006,
+      "107": 15007,
+      "108": 15008,
+      "109": 15009,
+      "110": 15010
+    },
+    "experiment": "paired_wdbc_holdout",
+    "known_exploratory_results": {
+      "development_seeds": [
+        11,
+        22,
+        33
+      ],
+      "guarded_vs_practical_dev_ap": [
+        0.0,
+        -0.0071062838319227994,
+        0.0
+      ],
+      "optional_noisy_development": "phase 13 measured one-factor stress results, no noisy arm selected",
+      "phase_09_sha256": "8a5ca30ac58a4d06ea3461de8fc4e852bcfed27f9b2686d96bf17a429d2afa52",
+      "phase_09_summary": "results/pilot-report/107fcea5b4c4f8dd/summary.json",
+      "relationship": "prospective freeze for this holdout evaluation after prior development",
+      "shared_state_guarded_mse": 0.05109537658609733,
+      "shared_state_practical_uniform_mse": 0.048206838536969394,
+      "source_sha256": "b1b4b22c5ce43f273a96c97e3f5237dc803b7822d88db021fcbeed5bd975b8b2",
+      "source_summary": "results/training/107fcea5b4c4f8dd/80096ebdb661d471186d4c7d/summary.json"
+    },
+    "schema": 1,
+    "selection_rules": {
+      "completion": "all frozen primary cells evaluated, results hash-locked, no retuning on this holdout",
+      "exclusion_reason": "bounded primary comparison of the original guard and its two required uniform references",
+      "exclusions": [
+        "trace-only arms",
+        "classical",
+        "optional adaptive and noisy variants",
+        "synthetic CTG"
+      ],
+      "failed_cell": "pause this shard, retain committed work, retry same seed and config only",
+      "hyperparameters": "reuse the documented development pilot without a new search",
+      "methods": "guarded, equal production and equal all-in cost controls for the primary research comparison",
+      "seed_or_case_exclusions": "none after the existing data audit",
+      "unlock": "audit and seal all planned training cells before any test scoring"
+    },
+    "shards": {
+      "primary": {
+        "methods": [
+          "guarded_box",
+          "uniform_reference",
+          "practical_uniform"
+        ],
+        "seeds": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ]
+      }
+    },
+    "split": {
+      "dataset": "scikit-learn WDBC public benchmark",
+      "hospital_seed": 11,
+      "limitation": "holdout was sealed for split 11 and may overlap development in splits 22 and 33",
+      "pairing": "same cohort, sites, initial parameters and round batches within a seed",
+      "preprocessing": "standardization, PCA and ranges fitted on training rows only",
+      "split_seed": 11,
+      "strategy": "fixed phase-08 seed-11 stratified 70/15/15 after the existing duplicate audit",
+      "validation_pool": "phase-08 split after reserving 60 development metric rows",
+      "validation_pool_seed": 11
+    },
+    "training": {
+      "budget_per_round_by_method": {
+        "guarded_box": {
+          "cells": 48,
+          "direction": 128,
+          "forward": 96,
+          "pilots": 384,
+          "production": 1392
+        },
+        "practical_uniform": {
+          "cells": 48,
+          "direction": 0,
+          "forward": 96,
+          "pilots": 0,
+          "production": 1904
+        },
+        "uniform_reference": {
+          "cells": 48,
+          "direction": 128,
+          "forward": 96,
+          "pilots": 384,
+          "production": 1392
+        }
+      },
+      "checkpoint_selection": "final update at round 30 for every eligible method",
+      "early_stopping": false,
+      "guard_fallback": "retain scheduler reference fallbacks and their actual costs",
+      "preparation": "three simulated Dirichlet sites, one row per site, training size weights"
+    }
+  }
+}

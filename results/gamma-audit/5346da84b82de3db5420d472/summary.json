@@ -1,0 +1,745 @@
+{
+  "conditions": [
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": null,
+      "interval": "clopper_pearson",
+      "max_true_directional_change": -6.754395862029118e-05,
+      "mean_estimated_trace_change": -0.009334541959982007,
+      "mean_protected_interval_width": 0.004934132519980415,
+      "mean_true_trace_change": -0.005523712705099422,
+      "pilot_fraction": 0.096,
+      "pilot_shots_per_sign": 4,
+      "positive_full_box_scores": 0,
+      "shots_per_round": {
+        "pilot": 192,
+        "production": 1584,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 36
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 0,
+      "uniform_returned_fraction": 0.0
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 0.25,
+      "interval": "clopper_pearson",
+      "max_true_directional_change": -3.6641653649066524e-06,
+      "mean_estimated_trace_change": -0.011513981613098708,
+      "mean_protected_interval_width": 0.004934132519980415,
+      "mean_true_trace_change": -0.008214640414244157,
+      "pilot_fraction": 0.096,
+      "pilot_shots_per_sign": 4,
+      "positive_full_box_scores": 28,
+      "shots_per_round": {
+        "pilot": 192,
+        "production": 1584,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 36
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 0,
+      "uniform_returned_fraction": 0.0
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 0.5,
+      "interval": "clopper_pearson",
+      "max_true_directional_change": -3.6641653649066524e-06,
+      "mean_estimated_trace_change": -0.009831939377552924,
+      "mean_protected_interval_width": 0.004934132519980415,
+      "mean_true_trace_change": -0.008704418518993642,
+      "pilot_fraction": 0.096,
+      "pilot_shots_per_sign": 4,
+      "positive_full_box_scores": 21,
+      "shots_per_round": {
+        "pilot": 192,
+        "production": 1584,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 36
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 0,
+      "uniform_returned_fraction": 0.0
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 1.0,
+      "interval": "clopper_pearson",
+      "max_true_directional_change": -3.6641653649066524e-06,
+      "mean_estimated_trace_change": -0.009239094400360595,
+      "mean_protected_interval_width": 0.004934132519980415,
+      "mean_true_trace_change": -0.007842227721432077,
+      "pilot_fraction": 0.096,
+      "pilot_shots_per_sign": 4,
+      "positive_full_box_scores": 0,
+      "shots_per_round": {
+        "pilot": 192,
+        "production": 1584,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 36
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 0,
+      "uniform_returned_fraction": 0.0
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": null,
+      "interval": "empirical_bernstein",
+      "max_true_directional_change": 0.0,
+      "mean_estimated_trace_change": -0.0015562001092262738,
+      "mean_protected_interval_width": 0.004995506557646136,
+      "mean_true_trace_change": 0.005764196449155629,
+      "pilot_fraction": 0.096,
+      "pilot_shots_per_sign": 4,
+      "positive_full_box_scores": 0,
+      "shots_per_round": {
+        "pilot": 192,
+        "production": 1584,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "forced_uniform": 16,
+        "guarded": 13,
+        "numerical_fallback": 7
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 16,
+      "uniform_returned": 23,
+      "uniform_returned_fraction": 0.6388888888888888
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 0.25,
+      "interval": "empirical_bernstein",
+      "max_true_directional_change": 0.0,
+      "mean_estimated_trace_change": -0.010778030706422088,
+      "mean_protected_interval_width": 0.004995506557646136,
+      "mean_true_trace_change": -0.008188278429807731,
+      "pilot_fraction": 0.096,
+      "pilot_shots_per_sign": 4,
+      "positive_full_box_scores": 27,
+      "shots_per_round": {
+        "pilot": 192,
+        "production": 1584,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 33,
+        "rounding_fallback": 3
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 3,
+      "uniform_returned_fraction": 0.08333333333333333
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 0.5,
+      "interval": "empirical_bernstein",
+      "max_true_directional_change": 0.0,
+      "mean_estimated_trace_change": -0.0018776633544523203,
+      "mean_protected_interval_width": 0.004995506557646136,
+      "mean_true_trace_change": -0.0019770119782263357,
+      "pilot_fraction": 0.096,
+      "pilot_shots_per_sign": 4,
+      "positive_full_box_scores": 5,
+      "shots_per_round": {
+        "pilot": 192,
+        "production": 1584,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 24,
+        "rounding_fallback": 12
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 12,
+      "uniform_returned_fraction": 0.3333333333333333
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 1.0,
+      "interval": "empirical_bernstein",
+      "max_true_directional_change": 0.0,
+      "mean_estimated_trace_change": -0.0002883518548349419,
+      "mean_protected_interval_width": 0.004995506557646136,
+      "mean_true_trace_change": -0.00017478063419853015,
+      "pilot_fraction": 0.096,
+      "pilot_shots_per_sign": 4,
+      "positive_full_box_scores": 0,
+      "shots_per_round": {
+        "pilot": 192,
+        "production": 1584,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "forced_uniform": 16,
+        "guarded": 20
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 16,
+      "uniform_returned": 16,
+      "uniform_returned_fraction": 0.4444444444444444
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": null,
+      "interval": "clopper_pearson",
+      "max_true_directional_change": -2.5734195371763534e-05,
+      "mean_estimated_trace_change": -0.013704793541602266,
+      "mean_protected_interval_width": 0.004582930236552586,
+      "mean_true_trace_change": -0.014076529178859829,
+      "pilot_fraction": 0.192,
+      "pilot_shots_per_sign": 8,
+      "positive_full_box_scores": 0,
+      "shots_per_round": {
+        "pilot": 384,
+        "production": 1392,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 36
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 0,
+      "uniform_returned_fraction": 0.0
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 0.25,
+      "interval": "clopper_pearson",
+      "max_true_directional_change": -1.0693391749897063e-05,
+      "mean_estimated_trace_change": -0.014424562280098203,
+      "mean_protected_interval_width": 0.004582930236552586,
+      "mean_true_trace_change": -0.013929129258586007,
+      "pilot_fraction": 0.192,
+      "pilot_shots_per_sign": 8,
+      "positive_full_box_scores": 29,
+      "shots_per_round": {
+        "pilot": 384,
+        "production": 1392,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 36
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 0,
+      "uniform_returned_fraction": 0.0
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 0.5,
+      "interval": "clopper_pearson",
+      "max_true_directional_change": -9.609809527862227e-06,
+      "mean_estimated_trace_change": -0.013807250886592229,
+      "mean_protected_interval_width": 0.004582930236552586,
+      "mean_true_trace_change": -0.013787534521782331,
+      "pilot_fraction": 0.192,
+      "pilot_shots_per_sign": 8,
+      "positive_full_box_scores": 11,
+      "shots_per_round": {
+        "pilot": 384,
+        "production": 1392,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 36
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 0,
+      "uniform_returned_fraction": 0.0
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 1.0,
+      "interval": "clopper_pearson",
+      "max_true_directional_change": -9.609809527862227e-06,
+      "mean_estimated_trace_change": -0.013622378285939927,
+      "mean_protected_interval_width": 0.004582930236552586,
+      "mean_true_trace_change": -0.013660487505875027,
+      "pilot_fraction": 0.192,
+      "pilot_shots_per_sign": 8,
+      "positive_full_box_scores": 0,
+      "shots_per_round": {
+        "pilot": 384,
+        "production": 1392,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 36
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 0,
+      "uniform_returned_fraction": 0.0
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": null,
+      "interval": "empirical_bernstein",
+      "max_true_directional_change": 0.0,
+      "mean_estimated_trace_change": -0.0014965460114182104,
+      "mean_protected_interval_width": 0.004995506557646136,
+      "mean_true_trace_change": -0.0013191435393498931,
+      "pilot_fraction": 0.192,
+      "pilot_shots_per_sign": 8,
+      "positive_full_box_scores": 0,
+      "shots_per_round": {
+        "pilot": 384,
+        "production": 1392,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "forced_uniform": 16,
+        "guarded": 13,
+        "numerical_fallback": 7
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 16,
+      "uniform_returned": 23,
+      "uniform_returned_fraction": 0.6388888888888888
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 0.25,
+      "interval": "empirical_bernstein",
+      "max_true_directional_change": 0.0,
+      "mean_estimated_trace_change": -0.013118493379208488,
+      "mean_protected_interval_width": 0.004995506557646136,
+      "mean_true_trace_change": -0.013285157542326564,
+      "pilot_fraction": 0.192,
+      "pilot_shots_per_sign": 8,
+      "positive_full_box_scores": 26,
+      "shots_per_round": {
+        "pilot": 384,
+        "production": 1392,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 33,
+        "rounding_fallback": 3
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 3,
+      "uniform_returned_fraction": 0.08333333333333333
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 0.5,
+      "interval": "empirical_bernstein",
+      "max_true_directional_change": 0.0,
+      "mean_estimated_trace_change": -0.004144913269598151,
+      "mean_protected_interval_width": 0.004995506557646136,
+      "mean_true_trace_change": -0.004422633289189908,
+      "pilot_fraction": 0.192,
+      "pilot_shots_per_sign": 8,
+      "positive_full_box_scores": 9,
+      "shots_per_round": {
+        "pilot": 384,
+        "production": 1392,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 27,
+        "rounding_fallback": 9
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 9,
+      "uniform_returned_fraction": 0.25
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 1.0,
+      "interval": "empirical_bernstein",
+      "max_true_directional_change": 0.0,
+      "mean_estimated_trace_change": -0.00035284179147782735,
+      "mean_protected_interval_width": 0.004995506557646136,
+      "mean_true_trace_change": -0.0003344323566196231,
+      "pilot_fraction": 0.192,
+      "pilot_shots_per_sign": 8,
+      "positive_full_box_scores": 0,
+      "shots_per_round": {
+        "pilot": 384,
+        "production": 1392,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "forced_uniform": 16,
+        "guarded": 20
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 16,
+      "uniform_returned": 16,
+      "uniform_returned_fraction": 0.4444444444444444
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": null,
+      "interval": "clopper_pearson",
+      "max_true_directional_change": -8.148676251620184e-05,
+      "mean_estimated_trace_change": -0.02154130236383548,
+      "mean_protected_interval_width": 0.00374002067883822,
+      "mean_true_trace_change": -0.021584262664463543,
+      "pilot_fraction": 0.384,
+      "pilot_shots_per_sign": 16,
+      "positive_full_box_scores": 0,
+      "shots_per_round": {
+        "pilot": 768,
+        "production": 1008,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 36
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 0,
+      "uniform_returned_fraction": 0.0
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 0.25,
+      "interval": "clopper_pearson",
+      "max_true_directional_change": -6.08077286341696e-05,
+      "mean_estimated_trace_change": -0.021905582334860823,
+      "mean_protected_interval_width": 0.00374002067883822,
+      "mean_true_trace_change": -0.02129744161833054,
+      "pilot_fraction": 0.384,
+      "pilot_shots_per_sign": 16,
+      "positive_full_box_scores": 15,
+      "shots_per_round": {
+        "pilot": 768,
+        "production": 1008,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 36
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 0,
+      "uniform_returned_fraction": 0.0
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 0.5,
+      "interval": "clopper_pearson",
+      "max_true_directional_change": -5.343472462370752e-05,
+      "mean_estimated_trace_change": -0.021447790149823794,
+      "mean_protected_interval_width": 0.00374002067883822,
+      "mean_true_trace_change": -0.02102253210127496,
+      "pilot_fraction": 0.384,
+      "pilot_shots_per_sign": 16,
+      "positive_full_box_scores": 8,
+      "shots_per_round": {
+        "pilot": 768,
+        "production": 1008,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 36
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 0,
+      "uniform_returned_fraction": 0.0
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 1.0,
+      "interval": "clopper_pearson",
+      "max_true_directional_change": -5.29606632055483e-05,
+      "mean_estimated_trace_change": -0.02142547336077463,
+      "mean_protected_interval_width": 0.00374002067883822,
+      "mean_true_trace_change": -0.021020606087274126,
+      "pilot_fraction": 0.384,
+      "pilot_shots_per_sign": 16,
+      "positive_full_box_scores": 0,
+      "shots_per_round": {
+        "pilot": 768,
+        "production": 1008,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 36
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 0,
+      "uniform_returned_fraction": 0.0
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": null,
+      "interval": "empirical_bernstein",
+      "max_true_directional_change": 0.0,
+      "mean_estimated_trace_change": -0.00214690766552011,
+      "mean_protected_interval_width": 0.004995506557646136,
+      "mean_true_trace_change": -0.0021030099962461106,
+      "pilot_fraction": 0.384,
+      "pilot_shots_per_sign": 16,
+      "positive_full_box_scores": 0,
+      "shots_per_round": {
+        "pilot": 768,
+        "production": 1008,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "forced_uniform": 16,
+        "guarded": 14,
+        "numerical_fallback": 6
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 16,
+      "uniform_returned": 22,
+      "uniform_returned_fraction": 0.6111111111111112
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 0.25,
+      "interval": "empirical_bernstein",
+      "max_true_directional_change": 0.0,
+      "mean_estimated_trace_change": -0.01856069476466592,
+      "mean_protected_interval_width": 0.004995506557646136,
+      "mean_true_trace_change": -0.019053363041532757,
+      "pilot_fraction": 0.384,
+      "pilot_shots_per_sign": 16,
+      "positive_full_box_scores": 24,
+      "shots_per_round": {
+        "pilot": 768,
+        "production": 1008,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 32,
+        "rounding_fallback": 4
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 4,
+      "uniform_returned_fraction": 0.1111111111111111
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 0.5,
+      "interval": "empirical_bernstein",
+      "max_true_directional_change": 0.0,
+      "mean_estimated_trace_change": -0.004215479136576915,
+      "mean_protected_interval_width": 0.004995506557646136,
+      "mean_true_trace_change": -0.00435176497240585,
+      "pilot_fraction": 0.384,
+      "pilot_shots_per_sign": 16,
+      "positive_full_box_scores": 6,
+      "shots_per_round": {
+        "pilot": 768,
+        "production": 1008,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "guarded": 25,
+        "rounding_fallback": 11
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 0,
+      "uniform_returned": 11,
+      "uniform_returned_fraction": 0.3055555555555556
+    },
+    {
+      "covered_full_box": 36,
+      "decisions": 36,
+      "direction_defined": 36,
+      "gamma_fraction": 1.0,
+      "interval": "empirical_bernstein",
+      "max_true_directional_change": 0.0,
+      "mean_estimated_trace_change": -0.0006649550440987294,
+      "mean_protected_interval_width": 0.004995506557646136,
+      "mean_true_trace_change": -0.0006474494812594021,
+      "pilot_fraction": 0.384,
+      "pilot_shots_per_sign": 16,
+      "positive_full_box_scores": 0,
+      "shots_per_round": {
+        "pilot": 768,
+        "production": 1008,
+        "train_forward": 96,
+        "validation_forward": 32,
+        "validation_shift": 96
+      },
+      "statuses": {
+        "forced_uniform": 16,
+        "guarded": 20
+      },
+      "true_directional_violations": 0,
+      "true_violation_fraction": 0.0,
+      "true_violations_when_box_covered": 0,
+      "uniform_only_proven": 16,
+      "uniform_returned": 16,
+      "uniform_returned_fraction": 0.4444444444444444
+    }
+  ],
+  "decisions": 864,
+  "measured_shots": 1728000,
+  "offline_exact_seconds": 0.03259500000422122,
+  "offline_exact_settings": 288,
+  "status": "passed",
+  "trajectory_shots": 12000
+}

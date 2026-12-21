@@ -1,0 +1,65 @@
+............................................................F........... [ 29%]
+........................................................................ [ 59%]
+........................................................................ [ 89%]
+.........................                                                [100%]
+================================== FAILURES ===================================
+___ test_resume_keeps_previous_checkpoint_and_never_reads_poisoned_holdout ____
+
+self = WindowsPath('C:/Users/JeevithaKypa/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{94f09ee2-d67a-47f3-...-JeevithaKypa/pytest-0/test_resume_keeps_previous_che0/0cb581a12fb5e83c8e76890d/primary/training/seed-101/guarded_box')
+mode = 511, parents = True, exist_ok = True
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 206] The filename or extension is too long: 'C:\\Users\\JeevithaKypa\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{94f09ee2-d67a-47f3-b904-2dc5bba9b347}\\Temp\\pytest-of-JeevithaKypa\\pytest-0\\test_resume_keeps_previous_che0\\0cb581a12fb5e83c8e76890d\\primary\\training\\seed-101\\guarded_box'
+
+.tools\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py:1311: FileNotFoundError
+
+During handling of the above exception, another exception occurred:
+
+tmp_path = WindowsPath('C:/Users/JeevithaKypa/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{94f09ee2-d67a-47f3-b904-2dc5bba9b347}/Temp/pytest-of-JeevithaKypa/pytest-0/test_resume_keeps_previous_che0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000197B59C1A60>
+
+    def test_resume_keeps_previous_checkpoint_and_never_reads_poisoned_holdout(tmp_path, monkeypatch):
+        panel = freeze_panel(PILOT, tmp_path)
+        source = load_wdbc()
+        split = split_wdbc(source, 11)
+        features = source.features.copy()
+        features[split.test] = np.nan
+        monkeypatch.setattr(evaluation, "load_wdbc", lambda: replace(source, features=features))
+    
+        def forbidden(*args, **kwargs):
+            pytest.fail("incomplete panel attempted test scoring")
+    
+        monkeypatch.setattr(evaluation, "_evaluate_test", forbidden)
+>       initial = evaluation.run_panel(panel, shard_name="primary", max_new_rounds=1)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_evaluation.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\foqfl\evaluation.py:402: in run_panel
+    _train(shard, plan, config, data, hospitals, max_new_rounds)
+src\foqfl\evaluation.py:192: in _train
+    folder.mkdir(parents=True, exist_ok=True)
+.tools\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py:1316: in mkdir
+    self.mkdir(mode, parents=False, exist_ok=exist_ok)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('C:/Users/JeevithaKypa/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{94f09ee2-d67a-47f3-...-JeevithaKypa/pytest-0/test_resume_keeps_previous_che0/0cb581a12fb5e83c8e76890d/primary/training/seed-101/guarded_box')
+mode = 511, parents = False, exist_ok = True
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+>           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 206] The filename or extension is too long: 'C:\\Users\\JeevithaKypa\\AppData\\Local\\Packages\\OpenAI.Codex_2p2nqsd0c76g0\\AC\\#!sandbox.{94f09ee2-d67a-47f3-b904-2dc5bba9b347}\\Temp\\pytest-of-JeevithaKypa\\pytest-0\\test_resume_keeps_previous_che0\\0cb581a12fb5e83c8e76890d\\primary\\training\\seed-101\\guarded_box'
+
+.tools\python\cpython-3.12-windows-x86_64-none\Lib\pathlib.py:1311: FileNotFoundError
+=========================== short test summary info ===========================
+FAILED tests/test_evaluation.py::test_resume_keeps_previous_checkpoint_and_never_reads_poisoned_holdout
+1 failed, 240 passed in 28.21s

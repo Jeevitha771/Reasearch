@@ -1,0 +1,94 @@
+{
+  "scope": "CPU simulation, WDBC development only",
+  "config": {
+    "dataset": "wdbc",
+    "clients": 3,
+    "batch_size": 1,
+    "qubits": 4,
+    "angles": 8,
+    "rounds": 30,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "label_skew_alpha": 0.1,
+    "learning_rate": 0.1,
+    "shots_per_round": 2000,
+    "forward_shots": 32,
+    "proxy_examples": 2,
+    "proxy_forward_shots": 16,
+    "proxy_shots_per_sign": 3,
+    "direction_threshold": 1e-10,
+    "pilot_shots_per_sign": 8,
+    "min_production_per_sign": 2
+  },
+  "partition": "dirichlet",
+  "methods": [
+    "guarded_box",
+    "uniform_reference",
+    "trace_reference",
+    "practical_trace",
+    "practical_uniform"
+  ],
+  "sources": {
+    "fixed_states": {
+      "run_id": "989acf6a500a96a47177b3d3",
+      "code_version": "0.1.0+212506bf4744295c59e78c6f213219a3157483eb8b73d26e9070ef0b4623c50a",
+      "versions": {
+        "numpy": "2.5.5",
+        "scipy": "1.18.1",
+        "scikit-learn": "1.10.0",
+        "pennylane": "0.45.1",
+        "cvxpy": "1.10.0",
+        "clarabel": "0.11.1"
+      },
+      "sha256": {
+        "summary.json": "c3cac346fcad9aafe36f5fac1e8e721a38d856813f6b503fbfcfc2a587bc7532",
+        "manifest.json": "cea5d022c62dd80c00669f6124a817db90d40d7cf6ca5ba4e930b8d0cf77d8f4",
+        "decisions.jsonl": "cc51e939c482195f3fd9a9287c282759116e0ce3542298e3d9c5993f570a3643"
+      }
+    },
+    "wdbc_training_pilot": {
+      "run_id": "80096ebdb661d471186d4c7d",
+      "code_version": "0.1.0+a314a6916e32b12b0775847666b14c99efb5da04ddf7fda55c5233023da868b3",
+      "versions": {
+        "clarabel": "0.11.1",
+        "cvxpy": "1.10.0",
+        "numpy": "2.5.5",
+        "pennylane": "0.45.1",
+        "scikit-learn": "1.10.0",
+        "scipy": "1.18.1"
+      },
+      "sha256": {
+        "summary.json": "b1b4b22c5ce43f273a96c97e3f5237dc803b7822d88db021fcbeed5bd975b8b2",
+        "manifest.json": "4681bb34d8bc846fd24e0a9b7197b97483d93dffc8a6503c37e290a2c24fd086"
+      }
+    }
+  },
+  "checkpoints": [
+    0,
+    2,
+    4
+  ],
+  "full_repeats": 30,
+  "production_resamples": 2000,
+  "variance_epsilon": 1e-12,
+  "python": [
+    3,
+    12,
+    16
+  ],
+  "evaluation_size": 60,
+  "score": "(1+f)/2, malignant at score >= 0.5",
+  "matplotlib": "3.11.2",
+  "inputs": {
+    "configs/pilot.yaml": "395c312151dd955f1895c8e103200522a6fb90142d4d5637c4383c79b29cf4e8",
+    "uv.lock": "5f0315edd53a1ac9516692e54bdcce7958bf0f21c37fd0dfd11e7371be26c5b7"
+  },
+  "outputs": {
+    "paired-mse.png": "813ceafd86b1d0c1aed7f4b09e803b29942d42daaa51b4d8975306eaa6a05b7d",
+    "summary.json": "8a5ca30ac58a4d06ea3461de8fc4e852bcfed27f9b2686d96bf17a429d2afa52",
+    "variance-conflict.png": "32aed0a3589530167cbdf22d5bb43065dc06f801ac23281050de9208091ddb6f"
+  }
+}

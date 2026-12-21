@@ -1,0 +1,359 @@
+{
+  "common_state_audit": null,
+  "guarded_differs_from_own_uniform_reference": 1,
+  "guarded_fallbacks": {
+    "numerical_fallback": 0,
+    "rounding_fallback": 0,
+    "undefined_direction": 0
+  },
+  "guarded_forced_uniform": 0,
+  "guarded_rounds": 1,
+  "numerical_and_rounding_fallback_rate": 0.0,
+  "run_id": "2cd7df3bf69e86659107e35c",
+  "seeds": {
+    "11": {
+      "arms": {
+        "guarded_box": {
+          "allocation_differs_from_own_uniform_reference": 1,
+          "discarded_shots": 0,
+          "fallbacks": {},
+          "offline_validation_device_batches": 2,
+          "offline_validation_exact_settings": 120,
+          "rounds_completed": 1,
+          "shots": 800,
+          "stage_shots": {
+            "pilot": 384,
+            "production": 192,
+            "train_forward": 96,
+            "validation_forward": 32,
+            "validation_shift": 96
+          },
+          "statuses": {
+            "guarded": 1
+          },
+          "theta_final": [
+            -0.08666849646474648,
+            -0.34136379061989014,
+            -0.21439956395116333,
+            0.313302266280563,
+            0.03170743531397374,
+            0.313694981350024,
+            -0.35976310296212805,
+            -0.2719252647801033
+          ],
+          "training_seconds": 0.3875335999982781,
+          "validation_curve": [
+            {
+              "average_precision": 0.46882010407390307,
+              "confusion": {
+                "fn": 12,
+                "fp": 18,
+                "tn": 19,
+                "tp": 11
+              },
+              "macro_f1": 0.4909502262443439,
+              "malignant_recall": 0.4782608695652174,
+              "score_ties_at_half": 0,
+              "updates": 0
+            },
+            {
+              "average_precision": 0.48092996495241136,
+              "confusion": {
+                "fn": 11,
+                "fp": 17,
+                "tn": 20,
+                "tp": 12
+              },
+              "macro_f1": 0.5248868778280543,
+              "malignant_recall": 0.5217391304347826,
+              "score_ties_at_half": 0,
+              "updates": 1
+            }
+          ],
+          "validation_seconds": 0.024148299999069422
+        },
+        "practical_trace": {
+          "allocation_differs_from_own_uniform_reference": 1,
+          "discarded_shots": 0,
+          "fallbacks": {},
+          "offline_validation_device_batches": 2,
+          "offline_validation_exact_settings": 120,
+          "rounds_completed": 1,
+          "shots": 800,
+          "stage_shots": {
+            "pilot": 384,
+            "production": 320,
+            "train_forward": 96,
+            "validation_forward": 0,
+            "validation_shift": 0
+          },
+          "statuses": {
+            "unguarded": 1
+          },
+          "theta_final": [
+            -0.08533090176777677,
+            -0.335791455187316,
+            -0.22285162539474487,
+            0.3148447799854511,
+            0.03683018957499748,
+            0.3178049844907275,
+            -0.3609638782128405,
+            -0.27559103342310187
+          ],
+          "training_seconds": 0.016240700002526864,
+          "validation_curve": [
+            {
+              "average_precision": 0.46882010407390307,
+              "confusion": {
+                "fn": 12,
+                "fp": 18,
+                "tn": 19,
+                "tp": 11
+              },
+              "macro_f1": 0.4909502262443439,
+              "malignant_recall": 0.4782608695652174,
+              "score_ties_at_half": 0,
+              "updates": 0
+            },
+            {
+              "average_precision": 0.48064747907670513,
+              "confusion": {
+                "fn": 11,
+                "fp": 17,
+                "tn": 20,
+                "tp": 12
+              },
+              "macro_f1": 0.5248868778280543,
+              "malignant_recall": 0.5217391304347826,
+              "score_ties_at_half": 0,
+              "updates": 1
+            }
+          ],
+          "validation_seconds": 0.02366220000112662
+        },
+        "practical_uniform": {
+          "allocation_differs_from_own_uniform_reference": 0,
+          "discarded_shots": 0,
+          "fallbacks": {},
+          "offline_validation_device_batches": 2,
+          "offline_validation_exact_settings": 120,
+          "rounds_completed": 1,
+          "shots": 800,
+          "stage_shots": {
+            "pilot": 0,
+            "production": 704,
+            "train_forward": 96,
+            "validation_forward": 0,
+            "validation_shift": 0
+          },
+          "statuses": {
+            "uniform_reference": 1
+          },
+          "theta_final": [
+            -0.09228594382057323,
+            -0.33697218975844007,
+            -0.21816407101026836,
+            0.31618935798910575,
+            0.03495563314838389,
+            0.31493709220190247,
+            -0.3576277984634441,
+            -0.27256510834315667
+          ],
+          "training_seconds": 0.015521999994234648,
+          "validation_curve": [
+            {
+              "average_precision": 0.46882010407390307,
+              "confusion": {
+                "fn": 12,
+                "fp": 18,
+                "tn": 19,
+                "tp": 11
+              },
+              "macro_f1": 0.4909502262443439,
+              "malignant_recall": 0.4782608695652174,
+              "score_ties_at_half": 0,
+              "updates": 0
+            },
+            {
+              "average_precision": 0.48092996495241136,
+              "confusion": {
+                "fn": 11,
+                "fp": 17,
+                "tn": 20,
+                "tp": 12
+              },
+              "macro_f1": 0.5248868778280543,
+              "malignant_recall": 0.5217391304347826,
+              "score_ties_at_half": 0,
+              "updates": 1
+            }
+          ],
+          "validation_seconds": 0.0227316999953473
+        },
+        "trace_reference": {
+          "allocation_differs_from_own_uniform_reference": 1,
+          "discarded_shots": 128,
+          "fallbacks": {},
+          "offline_validation_device_batches": 2,
+          "offline_validation_exact_settings": 120,
+          "rounds_completed": 1,
+          "shots": 800,
+          "stage_shots": {
+            "pilot": 384,
+            "production": 192,
+            "train_forward": 96,
+            "validation_forward": 32,
+            "validation_shift": 96
+          },
+          "statuses": {
+            "unguarded": 1
+          },
+          "theta_final": [
+            -0.08666849646474648,
+            -0.34136379061989014,
+            -0.22056319460442966,
+            0.31884953386850273,
+            0.03170743531397374,
+            0.3155440705460039,
+            -0.35976310296212805,
+            -0.2719252647801033
+          ],
+          "training_seconds": 0.029316599997400772,
+          "validation_curve": [
+            {
+              "average_precision": 0.46882010407390307,
+              "confusion": {
+                "fn": 12,
+                "fp": 18,
+                "tn": 19,
+                "tp": 11
+              },
+              "macro_f1": 0.4909502262443439,
+              "malignant_recall": 0.4782608695652174,
+              "score_ties_at_half": 0,
+              "updates": 0
+            },
+            {
+              "average_precision": 0.48064747907670513,
+              "confusion": {
+                "fn": 11,
+                "fp": 17,
+                "tn": 20,
+                "tp": 12
+              },
+              "macro_f1": 0.5248868778280543,
+              "malignant_recall": 0.5217391304347826,
+              "score_ties_at_half": 0,
+              "updates": 1
+            }
+          ],
+          "validation_seconds": 0.021050100003776606
+        },
+        "uniform_reference": {
+          "allocation_differs_from_own_uniform_reference": 0,
+          "discarded_shots": 512,
+          "fallbacks": {},
+          "offline_validation_device_batches": 2,
+          "offline_validation_exact_settings": 120,
+          "rounds_completed": 1,
+          "shots": 800,
+          "stage_shots": {
+            "pilot": 384,
+            "production": 192,
+            "train_forward": 96,
+            "validation_forward": 32,
+            "validation_shift": 96
+          },
+          "statuses": {
+            "uniform_reference": 1
+          },
+          "theta_final": [
+            -0.08665305467245166,
+            -0.34370492336695885,
+            -0.2145238834654012,
+            0.3208281770845831,
+            0.03256720290191344,
+            0.30997612665990676,
+            -0.3503828684562654,
+            -0.26254503027424064
+          ],
+          "training_seconds": 0.029727699999057222,
+          "validation_curve": [
+            {
+              "average_precision": 0.46882010407390307,
+              "confusion": {
+                "fn": 12,
+                "fp": 18,
+                "tn": 19,
+                "tp": 11
+              },
+              "macro_f1": 0.4909502262443439,
+              "malignant_recall": 0.4782608695652174,
+              "score_ties_at_half": 0,
+              "updates": 0
+            },
+            {
+              "average_precision": 0.4858156035284721,
+              "confusion": {
+                "fn": 11,
+                "fp": 17,
+                "tn": 20,
+                "tp": 12
+              },
+              "macro_f1": 0.5248868778280543,
+              "malignant_recall": 0.5217391304347826,
+              "score_ties_at_half": 0,
+              "updates": 1
+            }
+          ],
+          "validation_seconds": 0.022475099998700898
+        }
+      },
+      "curves_scope": "exploratory_development_validation",
+      "paired_endpoint_changes": {
+        "guarded_box": {
+          "practical_uniform": {
+            "average_precision": 0.0,
+            "macro_f1": 0.0,
+            "malignant_recall": 0.0
+          },
+          "uniform_reference": {
+            "average_precision": -0.004885638576060725,
+            "macro_f1": 0.0,
+            "malignant_recall": 0.0
+          }
+        },
+        "practical_trace": {
+          "practical_uniform": {
+            "average_precision": -0.00028248587570622874,
+            "macro_f1": 0.0,
+            "malignant_recall": 0.0
+          },
+          "uniform_reference": {
+            "average_precision": -0.005168124451766953,
+            "macro_f1": 0.0,
+            "malignant_recall": 0.0
+          }
+        },
+        "trace_reference": {
+          "practical_uniform": {
+            "average_precision": -0.00028248587570622874,
+            "macro_f1": 0.0,
+            "malignant_recall": 0.0
+          },
+          "uniform_reference": {
+            "average_precision": -0.005168124451766953,
+            "macro_f1": 0.0,
+            "malignant_recall": 0.0
+          }
+        }
+      },
+      "proxy_malignant": 9,
+      "proxy_rows": 25,
+      "validation_malignant": 23,
+      "validation_rows": 60
+    }
+  },
+  "status": "complete",
+  "total_training_shots": 4000
+}

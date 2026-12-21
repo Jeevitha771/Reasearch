@@ -1,0 +1,36 @@
+{
+  "code_version": "0.1.0+16d3da0ceedd973bbb341cb8e640865272eb4add266c85889a922a142a687979",
+  "config": {
+    "angles": 8,
+    "batch_size": 1,
+    "clients": 3,
+    "dataset": "wdbc",
+    "direction_threshold": 1e-10,
+    "forward_shots": 32,
+    "label_skew_alpha": 0.1,
+    "learning_rate": 0.1,
+    "min_production_per_sign": 2,
+    "pilot_shots_per_sign": 8,
+    "proxy_examples": 2,
+    "proxy_forward_shots": 16,
+    "proxy_shots_per_sign": 3,
+    "qubits": 4,
+    "rounds": 1,
+    "seeds": [
+      11
+    ],
+    "shots_per_round": 800
+  },
+  "method": "guarded_box",
+  "planned_per_round": {
+    "cells": 48,
+    "direction": 128,
+    "forward": 96,
+    "pilots": 384,
+    "production": 192
+  },
+  "python": "3.12.16",
+  "run_id": "a404deb408b4322ed5179c51",
+  "seed": 11,
+  "status": "reserved"
+}

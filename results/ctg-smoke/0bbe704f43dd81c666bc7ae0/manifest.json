@@ -1,0 +1,107 @@
+{
+  "budgets": {
+    "guarded_box": {
+      "cells": 144,
+      "direction": 384,
+      "forward": 288,
+      "pilots": 576,
+      "production": 752
+    },
+    "practical_uniform": {
+      "cells": 144,
+      "direction": 0,
+      "forward": 288,
+      "pilots": 0,
+      "production": 1712
+    },
+    "uniform_reference": {
+      "cells": 144,
+      "direction": 384,
+      "forward": 288,
+      "pilots": 576,
+      "production": 752
+    }
+  },
+  "classes": {
+    "1": "Normal",
+    "2": "Suspect",
+    "3": "Pathological"
+  },
+  "code_version": "0.1.0+0e9ccb1c062f22ca8d0addd5365dcdc9ee2f7f64693f20b45e4680046882ed98",
+  "config": {
+    "angles": 8,
+    "batch_size": 1,
+    "clients": 3,
+    "forward_shots": 32,
+    "learning_rate": 0.1,
+    "min_production_per_sign": 2,
+    "pilot_shots_per_sign": 4,
+    "proxy_examples": 2,
+    "proxy_forward_shots": 16,
+    "proxy_shots_per_sign": 3,
+    "total": 2000
+  },
+  "experiment": "ctg_three_output_smoke",
+  "family_failure_rate": 0.05,
+  "features": [
+    "LB",
+    "AC",
+    "FM",
+    "UC",
+    "DL",
+    "DS",
+    "DP",
+    "ASTV",
+    "MSTV",
+    "ALTV",
+    "MLTV",
+    "Width",
+    "Min",
+    "Max",
+    "Nmax",
+    "Nzeros",
+    "Mode",
+    "Mean",
+    "Median",
+    "Variance",
+    "Tendency"
+  ],
+  "group_column": null,
+  "input_sha256": "13b73d1c6aef3e7c3776e3b2122919a52b612b4689658cf23f1fbccf2822804f",
+  "mode": "synthetic_fixture",
+  "per_cell_failure_rate": 0.00034722222222222224,
+  "readout_wires": [
+    1,
+    2,
+    3
+  ],
+  "real_evaluation": "pending",
+  "run_id": "0bbe704f43dd81c666bc7ae0",
+  "seed": 11,
+  "source": {
+    "coding_reference": "https://fdfi.readthedocs.io/en/latest/case_studies/flow_case_study_ctg.html",
+    "creators": [
+      "D. Campos",
+      "J. Bernardes"
+    ],
+    "dataset": "Cardiotocography",
+    "doi": "10.24432/C51S4N",
+    "landing_page": "https://archive.ics.uci.edu/dataset/193/cardiotocography",
+    "license": "CC BY 4.0",
+    "published_features": 21,
+    "published_instances": 2126,
+    "published_missing_values": false,
+    "repository": "UCI Machine Learning Repository",
+    "target": "NSP",
+    "workbook_grouping_reference": "https://gitlab.com/data/d/openml/46863"
+  },
+  "test_sealed": true,
+  "versions": {
+    "clarabel": "0.11.1",
+    "cvxpy": "1.10.0",
+    "numpy": "2.5.5",
+    "pennylane": "0.45.1",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1"
+  }
+}

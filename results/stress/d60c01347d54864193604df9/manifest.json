@@ -1,0 +1,2213 @@
+{
+  "break_even_target": "practical uniform conditional trace at each measured frozen state",
+  "code_version": "0.1.0+f1ebe078bd8363e519dafe576bb57369e95ef3d6535d7be9bc69908bff4fc808",
+  "experiment": "wdbc_stress",
+  "noise": {
+    "backend": "default.mixed",
+    "depolarizing": [
+      0.005,
+      0.02
+    ],
+    "placement": "after each encoding RY, trainable RY and both wires of each CNOT",
+    "proxy_and_validation_depolarizing": 0.005,
+    "symmetric_readout_flip": 0.02
+  },
+  "plan": {
+    "anchor": {
+      "actual_pilot_fraction": 0.192,
+      "budgets": {
+        "guarded_box": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          }
+        ],
+        "practical_uniform": [
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          }
+        ],
+        "uniform_reference": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          }
+        ]
+      },
+      "config": {
+        "angles": 8,
+        "batch_size": 1,
+        "clients": 3,
+        "dataset": "wdbc",
+        "direction_threshold": 1e-10,
+        "forward_shots": 32,
+        "label_skew_alpha": 0.1,
+        "learning_rate": 0.1,
+        "min_production_per_sign": 2,
+        "pilot_shots_per_sign": 8,
+        "proxy_examples": 2,
+        "proxy_forward_shots": 16,
+        "proxy_shots_per_sign": 3,
+        "qubits": 4,
+        "rounds": 6,
+        "seeds": [
+          11,
+          22
+        ],
+        "shots_per_round": 2000
+      },
+      "scenario": {
+        "alpha": 0.1,
+        "assignment": "aligned",
+        "budget": 2000,
+        "clients": 3,
+        "partition": "dirichlet",
+        "pilot_fraction": 0.2,
+        "refresh": 1
+      }
+    },
+    "budget-1000": {
+      "actual_pilot_fraction": 0.192,
+      "budgets": {
+        "guarded_box": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 584
+          }
+        ],
+        "practical_uniform": [
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 904
+          }
+        ],
+        "uniform_reference": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 584
+          }
+        ]
+      },
+      "config": {
+        "angles": 8,
+        "batch_size": 1,
+        "clients": 3,
+        "dataset": "wdbc",
+        "direction_threshold": 1e-10,
+        "forward_shots": 32,
+        "label_skew_alpha": 0.1,
+        "learning_rate": 0.1,
+        "min_production_per_sign": 2,
+        "pilot_shots_per_sign": 4,
+        "proxy_examples": 2,
+        "proxy_forward_shots": 16,
+        "proxy_shots_per_sign": 3,
+        "qubits": 4,
+        "rounds": 6,
+        "seeds": [
+          11,
+          22
+        ],
+        "shots_per_round": 1000
+      },
+      "scenario": {
+        "alpha": 0.1,
+        "assignment": "aligned",
+        "budget": 1000,
+        "clients": 3,
+        "partition": "dirichlet",
+        "pilot_fraction": 0.2,
+        "refresh": 1
+      }
+    },
+    "budget-20000": {
+      "actual_pilot_fraction": 0.1992,
+      "budgets": {
+        "guarded_box": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 3984,
+            "production": 15792
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 3984,
+            "production": 15792
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 3984,
+            "production": 15792
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 3984,
+            "production": 15792
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 3984,
+            "production": 15792
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 3984,
+            "production": 15792
+          }
+        ],
+        "practical_uniform": [
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 19904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 19904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 19904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 19904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 19904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 19904
+          }
+        ],
+        "uniform_reference": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 3984,
+            "production": 15792
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 3984,
+            "production": 15792
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 3984,
+            "production": 15792
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 3984,
+            "production": 15792
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 3984,
+            "production": 15792
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 3984,
+            "production": 15792
+          }
+        ]
+      },
+      "config": {
+        "angles": 8,
+        "batch_size": 1,
+        "clients": 3,
+        "dataset": "wdbc",
+        "direction_threshold": 1e-10,
+        "forward_shots": 32,
+        "label_skew_alpha": 0.1,
+        "learning_rate": 0.1,
+        "min_production_per_sign": 2,
+        "pilot_shots_per_sign": 83,
+        "proxy_examples": 2,
+        "proxy_forward_shots": 16,
+        "proxy_shots_per_sign": 3,
+        "qubits": 4,
+        "rounds": 6,
+        "seeds": [
+          11,
+          22
+        ],
+        "shots_per_round": 20000
+      },
+      "scenario": {
+        "alpha": 0.1,
+        "assignment": "aligned",
+        "budget": 20000,
+        "clients": 3,
+        "partition": "dirichlet",
+        "pilot_fraction": 0.2,
+        "refresh": 1
+      }
+    },
+    "budget-5000": {
+      "actual_pilot_fraction": 0.192,
+      "budgets": {
+        "guarded_box": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 960,
+            "production": 3816
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 960,
+            "production": 3816
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 960,
+            "production": 3816
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 960,
+            "production": 3816
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 960,
+            "production": 3816
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 960,
+            "production": 3816
+          }
+        ],
+        "practical_uniform": [
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 4904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 4904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 4904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 4904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 4904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 4904
+          }
+        ],
+        "uniform_reference": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 960,
+            "production": 3816
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 960,
+            "production": 3816
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 960,
+            "production": 3816
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 960,
+            "production": 3816
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 960,
+            "production": 3816
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 960,
+            "production": 3816
+          }
+        ]
+      },
+      "config": {
+        "angles": 8,
+        "batch_size": 1,
+        "clients": 3,
+        "dataset": "wdbc",
+        "direction_threshold": 1e-10,
+        "forward_shots": 32,
+        "label_skew_alpha": 0.1,
+        "learning_rate": 0.1,
+        "min_production_per_sign": 2,
+        "pilot_shots_per_sign": 20,
+        "proxy_examples": 2,
+        "proxy_forward_shots": 16,
+        "proxy_shots_per_sign": 3,
+        "qubits": 4,
+        "rounds": 6,
+        "seeds": [
+          11,
+          22
+        ],
+        "shots_per_round": 5000
+      },
+      "scenario": {
+        "alpha": 0.1,
+        "assignment": "aligned",
+        "budget": 5000,
+        "clients": 3,
+        "partition": "dirichlet",
+        "pilot_fraction": 0.2,
+        "refresh": 1
+      }
+    },
+    "dirichlet-02": {
+      "actual_pilot_fraction": 0.192,
+      "budgets": {
+        "guarded_box": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          }
+        ],
+        "practical_uniform": [
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          }
+        ],
+        "uniform_reference": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          }
+        ]
+      },
+      "config": {
+        "angles": 8,
+        "batch_size": 1,
+        "clients": 3,
+        "dataset": "wdbc",
+        "direction_threshold": 1e-10,
+        "forward_shots": 32,
+        "label_skew_alpha": 0.2,
+        "learning_rate": 0.1,
+        "min_production_per_sign": 2,
+        "pilot_shots_per_sign": 8,
+        "proxy_examples": 2,
+        "proxy_forward_shots": 16,
+        "proxy_shots_per_sign": 3,
+        "qubits": 4,
+        "rounds": 6,
+        "seeds": [
+          11,
+          22
+        ],
+        "shots_per_round": 2000
+      },
+      "scenario": {
+        "alpha": 0.2,
+        "assignment": "aligned",
+        "budget": 2000,
+        "clients": 3,
+        "partition": "dirichlet",
+        "pilot_fraction": 0.2,
+        "refresh": 1
+      }
+    },
+    "dirichlet-05": {
+      "actual_pilot_fraction": 0.192,
+      "budgets": {
+        "guarded_box": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          }
+        ],
+        "practical_uniform": [
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          }
+        ],
+        "uniform_reference": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          }
+        ]
+      },
+      "config": {
+        "angles": 8,
+        "batch_size": 1,
+        "clients": 3,
+        "dataset": "wdbc",
+        "direction_threshold": 1e-10,
+        "forward_shots": 32,
+        "label_skew_alpha": 0.5,
+        "learning_rate": 0.1,
+        "min_production_per_sign": 2,
+        "pilot_shots_per_sign": 8,
+        "proxy_examples": 2,
+        "proxy_forward_shots": 16,
+        "proxy_shots_per_sign": 3,
+        "qubits": 4,
+        "rounds": 6,
+        "seeds": [
+          11,
+          22
+        ],
+        "shots_per_round": 2000
+      },
+      "scenario": {
+        "alpha": 0.5,
+        "assignment": "aligned",
+        "budget": 2000,
+        "clients": 3,
+        "partition": "dirichlet",
+        "pilot_fraction": 0.2,
+        "refresh": 1
+      }
+    },
+    "five-sites": {
+      "actual_pilot_fraction": 0.2,
+      "budgets": {
+        "guarded_box": [
+          {
+            "cells": 80,
+            "direction": 128,
+            "forward": 160,
+            "pilots": 400,
+            "production": 1312
+          },
+          {
+            "cells": 80,
+            "direction": 128,
+            "forward": 160,
+            "pilots": 400,
+            "production": 1312
+          },
+          {
+            "cells": 80,
+            "direction": 128,
+            "forward": 160,
+            "pilots": 400,
+            "production": 1312
+          },
+          {
+            "cells": 80,
+            "direction": 128,
+            "forward": 160,
+            "pilots": 400,
+            "production": 1312
+          },
+          {
+            "cells": 80,
+            "direction": 128,
+            "forward": 160,
+            "pilots": 400,
+            "production": 1312
+          },
+          {
+            "cells": 80,
+            "direction": 128,
+            "forward": 160,
+            "pilots": 400,
+            "production": 1312
+          }
+        ],
+        "practical_uniform": [
+          {
+            "cells": 80,
+            "direction": 0,
+            "forward": 160,
+            "pilots": 0,
+            "production": 1840
+          },
+          {
+            "cells": 80,
+            "direction": 0,
+            "forward": 160,
+            "pilots": 0,
+            "production": 1840
+          },
+          {
+            "cells": 80,
+            "direction": 0,
+            "forward": 160,
+            "pilots": 0,
+            "production": 1840
+          },
+          {
+            "cells": 80,
+            "direction": 0,
+            "forward": 160,
+            "pilots": 0,
+            "production": 1840
+          },
+          {
+            "cells": 80,
+            "direction": 0,
+            "forward": 160,
+            "pilots": 0,
+            "production": 1840
+          },
+          {
+            "cells": 80,
+            "direction": 0,
+            "forward": 160,
+            "pilots": 0,
+            "production": 1840
+          }
+        ],
+        "uniform_reference": [
+          {
+            "cells": 80,
+            "direction": 128,
+            "forward": 160,
+            "pilots": 400,
+            "production": 1312
+          },
+          {
+            "cells": 80,
+            "direction": 128,
+            "forward": 160,
+            "pilots": 400,
+            "production": 1312
+          },
+          {
+            "cells": 80,
+            "direction": 128,
+            "forward": 160,
+            "pilots": 400,
+            "production": 1312
+          },
+          {
+            "cells": 80,
+            "direction": 128,
+            "forward": 160,
+            "pilots": 400,
+            "production": 1312
+          },
+          {
+            "cells": 80,
+            "direction": 128,
+            "forward": 160,
+            "pilots": 400,
+            "production": 1312
+          },
+          {
+            "cells": 80,
+            "direction": 128,
+            "forward": 160,
+            "pilots": 400,
+            "production": 1312
+          }
+        ]
+      },
+      "config": {
+        "angles": 8,
+        "batch_size": 1,
+        "clients": 5,
+        "dataset": "wdbc",
+        "direction_threshold": 1e-10,
+        "forward_shots": 32,
+        "label_skew_alpha": 0.1,
+        "learning_rate": 0.1,
+        "min_production_per_sign": 2,
+        "pilot_shots_per_sign": 5,
+        "proxy_examples": 2,
+        "proxy_forward_shots": 16,
+        "proxy_shots_per_sign": 3,
+        "qubits": 4,
+        "rounds": 6,
+        "seeds": [
+          11,
+          22
+        ],
+        "shots_per_round": 2000
+      },
+      "scenario": {
+        "alpha": 0.1,
+        "assignment": "aligned",
+        "budget": 2000,
+        "clients": 5,
+        "partition": "dirichlet",
+        "pilot_fraction": 0.2,
+        "refresh": 1
+      }
+    },
+    "iid": {
+      "actual_pilot_fraction": 0.192,
+      "budgets": {
+        "guarded_box": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          }
+        ],
+        "practical_uniform": [
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          }
+        ],
+        "uniform_reference": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          }
+        ]
+      },
+      "config": {
+        "angles": 8,
+        "batch_size": 1,
+        "clients": 3,
+        "dataset": "wdbc",
+        "direction_threshold": 1e-10,
+        "forward_shots": 32,
+        "label_skew_alpha": 0.1,
+        "learning_rate": 0.1,
+        "min_production_per_sign": 2,
+        "pilot_shots_per_sign": 8,
+        "proxy_examples": 2,
+        "proxy_forward_shots": 16,
+        "proxy_shots_per_sign": 3,
+        "qubits": 4,
+        "rounds": 6,
+        "seeds": [
+          11,
+          22
+        ],
+        "shots_per_round": 2000
+      },
+      "scenario": {
+        "alpha": 0.1,
+        "assignment": "aligned",
+        "budget": 2000,
+        "clients": 3,
+        "partition": "iid",
+        "pilot_fraction": 0.2,
+        "refresh": 1
+      }
+    },
+    "oncology": {
+      "actual_pilot_fraction": 0.192,
+      "budgets": {
+        "guarded_box": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          }
+        ],
+        "practical_uniform": [
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          }
+        ],
+        "uniform_reference": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          }
+        ]
+      },
+      "config": {
+        "angles": 8,
+        "batch_size": 1,
+        "clients": 3,
+        "dataset": "wdbc",
+        "direction_threshold": 1e-10,
+        "forward_shots": 32,
+        "label_skew_alpha": 0.1,
+        "learning_rate": 0.1,
+        "min_production_per_sign": 2,
+        "pilot_shots_per_sign": 8,
+        "proxy_examples": 2,
+        "proxy_forward_shots": 16,
+        "proxy_shots_per_sign": 3,
+        "qubits": 4,
+        "rounds": 6,
+        "seeds": [
+          11,
+          22
+        ],
+        "shots_per_round": 2000
+      },
+      "scenario": {
+        "alpha": 0.1,
+        "assignment": "aligned",
+        "budget": 2000,
+        "clients": 3,
+        "partition": "oncology",
+        "pilot_fraction": 0.2,
+        "refresh": 1
+      }
+    },
+    "pilots-10": {
+      "actual_pilot_fraction": 0.096,
+      "budgets": {
+        "guarded_box": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 1584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 1584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 1584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 1584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 1584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 1584
+          }
+        ],
+        "practical_uniform": [
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          }
+        ],
+        "uniform_reference": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 1584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 1584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 1584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 1584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 1584
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 192,
+            "production": 1584
+          }
+        ]
+      },
+      "config": {
+        "angles": 8,
+        "batch_size": 1,
+        "clients": 3,
+        "dataset": "wdbc",
+        "direction_threshold": 1e-10,
+        "forward_shots": 32,
+        "label_skew_alpha": 0.1,
+        "learning_rate": 0.1,
+        "min_production_per_sign": 2,
+        "pilot_shots_per_sign": 4,
+        "proxy_examples": 2,
+        "proxy_forward_shots": 16,
+        "proxy_shots_per_sign": 3,
+        "qubits": 4,
+        "rounds": 6,
+        "seeds": [
+          11,
+          22
+        ],
+        "shots_per_round": 2000
+      },
+      "scenario": {
+        "alpha": 0.1,
+        "assignment": "aligned",
+        "budget": 2000,
+        "clients": 3,
+        "partition": "dirichlet",
+        "pilot_fraction": 0.1,
+        "refresh": 1
+      }
+    },
+    "pilots-30": {
+      "actual_pilot_fraction": 0.288,
+      "budgets": {
+        "guarded_box": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 576,
+            "production": 1200
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 576,
+            "production": 1200
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 576,
+            "production": 1200
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 576,
+            "production": 1200
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 576,
+            "production": 1200
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 576,
+            "production": 1200
+          }
+        ],
+        "practical_uniform": [
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          }
+        ],
+        "uniform_reference": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 576,
+            "production": 1200
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 576,
+            "production": 1200
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 576,
+            "production": 1200
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 576,
+            "production": 1200
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 576,
+            "production": 1200
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 576,
+            "production": 1200
+          }
+        ]
+      },
+      "config": {
+        "angles": 8,
+        "batch_size": 1,
+        "clients": 3,
+        "dataset": "wdbc",
+        "direction_threshold": 1e-10,
+        "forward_shots": 32,
+        "label_skew_alpha": 0.1,
+        "learning_rate": 0.1,
+        "min_production_per_sign": 2,
+        "pilot_shots_per_sign": 12,
+        "proxy_examples": 2,
+        "proxy_forward_shots": 16,
+        "proxy_shots_per_sign": 3,
+        "qubits": 4,
+        "rounds": 6,
+        "seeds": [
+          11,
+          22
+        ],
+        "shots_per_round": 2000
+      },
+      "scenario": {
+        "alpha": 0.1,
+        "assignment": "aligned",
+        "budget": 2000,
+        "clients": 3,
+        "partition": "dirichlet",
+        "pilot_fraction": 0.3,
+        "refresh": 1
+      }
+    },
+    "refresh-five": {
+      "actual_pilot_fraction": 0.192,
+      "budgets": {
+        "guarded_box": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1520
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1520
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1520
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1520
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          }
+        ],
+        "practical_uniform": [
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          }
+        ],
+        "uniform_reference": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1520
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1520
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1520
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1520
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          }
+        ]
+      },
+      "config": {
+        "angles": 8,
+        "batch_size": 1,
+        "clients": 3,
+        "dataset": "wdbc",
+        "direction_threshold": 1e-10,
+        "forward_shots": 32,
+        "label_skew_alpha": 0.1,
+        "learning_rate": 0.1,
+        "min_production_per_sign": 2,
+        "pilot_shots_per_sign": 8,
+        "proxy_examples": 2,
+        "proxy_forward_shots": 16,
+        "proxy_shots_per_sign": 3,
+        "qubits": 4,
+        "rounds": 6,
+        "seeds": [
+          11,
+          22
+        ],
+        "shots_per_round": 2000
+      },
+      "scenario": {
+        "alpha": 0.1,
+        "assignment": "aligned",
+        "budget": 2000,
+        "clients": 3,
+        "partition": "dirichlet",
+        "pilot_fraction": 0.2,
+        "refresh": 5
+      }
+    },
+    "reversed-noise": {
+      "actual_pilot_fraction": 0.192,
+      "budgets": {
+        "guarded_box": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          }
+        ],
+        "practical_uniform": [
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          },
+          {
+            "cells": 48,
+            "direction": 0,
+            "forward": 96,
+            "pilots": 0,
+            "production": 1904
+          }
+        ],
+        "uniform_reference": [
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          },
+          {
+            "cells": 48,
+            "direction": 128,
+            "forward": 96,
+            "pilots": 384,
+            "production": 1392
+          }
+        ]
+      },
+      "config": {
+        "angles": 8,
+        "batch_size": 1,
+        "clients": 3,
+        "dataset": "wdbc",
+        "direction_threshold": 1e-10,
+        "forward_shots": 32,
+        "label_skew_alpha": 0.1,
+        "learning_rate": 0.1,
+        "min_production_per_sign": 2,
+        "pilot_shots_per_sign": 8,
+        "proxy_examples": 2,
+        "proxy_forward_shots": 16,
+        "proxy_shots_per_sign": 3,
+        "qubits": 4,
+        "rounds": 6,
+        "seeds": [
+          11,
+          22
+        ],
+        "shots_per_round": 2000
+      },
+      "scenario": {
+        "alpha": 0.1,
+        "assignment": "reversed",
+        "budget": 2000,
+        "clients": 3,
+        "partition": "dirichlet",
+        "pilot_fraction": 0.2,
+        "refresh": 1
+      }
+    }
+  },
+  "reference_for_frozen_states": "practical_uniform",
+  "run_id": "d60c01347d54864193604df9",
+  "scope": "CPU simulated development",
+  "suite": "sweep",
+  "versions": {
+    "clarabel": "0.11.1",
+    "cvxpy": "1.10.0",
+    "numpy": "2.5.5",
+    "pennylane": "0.45.1",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1"
+  }
+}

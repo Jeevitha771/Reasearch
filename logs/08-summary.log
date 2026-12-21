@@ -1,0 +1,30 @@
+status complete
+total_training_shots 900000
+guarded_rounds 90
+guarded_fallbacks {'numerical_fallback': 0, 'rounding_fallback': 0, 'undefined_direction': 1}
+guarded_forced_uniform 0
+guarded_differs_from_own_uniform_reference 89
+seed 11 pools [60, 23, 25, 9] statuses {'guarded': 30}
+guarded_box 0.913988 0.695652 0.833282 {'fn': 7, 'fp': 2, 'tn': 35, 'tp': 16}
+practical_trace 0.913988 0.695652 0.81685 {'fn': 7, 'fp': 3, 'tn': 34, 'tp': 16}
+practical_uniform 0.913988 0.695652 0.833282 {'fn': 7, 'fp': 2, 'tn': 35, 'tp': 16}
+trace_reference 0.923408 0.73913 0.85348 {'fn': 6, 'fp': 2, 'tn': 35, 'tp': 17}
+uniform_reference 0.913988 0.695652 0.833282 {'fn': 7, 'fp': 2, 'tn': 35, 'tp': 16}
+seed 22 pools [60, 23, 25, 9] statuses {'guarded': 30}
+guarded_box 0.847089 0.782609 0.791667 {'fn': 5, 'fp': 7, 'tn': 30, 'tp': 18}
+practical_trace 0.837531 0.869565 0.812447 {'fn': 3, 'fp': 8, 'tn': 29, 'tp': 20}
+practical_uniform 0.854195 0.826087 0.81029 {'fn': 4, 'fp': 7, 'tn': 30, 'tp': 19}
+trace_reference 0.846615 0.869565 0.812447 {'fn': 3, 'fp': 8, 'tn': 29, 'tp': 20}
+uniform_reference 0.852161 0.826087 0.81029 {'fn': 4, 'fp': 7, 'tn': 30, 'tp': 19}
+seed 33 pools [60, 23, 25, 9] statuses {'guarded': 29, 'undefined_direction': 1}
+guarded_box 0.985093 0.956522 0.964747 {'fn': 1, 'fp': 1, 'tn': 36, 'tp': 22}
+practical_trace 0.985093 0.956522 0.964747 {'fn': 1, 'fp': 1, 'tn': 36, 'tp': 22}
+practical_uniform 0.985093 0.956522 0.964747 {'fn': 1, 'fp': 1, 'tn': 36, 'tp': 22}
+trace_reference 0.9843 0.956522 0.964747 {'fn': 1, 'fp': 1, 'tn': 36, 'tp': 22}
+uniform_reference 0.985093 0.956522 0.964747 {'fn': 1, 'fp': 1, 'tn': 36, 'tp': 22}
+common-state harm {'matched_trace_vs_matched_uniform': {'defined': 268, 'fraction': 0.5261194029850746, 'worsened': 141}, 'practical_trace_vs_practical_uniform': {'defined': 268, 'fraction': 0.6940298507462687, 'worsened': 186}} count changes 253 267 / 270
+MSE changes vs practical [0.0025053587189641136, 0.0006561766909592016, 0.0055040787374604746]
+total finite+SGD wall seconds 19.378388799923414
+total offline metrics seconds 5.949979200107919
+exact offline settings/batches 27900 465
+total discarded 57984

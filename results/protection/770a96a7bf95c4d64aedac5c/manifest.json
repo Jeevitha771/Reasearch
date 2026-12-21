@@ -1,0 +1,35 @@
+{
+  "code_version": "0.1.0+889d3ef8ad96a36dc41f28e42681240678586da02deeca82e971c2d25425e821",
+  "config": {
+    "angles": 8,
+    "batch_size": 1,
+    "clients": 3,
+    "dataset": "wdbc",
+    "direction_threshold": 1e-10,
+    "forward_shots": 32,
+    "label_skew_alpha": 0.1,
+    "learning_rate": 0.1,
+    "min_production_per_sign": 2,
+    "pilot_shots_per_sign": 8,
+    "proxy_examples": 2,
+    "proxy_forward_shots": 16,
+    "proxy_shots_per_sign": 3,
+    "qubits": 4,
+    "rounds": 30,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "shots_per_round": 2000
+  },
+  "interpreter": "C:\\CITY\\Research\\FOQFL\\.venv\\Scripts\\python.exe",
+  "method": "protection_check",
+  "numpy": "2.5.5",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.16 (main, Dec 15 2026, 20:46:48) [MSC v.1944 64 bit (AMD64)]",
+  "round_delta": 0.05,
+  "run_id": "770a96a7bf95c4d64aedac5c",
+  "scipy": "1.18.1",
+  "width_repeats": 1000
+}

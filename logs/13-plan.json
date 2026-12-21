@@ -1,0 +1,2186 @@
+{
+  "anchor": {
+    "scenario": {
+      "clients": 3,
+      "partition": "dirichlet",
+      "alpha": 0.1,
+      "assignment": "aligned",
+      "refresh": 1,
+      "pilot_fraction": 0.2,
+      "budget": 2000
+    },
+    "config": {
+      "dataset": "wdbc",
+      "clients": 3,
+      "batch_size": 1,
+      "qubits": 4,
+      "angles": 8,
+      "rounds": 6,
+      "seeds": [
+        11,
+        22
+      ],
+      "label_skew_alpha": 0.1,
+      "learning_rate": 0.1,
+      "shots_per_round": 2000,
+      "forward_shots": 32,
+      "proxy_examples": 2,
+      "proxy_forward_shots": 16,
+      "proxy_shots_per_sign": 3,
+      "direction_threshold": 1e-10,
+      "pilot_shots_per_sign": 8,
+      "min_production_per_sign": 2
+    },
+    "budgets": {
+      "guarded_box": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        }
+      ],
+      "uniform_reference": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        }
+      ],
+      "practical_uniform": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        }
+      ]
+    },
+    "actual_pilot_fraction": 0.192
+  },
+  "iid": {
+    "scenario": {
+      "clients": 3,
+      "partition": "iid",
+      "alpha": 0.1,
+      "assignment": "aligned",
+      "refresh": 1,
+      "pilot_fraction": 0.2,
+      "budget": 2000
+    },
+    "config": {
+      "dataset": "wdbc",
+      "clients": 3,
+      "batch_size": 1,
+      "qubits": 4,
+      "angles": 8,
+      "rounds": 6,
+      "seeds": [
+        11,
+        22
+      ],
+      "label_skew_alpha": 0.1,
+      "learning_rate": 0.1,
+      "shots_per_round": 2000,
+      "forward_shots": 32,
+      "proxy_examples": 2,
+      "proxy_forward_shots": 16,
+      "proxy_shots_per_sign": 3,
+      "direction_threshold": 1e-10,
+      "pilot_shots_per_sign": 8,
+      "min_production_per_sign": 2
+    },
+    "budgets": {
+      "guarded_box": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        }
+      ],
+      "uniform_reference": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        }
+      ],
+      "practical_uniform": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        }
+      ]
+    },
+    "actual_pilot_fraction": 0.192
+  },
+  "dirichlet-05": {
+    "scenario": {
+      "clients": 3,
+      "partition": "dirichlet",
+      "alpha": 0.5,
+      "assignment": "aligned",
+      "refresh": 1,
+      "pilot_fraction": 0.2,
+      "budget": 2000
+    },
+    "config": {
+      "dataset": "wdbc",
+      "clients": 3,
+      "batch_size": 1,
+      "qubits": 4,
+      "angles": 8,
+      "rounds": 6,
+      "seeds": [
+        11,
+        22
+      ],
+      "label_skew_alpha": 0.5,
+      "learning_rate": 0.1,
+      "shots_per_round": 2000,
+      "forward_shots": 32,
+      "proxy_examples": 2,
+      "proxy_forward_shots": 16,
+      "proxy_shots_per_sign": 3,
+      "direction_threshold": 1e-10,
+      "pilot_shots_per_sign": 8,
+      "min_production_per_sign": 2
+    },
+    "budgets": {
+      "guarded_box": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        }
+      ],
+      "uniform_reference": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        }
+      ],
+      "practical_uniform": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        }
+      ]
+    },
+    "actual_pilot_fraction": 0.192
+  },
+  "dirichlet-02": {
+    "scenario": {
+      "clients": 3,
+      "partition": "dirichlet",
+      "alpha": 0.2,
+      "assignment": "aligned",
+      "refresh": 1,
+      "pilot_fraction": 0.2,
+      "budget": 2000
+    },
+    "config": {
+      "dataset": "wdbc",
+      "clients": 3,
+      "batch_size": 1,
+      "qubits": 4,
+      "angles": 8,
+      "rounds": 6,
+      "seeds": [
+        11,
+        22
+      ],
+      "label_skew_alpha": 0.2,
+      "learning_rate": 0.1,
+      "shots_per_round": 2000,
+      "forward_shots": 32,
+      "proxy_examples": 2,
+      "proxy_forward_shots": 16,
+      "proxy_shots_per_sign": 3,
+      "direction_threshold": 1e-10,
+      "pilot_shots_per_sign": 8,
+      "min_production_per_sign": 2
+    },
+    "budgets": {
+      "guarded_box": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        }
+      ],
+      "uniform_reference": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        }
+      ],
+      "practical_uniform": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        }
+      ]
+    },
+    "actual_pilot_fraction": 0.192
+  },
+  "oncology": {
+    "scenario": {
+      "clients": 3,
+      "partition": "oncology",
+      "alpha": 0.1,
+      "assignment": "aligned",
+      "refresh": 1,
+      "pilot_fraction": 0.2,
+      "budget": 2000
+    },
+    "config": {
+      "dataset": "wdbc",
+      "clients": 3,
+      "batch_size": 1,
+      "qubits": 4,
+      "angles": 8,
+      "rounds": 6,
+      "seeds": [
+        11,
+        22
+      ],
+      "label_skew_alpha": 0.1,
+      "learning_rate": 0.1,
+      "shots_per_round": 2000,
+      "forward_shots": 32,
+      "proxy_examples": 2,
+      "proxy_forward_shots": 16,
+      "proxy_shots_per_sign": 3,
+      "direction_threshold": 1e-10,
+      "pilot_shots_per_sign": 8,
+      "min_production_per_sign": 2
+    },
+    "budgets": {
+      "guarded_box": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        }
+      ],
+      "uniform_reference": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        }
+      ],
+      "practical_uniform": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        }
+      ]
+    },
+    "actual_pilot_fraction": 0.192
+  },
+  "five-sites": {
+    "scenario": {
+      "clients": 5,
+      "partition": "dirichlet",
+      "alpha": 0.1,
+      "assignment": "aligned",
+      "refresh": 1,
+      "pilot_fraction": 0.2,
+      "budget": 2000
+    },
+    "config": {
+      "dataset": "wdbc",
+      "clients": 5,
+      "batch_size": 1,
+      "qubits": 4,
+      "angles": 8,
+      "rounds": 6,
+      "seeds": [
+        11,
+        22
+      ],
+      "label_skew_alpha": 0.1,
+      "learning_rate": 0.1,
+      "shots_per_round": 2000,
+      "forward_shots": 32,
+      "proxy_examples": 2,
+      "proxy_forward_shots": 16,
+      "proxy_shots_per_sign": 3,
+      "direction_threshold": 1e-10,
+      "pilot_shots_per_sign": 5,
+      "min_production_per_sign": 2
+    },
+    "budgets": {
+      "guarded_box": [
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 128,
+          "pilots": 400,
+          "production": 1312
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 128,
+          "pilots": 400,
+          "production": 1312
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 128,
+          "pilots": 400,
+          "production": 1312
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 128,
+          "pilots": 400,
+          "production": 1312
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 128,
+          "pilots": 400,
+          "production": 1312
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 128,
+          "pilots": 400,
+          "production": 1312
+        }
+      ],
+      "uniform_reference": [
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 128,
+          "pilots": 400,
+          "production": 1312
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 128,
+          "pilots": 400,
+          "production": 1312
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 128,
+          "pilots": 400,
+          "production": 1312
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 128,
+          "pilots": 400,
+          "production": 1312
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 128,
+          "pilots": 400,
+          "production": 1312
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 128,
+          "pilots": 400,
+          "production": 1312
+        }
+      ],
+      "practical_uniform": [
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1840
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1840
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1840
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1840
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1840
+        },
+        {
+          "cells": 80,
+          "forward": 160,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1840
+        }
+      ]
+    },
+    "actual_pilot_fraction": 0.2
+  },
+  "reversed-noise": {
+    "scenario": {
+      "clients": 3,
+      "partition": "dirichlet",
+      "alpha": 0.1,
+      "assignment": "reversed",
+      "refresh": 1,
+      "pilot_fraction": 0.2,
+      "budget": 2000
+    },
+    "config": {
+      "dataset": "wdbc",
+      "clients": 3,
+      "batch_size": 1,
+      "qubits": 4,
+      "angles": 8,
+      "rounds": 6,
+      "seeds": [
+        11,
+        22
+      ],
+      "label_skew_alpha": 0.1,
+      "learning_rate": 0.1,
+      "shots_per_round": 2000,
+      "forward_shots": 32,
+      "proxy_examples": 2,
+      "proxy_forward_shots": 16,
+      "proxy_shots_per_sign": 3,
+      "direction_threshold": 1e-10,
+      "pilot_shots_per_sign": 8,
+      "min_production_per_sign": 2
+    },
+    "budgets": {
+      "guarded_box": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        }
+      ],
+      "uniform_reference": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        }
+      ],
+      "practical_uniform": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        }
+      ]
+    },
+    "actual_pilot_fraction": 0.192
+  },
+  "refresh-five": {
+    "scenario": {
+      "clients": 3,
+      "partition": "dirichlet",
+      "alpha": 0.1,
+      "assignment": "aligned",
+      "refresh": 5,
+      "pilot_fraction": 0.2,
+      "budget": 2000
+    },
+    "config": {
+      "dataset": "wdbc",
+      "clients": 3,
+      "batch_size": 1,
+      "qubits": 4,
+      "angles": 8,
+      "rounds": 6,
+      "seeds": [
+        11,
+        22
+      ],
+      "label_skew_alpha": 0.1,
+      "learning_rate": 0.1,
+      "shots_per_round": 2000,
+      "forward_shots": 32,
+      "proxy_examples": 2,
+      "proxy_forward_shots": 16,
+      "proxy_shots_per_sign": 3,
+      "direction_threshold": 1e-10,
+      "pilot_shots_per_sign": 8,
+      "min_production_per_sign": 2
+    },
+    "budgets": {
+      "guarded_box": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 384,
+          "production": 1520
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 384,
+          "production": 1520
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 384,
+          "production": 1520
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 384,
+          "production": 1520
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        }
+      ],
+      "uniform_reference": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 384,
+          "production": 1520
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 384,
+          "production": 1520
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 384,
+          "production": 1520
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 384,
+          "production": 1520
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 384,
+          "production": 1392
+        }
+      ],
+      "practical_uniform": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        }
+      ]
+    },
+    "actual_pilot_fraction": 0.192
+  },
+  "pilots-10": {
+    "scenario": {
+      "clients": 3,
+      "partition": "dirichlet",
+      "alpha": 0.1,
+      "assignment": "aligned",
+      "refresh": 1,
+      "pilot_fraction": 0.1,
+      "budget": 2000
+    },
+    "config": {
+      "dataset": "wdbc",
+      "clients": 3,
+      "batch_size": 1,
+      "qubits": 4,
+      "angles": 8,
+      "rounds": 6,
+      "seeds": [
+        11,
+        22
+      ],
+      "label_skew_alpha": 0.1,
+      "learning_rate": 0.1,
+      "shots_per_round": 2000,
+      "forward_shots": 32,
+      "proxy_examples": 2,
+      "proxy_forward_shots": 16,
+      "proxy_shots_per_sign": 3,
+      "direction_threshold": 1e-10,
+      "pilot_shots_per_sign": 4,
+      "min_production_per_sign": 2
+    },
+    "budgets": {
+      "guarded_box": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 1584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 1584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 1584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 1584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 1584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 1584
+        }
+      ],
+      "uniform_reference": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 1584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 1584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 1584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 1584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 1584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 1584
+        }
+      ],
+      "practical_uniform": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        }
+      ]
+    },
+    "actual_pilot_fraction": 0.096
+  },
+  "pilots-30": {
+    "scenario": {
+      "clients": 3,
+      "partition": "dirichlet",
+      "alpha": 0.1,
+      "assignment": "aligned",
+      "refresh": 1,
+      "pilot_fraction": 0.3,
+      "budget": 2000
+    },
+    "config": {
+      "dataset": "wdbc",
+      "clients": 3,
+      "batch_size": 1,
+      "qubits": 4,
+      "angles": 8,
+      "rounds": 6,
+      "seeds": [
+        11,
+        22
+      ],
+      "label_skew_alpha": 0.1,
+      "learning_rate": 0.1,
+      "shots_per_round": 2000,
+      "forward_shots": 32,
+      "proxy_examples": 2,
+      "proxy_forward_shots": 16,
+      "proxy_shots_per_sign": 3,
+      "direction_threshold": 1e-10,
+      "pilot_shots_per_sign": 12,
+      "min_production_per_sign": 2
+    },
+    "budgets": {
+      "guarded_box": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 576,
+          "production": 1200
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 576,
+          "production": 1200
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 576,
+          "production": 1200
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 576,
+          "production": 1200
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 576,
+          "production": 1200
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 576,
+          "production": 1200
+        }
+      ],
+      "uniform_reference": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 576,
+          "production": 1200
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 576,
+          "production": 1200
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 576,
+          "production": 1200
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 576,
+          "production": 1200
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 576,
+          "production": 1200
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 576,
+          "production": 1200
+        }
+      ],
+      "practical_uniform": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 1904
+        }
+      ]
+    },
+    "actual_pilot_fraction": 0.288
+  },
+  "budget-1000": {
+    "scenario": {
+      "clients": 3,
+      "partition": "dirichlet",
+      "alpha": 0.1,
+      "assignment": "aligned",
+      "refresh": 1,
+      "pilot_fraction": 0.2,
+      "budget": 1000
+    },
+    "config": {
+      "dataset": "wdbc",
+      "clients": 3,
+      "batch_size": 1,
+      "qubits": 4,
+      "angles": 8,
+      "rounds": 6,
+      "seeds": [
+        11,
+        22
+      ],
+      "label_skew_alpha": 0.1,
+      "learning_rate": 0.1,
+      "shots_per_round": 1000,
+      "forward_shots": 32,
+      "proxy_examples": 2,
+      "proxy_forward_shots": 16,
+      "proxy_shots_per_sign": 3,
+      "direction_threshold": 1e-10,
+      "pilot_shots_per_sign": 4,
+      "min_production_per_sign": 2
+    },
+    "budgets": {
+      "guarded_box": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 584
+        }
+      ],
+      "uniform_reference": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 584
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 192,
+          "production": 584
+        }
+      ],
+      "practical_uniform": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 904
+        }
+      ]
+    },
+    "actual_pilot_fraction": 0.192
+  },
+  "budget-5000": {
+    "scenario": {
+      "clients": 3,
+      "partition": "dirichlet",
+      "alpha": 0.1,
+      "assignment": "aligned",
+      "refresh": 1,
+      "pilot_fraction": 0.2,
+      "budget": 5000
+    },
+    "config": {
+      "dataset": "wdbc",
+      "clients": 3,
+      "batch_size": 1,
+      "qubits": 4,
+      "angles": 8,
+      "rounds": 6,
+      "seeds": [
+        11,
+        22
+      ],
+      "label_skew_alpha": 0.1,
+      "learning_rate": 0.1,
+      "shots_per_round": 5000,
+      "forward_shots": 32,
+      "proxy_examples": 2,
+      "proxy_forward_shots": 16,
+      "proxy_shots_per_sign": 3,
+      "direction_threshold": 1e-10,
+      "pilot_shots_per_sign": 20,
+      "min_production_per_sign": 2
+    },
+    "budgets": {
+      "guarded_box": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 960,
+          "production": 3816
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 960,
+          "production": 3816
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 960,
+          "production": 3816
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 960,
+          "production": 3816
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 960,
+          "production": 3816
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 960,
+          "production": 3816
+        }
+      ],
+      "uniform_reference": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 960,
+          "production": 3816
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 960,
+          "production": 3816
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 960,
+          "production": 3816
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 960,
+          "production": 3816
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 960,
+          "production": 3816
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 960,
+          "production": 3816
+        }
+      ],
+      "practical_uniform": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 4904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 4904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 4904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 4904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 4904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 4904
+        }
+      ]
+    },
+    "actual_pilot_fraction": 0.192
+  },
+  "budget-20000": {
+    "scenario": {
+      "clients": 3,
+      "partition": "dirichlet",
+      "alpha": 0.1,
+      "assignment": "aligned",
+      "refresh": 1,
+      "pilot_fraction": 0.2,
+      "budget": 20000
+    },
+    "config": {
+      "dataset": "wdbc",
+      "clients": 3,
+      "batch_size": 1,
+      "qubits": 4,
+      "angles": 8,
+      "rounds": 6,
+      "seeds": [
+        11,
+        22
+      ],
+      "label_skew_alpha": 0.1,
+      "learning_rate": 0.1,
+      "shots_per_round": 20000,
+      "forward_shots": 32,
+      "proxy_examples": 2,
+      "proxy_forward_shots": 16,
+      "proxy_shots_per_sign": 3,
+      "direction_threshold": 1e-10,
+      "pilot_shots_per_sign": 83,
+      "min_production_per_sign": 2
+    },
+    "budgets": {
+      "guarded_box": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 3984,
+          "production": 15792
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 3984,
+          "production": 15792
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 3984,
+          "production": 15792
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 3984,
+          "production": 15792
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 3984,
+          "production": 15792
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 3984,
+          "production": 15792
+        }
+      ],
+      "uniform_reference": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 3984,
+          "production": 15792
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 3984,
+          "production": 15792
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 3984,
+          "production": 15792
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 3984,
+          "production": 15792
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 3984,
+          "production": 15792
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 128,
+          "pilots": 3984,
+          "production": 15792
+        }
+      ],
+      "practical_uniform": [
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 19904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 19904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 19904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 19904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 19904
+        },
+        {
+          "cells": 48,
+          "forward": 96,
+          "direction": 0,
+          "pilots": 0,
+          "production": 19904
+        }
+      ]
+    },
+    "actual_pilot_fraction": 0.1992
+  }
+}

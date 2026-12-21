@@ -1,0 +1,49 @@
+{
+  "accuracy_rows_per_client": 4,
+  "accuracy_shots_per_row": 16,
+  "code_version": "0.1.0+3841f0237388ffd178fd6b895e455f3c6b03589e0a7c258dc8dcce4c64c6a0d8",
+  "config": {
+    "angles": 8,
+    "batch_size": 1,
+    "clients": 3,
+    "dataset": "wdbc",
+    "direction_threshold": 1e-10,
+    "forward_shots": 32,
+    "label_skew_alpha": 0.1,
+    "learning_rate": 0.1,
+    "min_production_per_sign": 2,
+    "pilot_shots_per_sign": 8,
+    "proxy_examples": 2,
+    "proxy_forward_shots": 16,
+    "proxy_shots_per_sign": 3,
+    "qubits": 4,
+    "rounds": 30,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "shots_per_round": 2000
+  },
+  "experiment": "accuracy_smoke",
+  "malignant_threshold": 0.5,
+  "methods": [
+    "practical_uniform",
+    "daqfl_inspired_accuracy_sum",
+    "daqfl_inspired_accuracy_sum_div_clients"
+  ],
+  "partition": "dirichlet",
+  "python": "3.12.16",
+  "round_index": 0,
+  "run_id": "dda0e84b5a5160186bd49587",
+  "scope": "CPU WDBC simulation, no development or test evaluation",
+  "seed": 11,
+  "source_fidelity": "unverified",
+  "versions": {
+    "numpy": "2.5.5",
+    "pennylane": "0.45.1",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1"
+  },
+  "zero_accuracy_weights": "training_size"
+}

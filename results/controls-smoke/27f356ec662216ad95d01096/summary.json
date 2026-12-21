@@ -1,0 +1,360 @@
+{
+  "arms": {
+    "coordinate_ema": {
+      "communication_rounds": 2,
+      "elapsed_seconds_including_validation": 0.026956100002280436,
+      "parameters": 8,
+      "production_by_client": [
+        [
+          640,
+          640,
+          624
+        ],
+        [
+          636,
+          636,
+          632
+        ]
+      ],
+      "quantum_shots": 4000,
+      "validation": {
+        "device_batches": 1,
+        "exact_settings": 60,
+        "metrics": {
+          "average_precision": 0.4975031321668537,
+          "confusion": {
+            "fn": 11,
+            "fp": 16,
+            "tn": 21,
+            "tp": 12
+          },
+          "macro_f1": 0.5396419437340154,
+          "malignant_recall": 0.5217391304347826,
+          "score_ties_at_half": 0
+        },
+        "seconds": 0.007917400005680975
+      }
+    },
+    "fedavg_logistic": {
+      "communication_rounds": 2,
+      "elapsed_seconds_including_validation": 0.00543409999954747,
+      "parameters": 5,
+      "quantum_shots": null,
+      "validation": {
+        "metrics": {
+          "average_precision": 0.9460888850615361,
+          "confusion": {
+            "fn": 17,
+            "fp": 0,
+            "tn": 37,
+            "tp": 6
+          },
+          "macro_f1": 0.6134899583175445,
+          "malignant_recall": 0.2608695652173913,
+          "score_ties_at_half": 0
+        }
+      }
+    },
+    "guarded_box": {
+      "communication_rounds": 2,
+      "elapsed_seconds_including_validation": 0.13644100000237813,
+      "parameters": 8,
+      "production_by_client": [
+        [
+          161,
+          714,
+          517
+        ],
+        [
+          183,
+          806,
+          403
+        ]
+      ],
+      "quantum_shots": 4000,
+      "validation": {
+        "device_batches": 1,
+        "exact_settings": 60,
+        "metrics": {
+          "average_precision": 0.5057823430996442,
+          "confusion": {
+            "fn": 11,
+            "fp": 16,
+            "tn": 21,
+            "tp": 12
+          },
+          "macro_f1": 0.5396419437340154,
+          "malignant_recall": 0.5217391304347826,
+          "score_ties_at_half": 0
+        },
+        "seconds": 0.008177499999874271
+      }
+    },
+    "practical_trace": {
+      "communication_rounds": 2,
+      "elapsed_seconds_including_validation": 0.03734880000411067,
+      "parameters": 8,
+      "production_by_client": [
+        [
+          62,
+          892,
+          566
+        ],
+        [
+          100,
+          970,
+          450
+        ]
+      ],
+      "quantum_shots": 4000,
+      "validation": {
+        "device_batches": 1,
+        "exact_settings": 60,
+        "metrics": {
+          "average_precision": 0.5023808631315412,
+          "confusion": {
+            "fn": 11,
+            "fp": 16,
+            "tn": 21,
+            "tp": 12
+          },
+          "macro_f1": 0.5396419437340154,
+          "malignant_recall": 0.5217391304347826,
+          "score_ties_at_half": 0
+        },
+        "seconds": 0.010124000000359956
+      }
+    },
+    "practical_uniform": {
+      "communication_rounds": 2,
+      "elapsed_seconds_including_validation": 0.027146000000357162,
+      "parameters": 8,
+      "production_by_client": [
+        [
+          640,
+          640,
+          624
+        ],
+        [
+          640,
+          624,
+          640
+        ]
+      ],
+      "quantum_shots": 4000,
+      "validation": {
+        "device_batches": 1,
+        "exact_settings": 60,
+        "metrics": {
+          "average_precision": 0.5041101022969686,
+          "confusion": {
+            "fn": 11,
+            "fp": 16,
+            "tn": 21,
+            "tp": 12
+          },
+          "macro_f1": 0.5396419437340154,
+          "malignant_recall": 0.5217391304347826,
+          "score_ties_at_half": 0
+        },
+        "seconds": 0.007167999996454455
+      }
+    },
+    "trace_reference": {
+      "communication_rounds": 2,
+      "elapsed_seconds_including_validation": 0.06246009999449598,
+      "parameters": 8,
+      "production_by_client": [
+        [
+          58,
+          816,
+          518
+        ],
+        [
+          88,
+          896,
+          408
+        ]
+      ],
+      "quantum_shots": 4000,
+      "validation": {
+        "device_batches": 1,
+        "exact_settings": 60,
+        "metrics": {
+          "average_precision": 0.49445774278239696,
+          "confusion": {
+            "fn": 11,
+            "fp": 16,
+            "tn": 21,
+            "tp": 12
+          },
+          "macro_f1": 0.5396419437340154,
+          "malignant_recall": 0.5217391304347826,
+          "score_ties_at_half": 0
+        },
+        "seconds": 0.005911399995966349
+      }
+    },
+    "uniform_reference": {
+      "communication_rounds": 2,
+      "elapsed_seconds_including_validation": 0.05672900000354275,
+      "parameters": 8,
+      "production_by_client": [
+        [
+          464,
+          464,
+          464
+        ],
+        [
+          464,
+          464,
+          464
+        ]
+      ],
+      "quantum_shots": 4000,
+      "validation": {
+        "device_batches": 1,
+        "exact_settings": 60,
+        "metrics": {
+          "average_precision": 0.5065737014996983,
+          "confusion": {
+            "fn": 11,
+            "fp": 16,
+            "tn": 21,
+            "tp": 12
+          },
+          "macro_f1": 0.5396419437340154,
+          "malignant_recall": 0.5217391304347826,
+          "score_ties_at_half": 0
+        },
+        "seconds": 0.01101060000655707
+      }
+    },
+    "within_client_trace": {
+      "communication_rounds": 2,
+      "elapsed_seconds_including_validation": 0.03838240000186488,
+      "parameters": 8,
+      "production_by_client": [
+        [
+          507,
+          507,
+          506
+        ],
+        [
+          507,
+          506,
+          507
+        ]
+      ],
+      "quantum_shots": 4000,
+      "validation": {
+        "device_batches": 1,
+        "exact_settings": 60,
+        "metrics": {
+          "average_precision": 0.5016044656160132,
+          "confusion": {
+            "fn": 11,
+            "fp": 16,
+            "tn": 21,
+            "tp": 12
+          },
+          "macro_f1": 0.5396419437340154,
+          "malignant_recall": 0.5217391304347826,
+          "score_ties_at_half": 0
+        },
+        "seconds": 0.006195800000568852
+      }
+    }
+  },
+  "classical_minus_quantum_parameters": -3,
+  "different_production_cells_by_round": {
+    "coordinate_ema_vs_within_client_trace": [
+      41,
+      44
+    ],
+    "guarded_box_vs_coordinate_ema": [
+      48,
+      48
+    ],
+    "guarded_box_vs_practical_trace": [
+      48,
+      44
+    ],
+    "guarded_box_vs_practical_uniform": [
+      48,
+      48
+    ],
+    "guarded_box_vs_trace_reference": [
+      48,
+      47
+    ],
+    "guarded_box_vs_uniform_reference": [
+      48,
+      47
+    ],
+    "guarded_box_vs_within_client_trace": [
+      48,
+      48
+    ],
+    "practical_trace_vs_coordinate_ema": [
+      48,
+      48
+    ],
+    "practical_trace_vs_practical_uniform": [
+      48,
+      48
+    ],
+    "practical_trace_vs_within_client_trace": [
+      44,
+      46
+    ],
+    "practical_uniform_vs_coordinate_ema": [
+      0,
+      48
+    ],
+    "practical_uniform_vs_within_client_trace": [
+      41,
+      48
+    ],
+    "trace_reference_vs_coordinate_ema": [
+      46,
+      48
+    ],
+    "trace_reference_vs_practical_trace": [
+      34,
+      43
+    ],
+    "trace_reference_vs_practical_uniform": [
+      46,
+      48
+    ],
+    "trace_reference_vs_within_client_trace": [
+      42,
+      46
+    ],
+    "uniform_reference_vs_coordinate_ema": [
+      48,
+      48
+    ],
+    "uniform_reference_vs_practical_trace": [
+      48,
+      48
+    ],
+    "uniform_reference_vs_practical_uniform": [
+      48,
+      48
+    ],
+    "uniform_reference_vs_trace_reference": [
+      48,
+      43
+    ],
+    "uniform_reference_vs_within_client_trace": [
+      46,
+      48
+    ]
+  },
+  "offline_exact_seconds": 0.05650470000546193,
+  "offline_exact_settings": 420,
+  "status": "passed",
+  "total_quantum_shots": 28000
+}

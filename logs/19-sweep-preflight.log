@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\CITY\Research\FOQFL\scripts\phase19_sweep.py", line 344, in <module>
+    main()
+  File "C:\CITY\Research\FOQFL\scripts\phase19_sweep.py", line 325, in main
+    write_chunk(path, chunk)
+  File "C:\CITY\Research\FOQFL\scripts\phase19_sweep.py", line 149, in write_chunk
+    os.link(work, path)
+PermissionError: [WinError 5] Access is denied: 'C:\\CITY\\Research\\FOQFL\\results\\phase19-sweep\\states\\tmpcdc5hu90.tmp' -> 'results\\phase19-sweep\\states\\seed-101-round-00.json.gz'

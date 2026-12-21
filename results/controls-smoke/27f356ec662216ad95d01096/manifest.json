@@ -1,0 +1,73 @@
+{
+  "classical_shots": "N/A (JSON null)",
+  "code_version": "0.1.0+5376c8e683870e081f14ea2721fbbbdc9233ae16657d292c36f3d330e44fedd7",
+  "config": {
+    "angles": 8,
+    "batch_size": 1,
+    "clients": 3,
+    "dataset": "wdbc",
+    "direction_threshold": 1e-10,
+    "forward_shots": 32,
+    "label_skew_alpha": 0.1,
+    "learning_rate": 0.1,
+    "min_production_per_sign": 2,
+    "pilot_shots_per_sign": 8,
+    "proxy_examples": 2,
+    "proxy_forward_shots": 16,
+    "proxy_shots_per_sign": 3,
+    "qubits": 4,
+    "rounds": 30,
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "shots_per_round": 2000
+  },
+  "ema": {
+    "decay": 0.9,
+    "priority_limits": [
+      0.25,
+      16.0
+    ],
+    "regularizer": 0.001
+  },
+  "evaluation_size": 60,
+  "experiment": "paired_controls_smoke",
+  "method_registry": {
+    "coordinate_ema": "previous gradient and variance EMAs with forward cost only",
+    "daqfl_inspired_accuracy_sum": "accuracy-smoke only, normalized accuracy-weighted sum",
+    "daqfl_inspired_accuracy_sum_div_clients": "accuracy-smoke only, normalized accuracy-weighted sum divided by clients",
+    "fedavg_logistic": "sample-weighted averaging of local logistic models",
+    "guarded_box": "global trace with a directional box guard",
+    "practical_trace": "global square-root trace with pilot cost only",
+    "practical_uniform": "uniform with forward cost only",
+    "trace_reference": "global square-root trace with matched direction cost",
+    "uniform_reference": "uniform with matched pilot and direction costs",
+    "within_client_trace": "equal client quotas then local square-root trace with pilot cost"
+  },
+  "methods": [
+    "guarded_box",
+    "uniform_reference",
+    "trace_reference",
+    "practical_trace",
+    "practical_uniform",
+    "coordinate_ema",
+    "within_client_trace",
+    "fedavg_logistic"
+  ],
+  "partition": "dirichlet",
+  "python": "3.12.16",
+  "rounds": 2,
+  "run_id": "27f356ec662216ad95d01096",
+  "scope": "CPU WDBC simulation, exploratory development validation",
+  "seed": 11,
+  "versions": {
+    "clarabel": "0.11.1",
+    "cvxpy": "1.10.0",
+    "numpy": "2.5.5",
+    "pennylane": "0.45.1",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1"
+  }
+}

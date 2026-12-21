@@ -1,0 +1,30 @@
+{
+  "noisy_checks": {
+    "0.005": {
+      "max_errors": {
+        "expectation_derivative": 1.4930640057642108e-10,
+        "loss_gradient": 2.2980101155312127e-10
+      },
+      "max_sampling_standard_errors": 0.5493876479062246,
+      "offline_exact_seconds": 0.7200317000169889,
+      "offline_exact_settings": 150,
+      "sampling_shots": 120000
+    },
+    "0.02": {
+      "max_errors": {
+        "expectation_derivative": 9.556276603372993e-11,
+        "loss_gradient": 1.3363125883625315e-10
+      },
+      "max_sampling_standard_errors": 0.5502525498751535,
+      "offline_exact_seconds": 0.8261323000042466,
+      "offline_exact_settings": 150,
+      "sampling_shots": 120000
+    }
+  },
+  "status": "passed",
+  "zero_noise_max_errors": {
+    "expectation": 2.220446049250313e-16,
+    "gradient": 9.992007221626409e-16,
+    "shifted": 1.7763568394002505e-15
+  }
+}
