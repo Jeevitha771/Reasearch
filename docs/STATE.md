@@ -1,5 +1,20 @@
 # FOQFL handoff
 
+## Current deliverable · Phase 21C4
+
+The corrected manuscript is `results/phase21c4-manuscript/paper.pdf` and
+the reproducibility package is
+`results/archives/foqfl-phase21c4-reproducible.zip`. See
+`docs/phases/21C4.md` for the finding-by-finding audit, source checks,
+verification commands, and remaining limitations.
+
+The nine-page PDF and the package were compiled and verified against the
+manifest. Earlier versions and experimental results remain preserved. The
+test suite and setup checks passed with a synthetic WDBC-shaped test loader
+to keep locked records inaccessible. No training, new research sampling, or
+locked-holdout scoring was performed. Author and venue metadata remain open.
+No commit or push was made.
+
 Phase 21C3 is complete. The current manuscript is
 results/phase21c3-manuscript/paper.pdf (9 pages, 348,877 bytes, 30/30 verified
 and cited references, clickable hyperref links) and the canonical reproducible
