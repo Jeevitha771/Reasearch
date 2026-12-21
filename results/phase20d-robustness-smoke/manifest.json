@@ -1,0 +1,57 @@
+{
+  "budget": 5000,
+  "conditions": [
+    "iid_ideal",
+    "oncology_noise_aligned"
+  ],
+  "discarded_shots": 0,
+  "mode": "smoke",
+  "noise_check": {
+    "noisy_checks": {
+      "0.005": {
+        "max_errors": {
+          "expectation_derivative": 1.4930640057642108e-10,
+          "loss_gradient": 2.2980101155312127e-10
+        },
+        "max_sampling_standard_errors": 0.5493876479062246,
+        "offline_exact_seconds": 0.9654020999732893,
+        "offline_exact_settings": 150,
+        "sampling_shots": 120000
+      },
+      "0.02": {
+        "max_errors": {
+          "expectation_derivative": 9.556276603372993e-11,
+          "loss_gradient": 1.3363125883625315e-10
+        },
+        "max_sampling_standard_errors": 0.5502525498751535,
+        "offline_exact_seconds": 0.5181486000365112,
+        "offline_exact_settings": 150,
+        "sampling_shots": 120000
+      }
+    },
+    "status": "passed",
+    "zero_noise_max_errors": {
+      "expectation": 2.220446049250313e-16,
+      "gradient": 9.992007221626409e-16,
+      "shifted": 1.7763568394002505e-15
+    }
+  },
+  "offline_eval_exact_settings": 480,
+  "phase": "20D",
+  "protocol_sha256": "1892a84b3748aaa1546c17ab893748009a0f1485df0ad7dfd3227fbc42b134ec",
+  "rounds": 2,
+  "seeds": [
+    101
+  ],
+  "stage_shots": {
+    "pilot": 3072,
+    "production": 74880,
+    "train_forward": 1536,
+    "validation_forward": 128,
+    "validation_shift": 384
+  },
+  "test_scoring_calls": 0,
+  "total_measured_rounds": 16,
+  "total_training_shots": 80000,
+  "wall_seconds": 13.193636800002423
+}

@@ -1,0 +1,31 @@
+{
+  "anchors": 30,
+  "budgets": [
+    1000,
+    2000,
+    5000,
+    10000,
+    20000
+  ],
+  "matched_production_isolation_new_shots": 0,
+  "method": "static_weighted",
+  "new_discarded_shots": 0,
+  "new_measured_rounds": 1500,
+  "new_sampled_shots": 11400000,
+  "new_stage_shots": {
+    "pilot": 0,
+    "production": 11256000,
+    "train_forward": 144000,
+    "validation_forward": 0,
+    "validation_shift": 0
+  },
+  "phase": "20A2",
+  "repeats": 10,
+  "reused_phase19_rounds": 7500,
+  "runtime_caveat": "static_weighted runtime was recorded in a separate execution session from Phase 19 and was not interleaved in the rotating Phase 19 method loop.",
+  "source_phase19_manifest_sha256": "4a7350a6227cb3613ffde68a8e5398b16670c2b40edc4f20028c793a09846402",
+  "source_phase19_verified_sha256": "c9b66a1fa865140a76a423ed627e416be237f586b2cfa336a2be5a97b0a38335",
+  "summed_round_runtime_seconds": 37.521825899835676,
+  "test_scoring_calls": 0,
+  "wall_seconds": 44.129165300008026
+}

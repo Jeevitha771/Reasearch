@@ -187,3 +187,19 @@ def summarize_pilots(residual: SharedResidual, pilots: ShiftSamples,
                         probability.upper, variance.lower, variance.upper, k_scale, trace,
                         protected, lower, upper, method, round_delta, cell_delta, direction_defined)
 
+
+def laplace_trace_point(summary: PilotSummary) -> np.ndarray:
+    """Laplace-smoothed Pauli trace coefficients using q_hat = (k + 1) / (n + 2).
+
+    Replaces the plug-in variance 4*q*(1-q) with its Beta(1,1)-smoothed counterpart
+    so extreme pilot counts (k=0 or k=n) retain strictly positive variance estimates.
+    Zero-residual cells still evaluate to 0 through summary.gradient_scale_squared.
+    """
+    k = np.asarray(summary.positive_counts, dtype=np.float64)
+    n = np.asarray(summary.shots, dtype=np.float64)
+    q_smooth = (k + 1.0) / (n + 2.0)
+    variance_smooth = 4.0 * q_smooth * (1.0 - q_smooth)
+    result = np.asarray(summary.gradient_scale_squared, dtype=np.float64) * variance_smooth
+    result.flags.writeable = False
+    return result
+

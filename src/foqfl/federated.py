@@ -8,16 +8,17 @@ import numpy as np
 from numpy.typing import ArrayLike
 
 from .adaptive import CoordinateHistory, variance_observation, within_client_counts
-from .config import AdaptiveMethod, Method, RunConfig, validate_seed
+from .config import AdaptiveMethod, BaselineMethod, Method, RunConfig, validate_seed
 from .data import PreparedData
 from .gradients import SharedResidual, estimate_gradient, sample_forward, sample_shifts
 from .partitions import Hospital
-from .protection import PilotSummary, sample_protected_direction, summarize_pilots
+from .protection import PilotSummary, laplace_trace_point, sample_protected_direction, summarize_pilots
 from .quantum import N_ANGLES, N_QUBITS, SampledCircuit, simulation_scope
 from .randomness import Stream, rng
 from .sampling import DiscardRecord, ShotLedger, ShotRecord, Stage
 from .scheduler import (
-    RELATIVE_TRACE_TOLERANCE, AllocationStatus, allocate, guard_tolerance, robust_change, trace_objective,
+    RELATIVE_TRACE_TOLERANCE, AllocationStatus, allocate, guard_tolerance, robust_change,
+    static_weighted_counts, trace_objective,
 )
 
 
@@ -104,7 +105,7 @@ def draw_round_batches(config, hospitals, seed, round_index):
 
 
 def run_round(config: RunConfig, data: PreparedData, hospitals: tuple[Hospital, ...],
-              theta: ArrayLike, seed: int, method: Method | AdaptiveMethod, *, round_index: int = 0,
+              theta: ArrayLike, seed: int, method: Method | AdaptiveMethod | BaselineMethod, *, round_index: int = 0,
               history: CoordinateHistory | None = None) -> RoundResult:
     """Run one round at a supplied shared theta. Hospital order defines cell order."""
     config.budget(method)
@@ -118,13 +119,19 @@ def run_round(config: RunConfig, data: PreparedData, hospitals: tuple[Hospital, 
 
 
 def measure_round(sampled: SampledCircuit, config: RunConfig, data: PreparedData,
-                  hospitals: tuple[Hospital, ...], theta: ArrayLike, seed: int, method: Method | AdaptiveMethod, *,
+                  hospitals: tuple[Hospital, ...], theta: ArrayLike, seed: int,
+                  method: Method | AdaptiveMethod | BaselineMethod, *,
                   round_index: int = 0, replicate: int | None = None,
                   decision_cache: dict | None = None, history: CoordinateHistory | None = None) -> RoundResult:
     """Run a round with an empty ledger, optionally reusing scoped probabilities."""
     if sampled.ledger.entries:
         raise ValueError("measure_round requires a fresh sampler ledger")
-    method = AdaptiveMethod(method) if method in tuple(AdaptiveMethod) else Method(method)
+    if method in tuple(AdaptiveMethod):
+        method = AdaptiveMethod(method)
+    elif method in tuple(BaselineMethod):
+        method = BaselineMethod(method)
+    else:
+        method = Method(method)
     if method == AdaptiveMethod.COORDINATE_EMA:
         history = history or CoordinateHistory(seed)
     elif history is not None:
@@ -158,6 +165,9 @@ def measure_round(sampled: SampledCircuit, config: RunConfig, data: PreparedData
         Method.PRACTICAL_UNIFORM: "uniform",
         AdaptiveMethod.COORDINATE_EMA: "coordinate_ema",
         AdaptiveMethod.WITHIN_CLIENT: "within_client_trace",
+        BaselineMethod.STATIC_WEIGHTED: "static_weighted",
+        BaselineMethod.REGULARIZED_TRACE_REFERENCE: "sqrt",
+        BaselineMethod.PRACTICAL_REGULARIZED_TRACE: "sqrt",
     }[method]
     measurement = {"method": method.value, "round_index": round_index}
     if replicate is not None:
@@ -190,7 +200,10 @@ def measure_round(sampled: SampledCircuit, config: RunConfig, data: PreparedData
             discarded.add(Stage.PILOT)
 
     # Only the guarded method receives directional bounds. Diagnostics use them below.
-    objective = pilot_summary.trace_point if pilot_summary is not None else np.zeros(budget.cells)
+    if method in (BaselineMethod.REGULARIZED_TRACE_REFERENCE, BaselineMethod.PRACTICAL_REGULARIZED_TRACE):
+        objective = laplace_trace_point(pilot_summary)
+    else:
+        objective = pilot_summary.trace_point if pilot_summary is not None else np.zeros(budget.cells)
     bounds = {"lower": pilot_summary.L, "upper": pilot_summary.U} if mode == "guarded" else {}
     v = objective if mode != "uniform" else np.zeros(budget.cells)
     direction_defined = direction is not None and direction.defined
@@ -205,6 +218,11 @@ def measure_round(sampled: SampledCircuit, config: RunConfig, data: PreparedData
         shots = within_client_counts(v, budget, config.clients, minimum, round_index)
         status, reason = AllocationStatus.UNGUARDED, "equal_client_quotas"
         solver, solver_status = "bounded_square_root_per_client", "allocated"
+    elif method == BaselineMethod.STATIC_WEIGHTED:
+        shots = static_weighted_counts(weights, budget.production, budget.cells,
+                                       minimum=minimum, round_index=round_index)
+        status, reason = AllocationStatus.UNGUARDED, "static_client_weight_quotas"
+        solver, solver_status = "proportional_largest_remainder", "allocated"
     else:
         cache_key = (
             mode, minimum, reference.tobytes(), v.tobytes(), direction_defined,
@@ -220,6 +238,8 @@ def measure_round(sampled: SampledCircuit, config: RunConfig, data: PreparedData
             if decision_cache is not None:
                 decision_cache[cache_key] = allocation
         shots, status, reason = allocation.shots, allocation.status, allocation.reason
+        if method in (BaselineMethod.REGULARIZED_TRACE_REFERENCE, BaselineMethod.PRACTICAL_REGULARIZED_TRACE):
+            reason = "laplace_bounded_square_root"
         solver, solver_status = allocation.solver, allocation.solver_status
     if (shots.shape != (budget.cells,) or shots.dtype.kind not in "iu"
             or sum(map(int, shots)) != budget.production

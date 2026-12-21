@@ -1,0 +1,2382 @@
+{
+  "manifest": {
+    "phase": "20A4",
+    "title": "Consolidated paired baseline evaluation (zero new sampled shots)",
+    "primary_methods": [
+      "guarded_box",
+      "static_weighted",
+      "practical_regularized_trace",
+      "regularized_trace_reference",
+      "practical_uniform"
+    ],
+    "budgets": [
+      1000,
+      2000,
+      5000,
+      10000,
+      20000
+    ],
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
+    ],
+    "states_per_seed": 3,
+    "repeats": 10,
+    "new_sampled_shots": 0,
+    "reused_primary_rounds": 7500,
+    "reused_primary_shots": 57000000,
+    "reused_all_8_methods_rounds": 12000,
+    "reused_all_8_methods_shots": 91200000,
+    "source_shots_primary": {
+      "phase19": 22800000,
+      "phase20a2": 11400000,
+      "phase20a3": 22800000
+    },
+    "source_hashes": {
+      "phase19_manifest": "4a7350a6227cb3613ffde68a8e5398b16670c2b40edc4f20028c793a09846402",
+      "phase19_verified": "c9b66a1fa865140a76a423ed627e416be237f586b2cfa336a2be5a97b0a38335",
+      "phase20a2_manifest": "4627d846273b3172de77e4fa90264653e49e8d9609d70485bd45fdbf21eb5415",
+      "phase20a3_manifest": "83916c92ffaf5048a0901fa0658bc24fd5aa727e741dc76770d0c2eb9b00a3a2"
+    },
+    "test_scoring_calls": 0,
+    "multiplicity_note": "All 95% intervals are pointwise descriptive whole-seed paired bootstrap intervals (20,000 replicates, seed=19019), not simultaneous across budgets or contrasts.",
+    "runtime_note": "Runtimes for static_weighted (20A2) and regularized trace (20A3) were collected in separate execution sessions from Phase 19."
+  },
+  "best_by_budget": {
+    "1000": {
+      "best_mse_method": "static_weighted",
+      "best_mse": 0.05908327623826322,
+      "best_conditional_mse_method": "static_weighted",
+      "best_conditional_mse": 0.05624849059739147,
+      "best_directional_variance_method": "static_weighted",
+      "best_directional_variance": 0.006047300160490773
+    },
+    "2000": {
+      "best_mse_method": "static_weighted",
+      "best_mse": 0.030004244229088872,
+      "best_conditional_mse_method": "static_weighted",
+      "best_conditional_mse": 0.030285455904726484,
+      "best_directional_variance_method": "static_weighted",
+      "best_directional_variance": 0.0028762974810784187
+    },
+    "5000": {
+      "best_mse_method": "static_weighted",
+      "best_mse": 0.015223453506234585,
+      "best_conditional_mse_method": "static_weighted",
+      "best_conditional_mse": 0.01587263806613841,
+      "best_directional_variance_method": "static_weighted",
+      "best_directional_variance": 0.0011153729602179677
+    },
+    "10000": {
+      "best_mse_method": "practical_regularized_trace",
+      "best_mse": 0.01093480807978926,
+      "best_conditional_mse_method": "practical_regularized_trace",
+      "best_conditional_mse": 0.011127416646272254,
+      "best_directional_variance_method": "practical_regularized_trace",
+      "best_directional_variance": 0.0005393943993643173
+    },
+    "20000": {
+      "best_mse_method": "regularized_trace_reference",
+      "best_mse": 0.008508664557769923,
+      "best_conditional_mse_method": "practical_regularized_trace",
+      "best_conditional_mse": 0.00887997586983021,
+      "best_directional_variance_method": "practical_regularized_trace",
+      "best_directional_variance": 0.0002630681214504047
+    }
+  },
+  "by_budget": {
+    "1000": {
+      "methods": {
+        "guarded_box": {
+          "metrics": {
+            "mse": {
+              "mean": 0.13328666477903323,
+              "low": 0.1043433189817775,
+              "high": 0.1777519589748766
+            },
+            "conditional_mse": {
+              "mean": 0.12528439249516204,
+              "low": 0.10511157198486866,
+              "high": 0.1533745142468214
+            },
+            "directional_variance": {
+              "mean": 0.014142579681996248,
+              "low": 0.01167194253120639,
+              "high": 0.017619394639003333
+            },
+            "runtime_ms": {
+              "mean": 63.99870499953977,
+              "low": 56.63295000049402,
+              "high": 69.32609999850683
+            }
+          },
+          "rounds": 300,
+          "total_shots": 300000,
+          "discarded_shots": 0,
+          "overhead_per_round": 608.0,
+          "production_per_round": 392.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 298,
+            "eligible": 300,
+            "rate": 0.9933333333333333
+          },
+          "formal_guarantee": "formal_conditional_certificate",
+          "covered_family": {
+            "events": 300,
+            "eligible": 300,
+            "rate": 1.0
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          }
+        },
+        "static_weighted": {
+          "metrics": {
+            "mse": {
+              "mean": 0.05908327623826322,
+              "low": 0.04677704432098053,
+              "high": 0.07695101903780367
+            },
+            "conditional_mse": {
+              "mean": 0.05624849059739147,
+              "low": 0.04800688966695291,
+              "high": 0.06657217748692076
+            },
+            "directional_variance": {
+              "mean": 0.006047300160490773,
+              "low": 0.005017088429032257,
+              "high": 0.007366940961402693
+            },
+            "runtime_ms": {
+              "mean": 22.587429998384323,
+              "low": 19.362800371109188,
+              "high": 26.02040337473227
+            }
+          },
+          "rounds": 300,
+          "total_shots": 300000,
+          "discarded_shots": 0,
+          "overhead_per_round": 96.0,
+          "production_per_round": 904.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 11,
+            "eligible": 300,
+            "rate": 0.03666666666666667
+          },
+          "formal_guarantee": "none_nonadaptive_unweighted_to_guard",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "practical_regularized_trace": {
+          "metrics": {
+            "mse": {
+              "mean": 0.09337468022237391,
+              "low": 0.07324838157730587,
+              "high": 0.12424590079441974
+            },
+            "conditional_mse": {
+              "mean": 0.0887700947653409,
+              "low": 0.07470565021186414,
+              "high": 0.10802591631552888
+            },
+            "directional_variance": {
+              "mean": 0.010089127822358594,
+              "low": 0.008323476379745738,
+              "high": 0.012520673398607587
+            },
+            "runtime_ms": {
+              "mean": 19.322155002009822,
+              "low": 16.102153004412685,
+              "high": 22.558588126630625
+            }
+          },
+          "rounds": 300,
+          "total_shots": 300000,
+          "discarded_shots": 0,
+          "overhead_per_round": 480.0,
+          "production_per_round": 520.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 271,
+            "eligible": 300,
+            "rate": 0.9033333333333333
+          },
+          "formal_guarantee": "none_empirical_only",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "regularized_trace_reference": {
+          "metrics": {
+            "mse": {
+              "mean": 0.1256192710640872,
+              "low": 0.09800432680894261,
+              "high": 0.1682236577770433
+            },
+            "conditional_mse": {
+              "mean": 0.11743581145241222,
+              "low": 0.0983676131385786,
+              "high": 0.14366604612431527
+            },
+            "directional_variance": {
+              "mean": 0.013601678654919255,
+              "low": 0.011210217071100927,
+              "high": 0.016899328038187687
+            },
+            "runtime_ms": {
+              "mean": 32.62738499979605,
+              "low": 26.827072376108845,
+              "high": 38.48952999978792
+            }
+          },
+          "rounds": 300,
+          "total_shots": 300000,
+          "discarded_shots": 38400,
+          "overhead_per_round": 608.0,
+          "production_per_round": 392.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 298,
+            "eligible": 300,
+            "rate": 0.9933333333333333
+          },
+          "formal_guarantee": "none_empirical_only",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "practical_uniform": {
+          "metrics": {
+            "mse": {
+              "mean": 0.0800265473623153,
+              "low": 0.06340184423520036,
+              "high": 0.10549935913047584
+            },
+            "conditional_mse": {
+              "mean": 0.07630456958042427,
+              "low": 0.0640244081987436,
+              "high": 0.0925601534724417
+            },
+            "directional_variance": {
+              "mean": 0.008485783891693504,
+              "low": 0.00693731863252344,
+              "high": 0.010551397215176936
+            },
+            "runtime_ms": {
+              "mean": 18.88803500114591,
+              "low": 16.960587748126272,
+              "high": 20.196815252347733
+            }
+          },
+          "rounds": 300,
+          "total_shots": 300000,
+          "discarded_shots": 0,
+          "overhead_per_round": 96.0,
+          "production_per_round": 904.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "formal_guarantee": "none_reclaimed_budget_uniform",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        }
+      },
+      "paired": {
+        "guarded_box_minus_static_weighted": {
+          "mse": {
+            "mean": 0.07420338854077,
+            "low": 0.05720806879627349,
+            "high": 0.10099875670448975
+          },
+          "conditional_mse": {
+            "mean": 0.06903590189777062,
+            "low": 0.05686140708911882,
+            "high": 0.08681110609251612
+          },
+          "directional_variance": {
+            "mean": 0.008095279521505475,
+            "low": 0.006624618658194505,
+            "high": 0.010249773440255714
+          },
+          "runtime_ms": {
+            "mean": 41.411275001155445,
+            "low": 34.45622337434543,
+            "high": 47.24026062543999
+          }
+        },
+        "guarded_box_minus_practical_regularized_trace": {
+          "mse": {
+            "mean": 0.03991198455665932,
+            "low": 0.03089799655155879,
+            "high": 0.05367145222453214
+          },
+          "conditional_mse": {
+            "mean": 0.03651429772982118,
+            "low": 0.03031630066099231,
+            "high": 0.04529099053068342
+          },
+          "directional_variance": {
+            "mean": 0.004053451859637652,
+            "low": 0.0033392515082232297,
+            "high": 0.0050917052297390335
+          },
+          "runtime_ms": {
+            "mean": 44.676549997529946,
+            "low": 35.45622174784512,
+            "high": 52.46020587497696
+          }
+        },
+        "guarded_box_minus_regularized_trace_reference": {
+          "mse": {
+            "mean": 0.007667393714946008,
+            "low": 0.004674598468237964,
+            "high": 0.010642752025971078
+          },
+          "conditional_mse": {
+            "mean": 0.007848581042749877,
+            "low": 0.006267995143207923,
+            "high": 0.009885600053268955
+          },
+          "directional_variance": {
+            "mean": 0.0005409010270769921,
+            "low": 0.00037778899538893474,
+            "high": 0.000745743251276625
+          },
+          "runtime_ms": {
+            "mean": 31.37131999974372,
+            "low": 20.21993512616973,
+            "high": 41.447840502860345
+          }
+        },
+        "guarded_box_minus_practical_uniform": {
+          "mse": {
+            "mean": 0.053260117416717934,
+            "low": 0.040737154635518094,
+            "high": 0.07264806357715797
+          },
+          "conditional_mse": {
+            "mean": 0.0489798229147378,
+            "low": 0.04066433835535723,
+            "high": 0.06105775730892978
+          },
+          "directional_variance": {
+            "mean": 0.0056567957903027434,
+            "low": 0.004679488896936457,
+            "high": 0.0070957964017646195
+          },
+          "runtime_ms": {
+            "mean": 45.11066999839386,
+            "low": 39.56053687636086,
+            "high": 49.45880424453207
+          }
+        },
+        "guarded_box_minus_uniform_reference": {
+          "mse": {
+            "mean": -0.04441671492162835,
+            "low": -0.055526472607448744,
+            "high": -0.03500468209389121
+          },
+          "conditional_mse": {
+            "mean": -0.04383506812705544,
+            "low": -0.054263968567398804,
+            "high": -0.03534314938154149
+          },
+          "directional_variance": {
+            "mean": -0.005672906045022892,
+            "low": -0.007084241264986859,
+            "high": -0.004455249452804259
+          },
+          "runtime_ms": {
+            "mean": 24.397609999141423,
+            "low": 20.643084749135596,
+            "high": 28.06631025034221
+          }
+        },
+        "static_weighted_minus_practical_regularized_trace": {
+          "mse": {
+            "mean": -0.034291403984110694,
+            "low": -0.04762498569394111,
+            "high": -0.025979619241132276
+          },
+          "conditional_mse": {
+            "mean": -0.032521604167949435,
+            "low": -0.041570620049762086,
+            "high": -0.02644699258508907
+          },
+          "directional_variance": {
+            "mean": -0.0040418276618678205,
+            "low": -0.0051719794736480055,
+            "high": -0.003281298503376323
+          },
+          "runtime_ms": {
+            "mean": 3.265274996374501,
+            "low": 0.16113224806758808,
+            "high": 6.705339993641246
+          }
+        },
+        "static_weighted_minus_practical_uniform": {
+          "mse": {
+            "mean": -0.020943271124052077,
+            "low": -0.02875464967812875,
+            "high": -0.01603849004180875
+          },
+          "conditional_mse": {
+            "mean": -0.020056078983032813,
+            "low": -0.026139057774638118,
+            "high": -0.015613978817761071
+          },
+          "directional_variance": {
+            "mean": -0.0024384837312027307,
+            "low": -0.0032033490608203694,
+            "high": -0.0018667167363747585
+          },
+          "runtime_ms": {
+            "mean": 3.6993949972384144,
+            "low": 0.22742086946891507,
+            "high": 7.1932649982045405
+          }
+        },
+        "practical_regularized_trace_minus_practical_uniform": {
+          "mse": {
+            "mean": 0.013348132860058606,
+            "low": 0.009420038008134339,
+            "high": 0.01910922948064523
+          },
+          "conditional_mse": {
+            "mean": 0.012465525184916624,
+            "low": 0.009470074190318364,
+            "high": 0.01606047412314181
+          },
+          "directional_variance": {
+            "mean": 0.0016033439306650907,
+            "low": 0.0012455175636414263,
+            "high": 0.0020384210445144133
+          },
+          "runtime_ms": {
+            "mean": 0.43412000086391345,
+            "low": -3.6309679999612854,
+            "high": 4.688987875942983
+          }
+        }
+      }
+    },
+    "2000": {
+      "methods": {
+        "guarded_box": {
+          "metrics": {
+            "mse": {
+              "mean": 0.0416416702490363,
+              "low": 0.033448469531168264,
+              "high": 0.05351041142307822
+            },
+            "conditional_mse": {
+              "mean": 0.0396745693336643,
+              "low": 0.033652430701602426,
+              "high": 0.04746730220383832
+            },
+            "directional_variance": {
+              "mean": 0.0038878449103096346,
+              "low": 0.0032118310311175747,
+              "high": 0.004829956955446227
+            },
+            "runtime_ms": {
+              "mean": 58.66951999923913,
+              "low": 51.6988000001038,
+              "high": 63.73674749764176
+            }
+          },
+          "rounds": 300,
+          "total_shots": 600000,
+          "discarded_shots": 0,
+          "overhead_per_round": 608.0,
+          "production_per_round": 1392.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 116,
+            "eligible": 300,
+            "rate": 0.38666666666666666
+          },
+          "formal_guarantee": "formal_conditional_certificate",
+          "covered_family": {
+            "events": 300,
+            "eligible": 300,
+            "rate": 1.0
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          }
+        },
+        "static_weighted": {
+          "metrics": {
+            "mse": {
+              "mean": 0.030004244229088872,
+              "low": 0.025383304105623016,
+              "high": 0.03528502954388947
+            },
+            "conditional_mse": {
+              "mean": 0.030285455904726484,
+              "low": 0.02615915613706922,
+              "high": 0.03517517411101274
+            },
+            "directional_variance": {
+              "mean": 0.0028762974810784187,
+              "low": 0.0023880246950302424,
+              "high": 0.00349874968533222
+            },
+            "runtime_ms": {
+              "mean": 22.23870500092744,
+              "low": 18.67381050135009,
+              "high": 26.50686812585262
+            }
+          },
+          "rounds": 300,
+          "total_shots": 600000,
+          "discarded_shots": 0,
+          "overhead_per_round": 96.0,
+          "production_per_round": 1904.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 2,
+            "eligible": 300,
+            "rate": 0.006666666666666667
+          },
+          "increases_vs_practical_uniform": {
+            "events": 16,
+            "eligible": 300,
+            "rate": 0.05333333333333334
+          },
+          "formal_guarantee": "none_nonadaptive_unweighted_to_guard",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "practical_regularized_trace": {
+          "metrics": {
+            "mse": {
+              "mean": 0.03504893104273782,
+              "low": 0.02806111082503012,
+              "high": 0.044642166166671424
+            },
+            "conditional_mse": {
+              "mean": 0.034247809229447986,
+              "low": 0.02936708725821228,
+              "high": 0.04057566305518565
+            },
+            "directional_variance": {
+              "mean": 0.0033819341584883458,
+              "low": 0.002796237254926721,
+              "high": 0.004185185738626303
+            },
+            "runtime_ms": {
+              "mean": 18.693300001177704,
+              "low": 14.566008751007757,
+              "high": 23.56181924997145
+            }
+          },
+          "rounds": 300,
+          "total_shots": 600000,
+          "discarded_shots": 0,
+          "overhead_per_round": 480.0,
+          "production_per_round": 1520.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 10,
+            "eligible": 300,
+            "rate": 0.03333333333333333
+          },
+          "formal_guarantee": "none_empirical_only",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "regularized_trace_reference": {
+          "metrics": {
+            "mse": {
+              "mean": 0.03832296415691774,
+              "low": 0.030345091633982507,
+              "high": 0.04998148468022554
+            },
+            "conditional_mse": {
+              "mean": 0.036786735998436654,
+              "low": 0.03149650430813122,
+              "high": 0.04369341252152418
+            },
+            "directional_variance": {
+              "mean": 0.0036940076508708668,
+              "low": 0.0030535463500362017,
+              "high": 0.004572000373014731
+            },
+            "runtime_ms": {
+              "mean": 31.586414999037515,
+              "low": 25.03788537467699,
+              "high": 39.1788426250241
+            }
+          },
+          "rounds": 300,
+          "total_shots": 600000,
+          "discarded_shots": 38400,
+          "overhead_per_round": 608.0,
+          "production_per_round": 1392.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 49,
+            "eligible": 300,
+            "rate": 0.16333333333333333
+          },
+          "formal_guarantee": "none_empirical_only",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "practical_uniform": {
+          "metrics": {
+            "mse": {
+              "mean": 0.04222087803247108,
+              "low": 0.03405408158443134,
+              "high": 0.054126183711140696
+            },
+            "conditional_mse": {
+              "mean": 0.03999997959105075,
+              "low": 0.03385556686249296,
+              "high": 0.047806370517837475
+            },
+            "directional_variance": {
+              "mean": 0.00405863880786318,
+              "low": 0.0033147601808904805,
+              "high": 0.005052434928171646
+            },
+            "runtime_ms": {
+              "mean": 18.179774999589426,
+              "low": 16.057231998165662,
+              "high": 19.779260623745355
+            }
+          },
+          "rounds": 300,
+          "total_shots": 600000,
+          "discarded_shots": 0,
+          "overhead_per_round": 96.0,
+          "production_per_round": 1904.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "formal_guarantee": "none_reclaimed_budget_uniform",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        }
+      },
+      "paired": {
+        "guarded_box_minus_static_weighted": {
+          "mse": {
+            "mean": 0.01163742601994742,
+            "low": 0.006438107045460244,
+            "high": 0.019080787777586525
+          },
+          "conditional_mse": {
+            "mean": 0.009389113428937813,
+            "low": 0.007272721422549022,
+            "high": 0.01244713452953215
+          },
+          "directional_variance": {
+            "mean": 0.0010115474292312163,
+            "low": 0.0007927206314500523,
+            "high": 0.0013455981682369323
+          },
+          "runtime_ms": {
+            "mean": 36.43081499831169,
+            "low": 29.27805499857641,
+            "high": 42.74156000028597
+          }
+        },
+        "guarded_box_minus_practical_regularized_trace": {
+          "mse": {
+            "mean": 0.006592739206298474,
+            "low": 0.004530608049898873,
+            "high": 0.00923830560918988
+          },
+          "conditional_mse": {
+            "mean": 0.005426760104216305,
+            "low": 0.004221915534855689,
+            "high": 0.006956944649342822
+          },
+          "directional_variance": {
+            "mean": 0.0005059107518212893,
+            "low": 0.0004132365970059888,
+            "high": 0.0006435886336758663
+          },
+          "runtime_ms": {
+            "mean": 39.976219998061424,
+            "low": 31.613193251214398,
+            "high": 47.068299497132095
+          }
+        },
+        "guarded_box_minus_regularized_trace_reference": {
+          "mse": {
+            "mean": 0.003318706092118552,
+            "low": 0.0026648782353921,
+            "high": 0.004045535900747473
+          },
+          "conditional_mse": {
+            "mean": 0.00288783333522764,
+            "low": 0.002042995742626963,
+            "high": 0.003902379235472529
+          },
+          "directional_variance": {
+            "mean": 0.00019383725943876814,
+            "low": 0.00015031416500348106,
+            "high": 0.0002589576550887383
+          },
+          "runtime_ms": {
+            "mean": 27.083105000201613,
+            "low": 17.11124887548067,
+            "high": 36.005215500154
+          }
+        },
+        "guarded_box_minus_practical_uniform": {
+          "mse": {
+            "mean": -0.0005792077834347844,
+            "low": -0.0016369631681458397,
+            "high": 0.0005676680463104767
+          },
+          "conditional_mse": {
+            "mean": -0.00032541025738645583,
+            "low": -0.0009920061797123395,
+            "high": 0.00022091204164034013
+          },
+          "directional_variance": {
+            "mean": -0.00017079389755354503,
+            "low": -0.0003002327267124175,
+            "high": -5.640516089682913e-05
+          },
+          "runtime_ms": {
+            "mean": 40.4897449996497,
+            "low": 35.61302937749133,
+            "high": 44.07262499953504
+          }
+        },
+        "guarded_box_minus_uniform_reference": {
+          "mse": {
+            "mean": -0.01333470897801016,
+            "low": -0.018032630920337682,
+            "high": -0.010069366204170722
+          },
+          "conditional_mse": {
+            "mean": -0.012438353759853357,
+            "low": -0.015298312394441278,
+            "high": -0.010150858211688476
+          },
+          "directional_variance": {
+            "mean": -0.001648624696892412,
+            "low": -0.002070040341349412,
+            "high": -0.0012915224623152562
+          },
+          "runtime_ms": {
+            "mean": 20.33678000079817,
+            "low": 17.462316626260872,
+            "high": 22.595900251253617
+          }
+        },
+        "static_weighted_minus_practical_regularized_trace": {
+          "mse": {
+            "mean": -0.005044686813648946,
+            "low": -0.0100577888104181,
+            "high": -0.0014046358374758443
+          },
+          "conditional_mse": {
+            "mean": -0.00396235332472151,
+            "low": -0.005594460399947141,
+            "high": -0.002808318001804902
+          },
+          "directional_variance": {
+            "mean": -0.0005056366774099268,
+            "low": -0.0007081719913216363,
+            "high": -0.0003606336920506104
+          },
+          "runtime_ms": {
+            "mean": 3.545404999749735,
+            "low": 0.11939075062400666,
+            "high": 7.1494076249291485
+          }
+        },
+        "static_weighted_minus_practical_uniform": {
+          "mse": {
+            "mean": -0.012216633803382204,
+            "low": -0.019617450819437162,
+            "high": -0.007283758540799088
+          },
+          "conditional_mse": {
+            "mean": -0.00971452368632427,
+            "low": -0.012733437307809408,
+            "high": -0.007497853659409826
+          },
+          "directional_variance": {
+            "mean": -0.001182341326784761,
+            "low": -0.0015646007348142064,
+            "high": -0.0008972541714071905
+          },
+          "runtime_ms": {
+            "mean": 4.0589300013380125,
+            "low": 0.22600525237066904,
+            "high": 8.59749412489691
+          }
+        },
+        "practical_regularized_trace_minus_practical_uniform": {
+          "mse": {
+            "mean": -0.007171946989733257,
+            "low": -0.010124537123271512,
+            "high": -0.004895834097645508
+          },
+          "conditional_mse": {
+            "mean": -0.005752170361602761,
+            "low": -0.007403859651135009,
+            "high": -0.004319925600212591
+          },
+          "directional_variance": {
+            "mean": -0.0006767046493748344,
+            "low": -0.0008868070204370589,
+            "high": -0.0004907766324187598
+          },
+          "runtime_ms": {
+            "mean": 0.5135250015882775,
+            "low": -4.403727745084325,
+            "high": 5.910588750502937
+          }
+        }
+      }
+    },
+    "5000": {
+      "methods": {
+        "guarded_box": {
+          "metrics": {
+            "mse": {
+              "mean": 0.016993122947650877,
+              "low": 0.014580004094038684,
+              "high": 0.019478512445224194
+            },
+            "conditional_mse": {
+              "mean": 0.017547773633194187,
+              "low": 0.01495394467945636,
+              "high": 0.020498172436606947
+            },
+            "directional_variance": {
+              "mean": 0.0012326175051034119,
+              "low": 0.0010186908316572678,
+              "high": 0.0015288717351530728
+            },
+            "runtime_ms": {
+              "mean": 61.77098499974818,
+              "low": 56.45191774921841,
+              "high": 66.10167712447945
+            }
+          },
+          "rounds": 300,
+          "total_shots": 1500000,
+          "discarded_shots": 0,
+          "overhead_per_round": 608.0,
+          "production_per_round": 4392.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "formal_guarantee": "formal_conditional_certificate",
+          "covered_family": {
+            "events": 300,
+            "eligible": 300,
+            "rate": 1.0
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          }
+        },
+        "static_weighted": {
+          "metrics": {
+            "mse": {
+              "mean": 0.015223453506234585,
+              "low": 0.013091805185919332,
+              "high": 0.017374922969497594
+            },
+            "conditional_mse": {
+              "mean": 0.01587263806613841,
+              "low": 0.013859719979476944,
+              "high": 0.017987720473137087
+            },
+            "directional_variance": {
+              "mean": 0.0011153729602179677,
+              "low": 0.0009258925732243572,
+              "high": 0.001357571752112077
+            },
+            "runtime_ms": {
+              "mean": 20.757555000454886,
+              "low": 18.083594375711982,
+              "high": 23.756417502390814
+            }
+          },
+          "rounds": 300,
+          "total_shots": 1500000,
+          "discarded_shots": 0,
+          "overhead_per_round": 96.0,
+          "production_per_round": 4904.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 7,
+            "eligible": 300,
+            "rate": 0.023333333333333334
+          },
+          "increases_vs_practical_uniform": {
+            "events": 15,
+            "eligible": 300,
+            "rate": 0.05
+          },
+          "formal_guarantee": "none_nonadaptive_unweighted_to_guard",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "practical_regularized_trace": {
+          "metrics": {
+            "mse": {
+              "mean": 0.015798150522379116,
+              "low": 0.013696378576916456,
+              "high": 0.017924348661370475
+            },
+            "conditional_mse": {
+              "mean": 0.01598065332155981,
+              "low": 0.01390674473871599,
+              "high": 0.01828918304337994
+            },
+            "directional_variance": {
+              "mean": 0.0011362144067088875,
+              "low": 0.0009399876085839496,
+              "high": 0.0014049082526723388
+            },
+            "runtime_ms": {
+              "mean": 17.545110000355635,
+              "low": 14.278915001341375,
+              "high": 21.37034999905154
+            }
+          },
+          "rounds": 300,
+          "total_shots": 1500000,
+          "discarded_shots": 0,
+          "overhead_per_round": 480.0,
+          "production_per_round": 4520.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "formal_guarantee": "none_empirical_only",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "regularized_trace_reference": {
+          "metrics": {
+            "mse": {
+              "mean": 0.015845393798675122,
+              "low": 0.013526760725987685,
+              "high": 0.018237424188195937
+            },
+            "conditional_mse": {
+              "mean": 0.016250091858801656,
+              "low": 0.014142538969757609,
+              "high": 0.018614172750589183
+            },
+            "directional_variance": {
+              "mean": 0.0011693407625920735,
+              "low": 0.0009674093296474828,
+              "high": 0.0014459682063705482
+            },
+            "runtime_ms": {
+              "mean": 29.593149999709567,
+              "low": 24.04870237412979,
+              "high": 36.28638937601862
+            }
+          },
+          "rounds": 300,
+          "total_shots": 1500000,
+          "discarded_shots": 38400,
+          "overhead_per_round": 608.0,
+          "production_per_round": 4392.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "formal_guarantee": "none_empirical_only",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "practical_uniform": {
+          "metrics": {
+            "mse": {
+              "mean": 0.020288077117129107,
+              "low": 0.016652766957835373,
+              "high": 0.024715987723529963
+            },
+            "conditional_mse": {
+              "mean": 0.01962611600777104,
+              "low": 0.01688436878352107,
+              "high": 0.022771885006714482
+            },
+            "directional_variance": {
+              "mean": 0.001572352096095389,
+              "low": 0.0012841367079253975,
+              "high": 0.0019564531961841643
+            },
+            "runtime_ms": {
+              "mean": 19.17519499984337,
+              "low": 17.56626637725276,
+              "high": 20.35227800008215
+            }
+          },
+          "rounds": 300,
+          "total_shots": 1500000,
+          "discarded_shots": 0,
+          "overhead_per_round": 96.0,
+          "production_per_round": 4904.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "formal_guarantee": "none_reclaimed_budget_uniform",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        }
+      },
+      "paired": {
+        "guarded_box_minus_static_weighted": {
+          "mse": {
+            "mean": 0.001769669441416294,
+            "low": 0.0010370363471645177,
+            "high": 0.002611913452158339
+          },
+          "conditional_mse": {
+            "mean": 0.0016751355670557792,
+            "low": 0.0009493803775495744,
+            "high": 0.0025964308880650068
+          },
+          "directional_variance": {
+            "mean": 0.0001172445448854441,
+            "low": 6.92567973048497e-05,
+            "high": 0.0001811019068509845
+          },
+          "runtime_ms": {
+            "mean": 41.013429999293294,
+            "low": 35.774240750979516,
+            "high": 46.38942899773609
+          }
+        },
+        "guarded_box_minus_practical_regularized_trace": {
+          "mse": {
+            "mean": 0.0011949724252717626,
+            "low": 0.00031939831155899814,
+            "high": 0.0019360296074023419
+          },
+          "conditional_mse": {
+            "mean": 0.0015671203116343739,
+            "low": 0.0009387804793039835,
+            "high": 0.0023054347863959526
+          },
+          "directional_variance": {
+            "mean": 9.640309839452464e-05,
+            "low": 7.751289354040922e-05,
+            "high": 0.00012357457300341134
+          },
+          "runtime_ms": {
+            "mean": 44.225874999392545,
+            "low": 37.98572149971733,
+            "high": 50.3243349987315
+          }
+        },
+        "guarded_box_minus_regularized_trace_reference": {
+          "mse": {
+            "mean": 0.0011477291489757578,
+            "low": 0.00015318204629441345,
+            "high": 0.0020597730418452274
+          },
+          "conditional_mse": {
+            "mean": 0.0012976817743925308,
+            "low": 0.0006954864788895322,
+            "high": 0.002003677768356274
+          },
+          "directional_variance": {
+            "mean": 6.327674251133849e-05,
+            "low": 4.935803615522513e-05,
+            "high": 8.278922524028784e-05
+          },
+          "runtime_ms": {
+            "mean": 32.17783500003861,
+            "low": 24.32014874610104,
+            "high": 39.73082250018705
+          }
+        },
+        "guarded_box_minus_practical_uniform": {
+          "mse": {
+            "mean": -0.003294954169478227,
+            "low": -0.005592143934353907,
+            "high": -0.0015580040687694292
+          },
+          "conditional_mse": {
+            "mean": -0.0020783423745768547,
+            "low": -0.002536181005285833,
+            "high": -0.0016239964609254776
+          },
+          "directional_variance": {
+            "mean": -0.0003397345909919771,
+            "low": -0.00043262680555192814,
+            "high": -0.0002583317569565767
+          },
+          "runtime_ms": {
+            "mean": 42.59578999990481,
+            "low": 38.81699087702145,
+            "high": 45.98721274922354
+          }
+        },
+        "guarded_box_minus_uniform_reference": {
+          "mse": {
+            "mean": -0.0044606894866189226,
+            "low": -0.006525687561950053,
+            "high": -0.003008573730056493
+          },
+          "conditional_mse": {
+            "mean": -0.0035930146303859477,
+            "low": -0.0043558870538131286,
+            "high": -0.00295925905078175
+          },
+          "directional_variance": {
+            "mean": -0.0005242295242802158,
+            "low": -0.0006594387625723771,
+            "high": -0.00041073471470260043
+          },
+          "runtime_ms": {
+            "mean": 21.717724998597987,
+            "low": 19.475710499264096,
+            "high": 23.82792512322339
+          }
+        },
+        "static_weighted_minus_practical_regularized_trace": {
+          "mse": {
+            "mean": -0.0005746970161445311,
+            "low": -0.0016640317625924315,
+            "high": 0.0005236232759971368
+          },
+          "conditional_mse": {
+            "mean": -0.0001080152554214054,
+            "low": -0.0004304553813424285,
+            "high": 0.00019191488639645117
+          },
+          "directional_variance": {
+            "mean": -2.084144649091949e-05,
+            "low": -6.101511740731022e-05,
+            "high": 1.7170833315809243e-05
+          },
+          "runtime_ms": {
+            "mean": 3.212445000099251,
+            "low": 1.162699877149862,
+            "high": 5.235969501263753
+          }
+        },
+        "static_weighted_minus_practical_uniform": {
+          "mse": {
+            "mean": -0.0050646236108945215,
+            "low": -0.007845792058285658,
+            "high": -0.0031849908705295967
+          },
+          "conditional_mse": {
+            "mean": -0.0037534779416326337,
+            "low": -0.004916860557224089,
+            "high": -0.002896293107702385
+          },
+          "directional_variance": {
+            "mean": -0.0004569791358774212,
+            "low": -0.0006035962459170323,
+            "high": -0.0003470188701162703
+          },
+          "runtime_ms": {
+            "mean": 1.5823600006115157,
+            "low": -1.371111247153749,
+            "high": 4.770159372837944
+          }
+        },
+        "practical_regularized_trace_minus_practical_uniform": {
+          "mse": {
+            "mean": -0.00448992659474999,
+            "low": -0.007017580120806176,
+            "high": -0.002528629800582938
+          },
+          "conditional_mse": {
+            "mean": -0.003645462686211229,
+            "low": -0.004580237250314186,
+            "high": -0.002885555351138478
+          },
+          "directional_variance": {
+            "mean": -0.0004361376893865017,
+            "low": -0.0005547517257462888,
+            "high": -0.00033681761215312983
+          },
+          "runtime_ms": {
+            "mean": -1.6300849994877353,
+            "low": -5.259523496479233,
+            "high": 2.451019998261472
+          }
+        }
+      }
+    },
+    "10000": {
+      "methods": {
+        "guarded_box": {
+          "metrics": {
+            "mse": {
+              "mean": 0.011390097717338173,
+              "low": 0.0093520769344984,
+              "high": 0.01376709389586542
+            },
+            "conditional_mse": {
+              "mean": 0.012086281718218387,
+              "low": 0.01025492358953166,
+              "high": 0.014167263860503229
+            },
+            "directional_variance": {
+              "mean": 0.0005767954412673661,
+              "low": 0.0004768442384282285,
+              "high": 0.0007151070252214961
+            },
+            "runtime_ms": {
+              "mean": 59.53860000154236,
+              "low": 51.68273575116473,
+              "high": 65.7032250019256
+            }
+          },
+          "rounds": 300,
+          "total_shots": 3000000,
+          "discarded_shots": 0,
+          "overhead_per_round": 608.0,
+          "production_per_round": 9392.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "formal_guarantee": "formal_conditional_certificate",
+          "covered_family": {
+            "events": 300,
+            "eligible": 300,
+            "rate": 1.0
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          }
+        },
+        "static_weighted": {
+          "metrics": {
+            "mse": {
+              "mean": 0.011312260974016096,
+              "low": 0.009590465116476732,
+              "high": 0.01295344219899397
+            },
+            "conditional_mse": {
+              "mean": 0.011261795341991537,
+              "low": 0.00981507080539586,
+              "high": 0.012752893069571126
+            },
+            "directional_variance": {
+              "mean": 0.0005522316150511949,
+              "low": 0.00045841831306245296,
+              "high": 0.0006721350145467439
+            },
+            "runtime_ms": {
+              "mean": 21.224965000146767,
+              "low": 18.700855248371226,
+              "high": 23.972430250887555
+            }
+          },
+          "rounds": 300,
+          "total_shots": 3000000,
+          "discarded_shots": 0,
+          "overhead_per_round": 96.0,
+          "production_per_round": 9904.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 11,
+            "eligible": 300,
+            "rate": 0.03666666666666667
+          },
+          "increases_vs_practical_uniform": {
+            "events": 15,
+            "eligible": 300,
+            "rate": 0.05
+          },
+          "formal_guarantee": "none_nonadaptive_unweighted_to_guard",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "practical_regularized_trace": {
+          "metrics": {
+            "mse": {
+              "mean": 0.01093480807978926,
+              "low": 0.009388035565249572,
+              "high": 0.012439388730736875
+            },
+            "conditional_mse": {
+              "mean": 0.011127416646272254,
+              "low": 0.009674108505461708,
+              "high": 0.01264005758072397
+            },
+            "directional_variance": {
+              "mean": 0.0005393943993643173,
+              "low": 0.00044625799383513136,
+              "high": 0.0006669690345120097
+            },
+            "runtime_ms": {
+              "mean": 17.864800000097603,
+              "low": 14.680387748194335,
+              "high": 21.410800001467578
+            }
+          },
+          "rounds": 300,
+          "total_shots": 3000000,
+          "discarded_shots": 0,
+          "overhead_per_round": 480.0,
+          "production_per_round": 9520.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "formal_guarantee": "none_empirical_only",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "regularized_trace_reference": {
+          "metrics": {
+            "mse": {
+              "mean": 0.01121949511689015,
+              "low": 0.009472819799164566,
+              "high": 0.0129711062919264
+            },
+            "conditional_mse": {
+              "mean": 0.011187184981204096,
+              "low": 0.009726514903966059,
+              "high": 0.012704754818633257
+            },
+            "directional_variance": {
+              "mean": 0.0005467397963193031,
+              "low": 0.00045232764534887447,
+              "high": 0.000676034518458089
+            },
+            "runtime_ms": {
+              "mean": 30.94146499861381,
+              "low": 25.245446874432673,
+              "high": 37.358069997571874
+            }
+          },
+          "rounds": 300,
+          "total_shots": 3000000,
+          "discarded_shots": 38400,
+          "overhead_per_round": 608.0,
+          "production_per_round": 9392.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "formal_guarantee": "none_empirical_only",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "practical_uniform": {
+          "metrics": {
+            "mse": {
+              "mean": 0.013323770178350838,
+              "low": 0.011461510901642989,
+              "high": 0.015297797351465749
+            },
+            "conditional_mse": {
+              "mean": 0.013116855530603915,
+              "low": 0.011371536472627513,
+              "high": 0.015000528998798418
+            },
+            "directional_variance": {
+              "mean": 0.0007780566721060692,
+              "low": 0.0006355377646313003,
+              "high": 0.0009679667597811612
+            },
+            "runtime_ms": {
+              "mean": 18.39770000151475,
+              "low": 16.15163750191641,
+              "high": 20.18268012729095
+            }
+          },
+          "rounds": 300,
+          "total_shots": 3000000,
+          "discarded_shots": 0,
+          "overhead_per_round": 96.0,
+          "production_per_round": 9904.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "formal_guarantee": "none_reclaimed_budget_uniform",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        }
+      },
+      "paired": {
+        "guarded_box_minus_static_weighted": {
+          "mse": {
+            "mean": 7.783674332207764e-05,
+            "low": -0.00134846872818732,
+            "high": 0.0016580071268950912
+          },
+          "conditional_mse": {
+            "mean": 0.0008244863762268465,
+            "low": 0.00027262054201484306,
+            "high": 0.0015134956901096818
+          },
+          "directional_variance": {
+            "mean": 2.456382621617116e-05,
+            "low": 4.592863503271802e-06,
+            "high": 4.865376284032788e-05
+          },
+          "runtime_ms": {
+            "mean": 38.313635001395596,
+            "low": 30.987675876367575,
+            "high": 45.15087000254425
+          }
+        },
+        "guarded_box_minus_practical_regularized_trace": {
+          "mse": {
+            "mean": 0.000455289637548913,
+            "low": -0.0009483161299907304,
+            "high": 0.0019347031171184892
+          },
+          "conditional_mse": {
+            "mean": 0.0009588650719461331,
+            "low": 0.0003902933936571386,
+            "high": 0.0016150798503948584
+          },
+          "directional_variance": {
+            "mean": 3.740104190304865e-05,
+            "low": 2.9742306252499367e-05,
+            "high": 4.81000375208102e-05
+          },
+          "runtime_ms": {
+            "mean": 41.67380000144476,
+            "low": 33.28067137459584,
+            "high": 49.613751627766746
+          }
+        },
+        "guarded_box_minus_regularized_trace_reference": {
+          "mse": {
+            "mean": 0.0001706026004480241,
+            "low": -0.00105041934501342,
+            "high": 0.00142641804275488
+          },
+          "conditional_mse": {
+            "mean": 0.0008990967370142895,
+            "low": 0.0003347008903355721,
+            "high": 0.0015498981509584485
+          },
+          "directional_variance": {
+            "mean": 3.0055644948062932e-05,
+            "low": 2.3507289942732113e-05,
+            "high": 3.915216655405728e-05
+          },
+          "runtime_ms": {
+            "mean": 28.597135002928553,
+            "low": 19.374139753181225,
+            "high": 37.87035537985503
+          }
+        },
+        "guarded_box_minus_practical_uniform": {
+          "mse": {
+            "mean": -0.0019336724610126664,
+            "low": -0.003003765825840834,
+            "high": -0.0009965033709860597
+          },
+          "conditional_mse": {
+            "mean": -0.00103057381238553,
+            "low": -0.0013386862634170403,
+            "high": -0.0005921017382392925
+          },
+          "directional_variance": {
+            "mean": -0.0002012612308387032,
+            "low": -0.00025459962232167823,
+            "high": -0.00015597233998978436
+          },
+          "runtime_ms": {
+            "mean": 41.140900000027614,
+            "low": 35.36967975001971,
+            "high": 45.979756251126666
+          }
+        },
+        "guarded_box_minus_uniform_reference": {
+          "mse": {
+            "mean": -0.0022112377134515713,
+            "low": -0.0031947925269635107,
+            "high": -0.0011286256788078327
+          },
+          "conditional_mse": {
+            "mean": -0.0013823364549812697,
+            "low": -0.0017289595735414474,
+            "high": -0.000940059560018565
+          },
+          "directional_variance": {
+            "mean": -0.0002442005043958631,
+            "low": -0.000307885473903826,
+            "high": -0.00019105647885807447
+          },
+          "runtime_ms": {
+            "mean": 21.666915000241715,
+            "low": 18.73256987406421,
+            "high": 23.827390500937327
+          }
+        },
+        "static_weighted_minus_practical_regularized_trace": {
+          "mse": {
+            "mean": 0.0003774528942268354,
+            "low": -8.948235466518323e-05,
+            "high": 0.0009164625858381755
+          },
+          "conditional_mse": {
+            "mean": 0.00013437869571928662,
+            "low": 3.0411522054898882e-06,
+            "high": 0.00027015992231940543
+          },
+          "directional_variance": {
+            "mean": 1.2837215686877483e-05,
+            "low": -3.5856458132642947e-06,
+            "high": 3.0164262917401366e-05
+          },
+          "runtime_ms": {
+            "mean": 3.3601650000491645,
+            "low": 1.401999998379324,
+            "high": 5.387881376918812
+          }
+        },
+        "static_weighted_minus_practical_uniform": {
+          "mse": {
+            "mean": -0.002011509204334744,
+            "low": -0.0033927567603280824,
+            "high": -0.0007624802690321722
+          },
+          "conditional_mse": {
+            "mean": -0.0018550601886123765,
+            "low": -0.0024284327515078936,
+            "high": -0.0014331489431154926
+          },
+          "directional_variance": {
+            "mean": -0.00022582505705487436,
+            "low": -0.0002981951592198787,
+            "high": -0.00017165486239654394
+          },
+          "runtime_ms": {
+            "mean": 2.8272649986320175,
+            "low": 0.4381488730541605,
+            "high": 5.16302212648952
+          }
+        },
+        "practical_regularized_trace_minus_practical_uniform": {
+          "mse": {
+            "mean": -0.002388962098561579,
+            "low": -0.003916976062748512,
+            "high": -0.0010531987365244974
+          },
+          "conditional_mse": {
+            "mean": -0.001989438884331663,
+            "low": -0.002489187034498215,
+            "high": -0.001587310733517665
+          },
+          "directional_variance": {
+            "mean": -0.00023866227274175182,
+            "low": -0.0003023171393714471,
+            "high": -0.00018633036707686555
+          },
+          "runtime_ms": {
+            "mean": -0.532900001417147,
+            "low": -4.23621937923599,
+            "high": 3.268315625191457
+          }
+        }
+      }
+    },
+    "20000": {
+      "methods": {
+        "guarded_box": {
+          "metrics": {
+            "mse": {
+              "mean": 0.009023664091670769,
+              "low": 0.007727817159664056,
+              "high": 0.010393394693471237
+            },
+            "conditional_mse": {
+              "mean": 0.009368057995970359,
+              "low": 0.00797346093236287,
+              "high": 0.010789640832311568
+            },
+            "directional_variance": {
+              "mean": 0.00028060165222752276,
+              "low": 0.00023128934345201292,
+              "high": 0.0003492930493386937
+            },
+            "runtime_ms": {
+              "mean": 59.02866999822436,
+              "low": 50.73935999753303,
+              "high": 65.32322962273611
+            }
+          },
+          "rounds": 300,
+          "total_shots": 6000000,
+          "discarded_shots": 0,
+          "overhead_per_round": 608.0,
+          "production_per_round": 19392.0,
+          "fallback": {
+            "events": 2,
+            "eligible": 300,
+            "rate": 0.006666666666666667
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 2,
+            "eligible": 300,
+            "rate": 0.006666666666666667
+          },
+          "formal_guarantee": "formal_conditional_certificate",
+          "covered_family": {
+            "events": 300,
+            "eligible": 300,
+            "rate": 1.0
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          }
+        },
+        "static_weighted": {
+          "metrics": {
+            "mse": {
+              "mean": 0.00870447920837816,
+              "low": 0.00746645338208429,
+              "high": 0.009997475573751744
+            },
+            "conditional_mse": {
+              "mean": 0.00899013527474916,
+              "low": 0.007757461145194649,
+              "high": 0.010313596908961319
+            },
+            "directional_variance": {
+              "mean": 0.0002747865541097974,
+              "low": 0.00022810245188258153,
+              "high": 0.0003344652728470198
+            },
+            "runtime_ms": {
+              "mean": 22.64110999822151,
+              "low": 19.45362149763241,
+              "high": 25.91726499813376
+            }
+          },
+          "rounds": 300,
+          "total_shots": 6000000,
+          "discarded_shots": 0,
+          "overhead_per_round": 96.0,
+          "production_per_round": 19904.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 11,
+            "eligible": 300,
+            "rate": 0.03666666666666667
+          },
+          "increases_vs_practical_uniform": {
+            "events": 16,
+            "eligible": 300,
+            "rate": 0.05333333333333334
+          },
+          "formal_guarantee": "none_nonadaptive_unweighted_to_guard",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "practical_regularized_trace": {
+          "metrics": {
+            "mse": {
+              "mean": 0.008561732562629478,
+              "low": 0.00730677034569137,
+              "high": 0.009830739545749166
+            },
+            "conditional_mse": {
+              "mean": 0.00887997586983021,
+              "low": 0.007648519722129482,
+              "high": 0.010207146457813327
+            },
+            "directional_variance": {
+              "mean": 0.0002630681214504047,
+              "low": 0.0002176461899776443,
+              "high": 0.0003252790792688226
+            },
+            "runtime_ms": {
+              "mean": 18.149910001375247,
+              "low": 14.471978874171327,
+              "high": 22.17538387578315
+            }
+          },
+          "rounds": 300,
+          "total_shots": 6000000,
+          "discarded_shots": 0,
+          "overhead_per_round": 480.0,
+          "production_per_round": 19520.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "formal_guarantee": "none_empirical_only",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "regularized_trace_reference": {
+          "metrics": {
+            "mse": {
+              "mean": 0.008508664557769923,
+              "low": 0.007215089782705043,
+              "high": 0.009876093372468642
+            },
+            "conditional_mse": {
+              "mean": 0.008894108122111473,
+              "low": 0.007661821233845699,
+              "high": 0.010222096348180477
+            },
+            "directional_variance": {
+              "mean": 0.0002648051664051093,
+              "low": 0.0002190813905124799,
+              "high": 0.0003274329970733384
+            },
+            "runtime_ms": {
+              "mean": 30.43000000034226,
+              "low": 24.461379998683697,
+              "high": 37.13016624998999
+            }
+          },
+          "rounds": 300,
+          "total_shots": 6000000,
+          "discarded_shots": 38400,
+          "overhead_per_round": 608.0,
+          "production_per_round": 19392.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "formal_guarantee": "none_empirical_only",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        },
+        "practical_uniform": {
+          "metrics": {
+            "mse": {
+              "mean": 0.00977790206700392,
+              "low": 0.008391997679732784,
+              "high": 0.011226060182968971
+            },
+            "conditional_mse": {
+              "mean": 0.009914384871332782,
+              "low": 0.008547925280681644,
+              "high": 0.011353458376676123
+            },
+            "directional_variance": {
+              "mean": 0.00038729167987072244,
+              "low": 0.00031630467260008636,
+              "high": 0.00048194089506793306
+            },
+            "runtime_ms": {
+              "mean": 18.374669998593163,
+              "low": 16.064680498857342,
+              "high": 20.19854949812725
+            }
+          },
+          "rounds": 300,
+          "total_shots": 6000000,
+          "discarded_shots": 0,
+          "overhead_per_round": 96.0,
+          "production_per_round": 19904.0,
+          "fallback": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_matched_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "increases_vs_practical_uniform": {
+            "events": 0,
+            "eligible": 300,
+            "rate": 0.0
+          },
+          "formal_guarantee": "none_reclaimed_budget_uniform",
+          "covered_family": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          },
+          "covered_certificate_violations": {
+            "events": 0,
+            "eligible": 0,
+            "rate": null
+          }
+        }
+      },
+      "paired": {
+        "guarded_box_minus_static_weighted": {
+          "mse": {
+            "mean": 0.0003191848832926076,
+            "low": -0.00018252818094508427,
+            "high": 0.0008786539552647288
+          },
+          "conditional_mse": {
+            "mean": 0.00037792272122120027,
+            "low": 5.8797346502289724e-05,
+            "high": 0.0008192184954612662
+          },
+          "directional_variance": {
+            "mean": 5.815098117725343e-06,
+            "low": -4.302674966394779e-06,
+            "high": 1.7899910758116936e-05
+          },
+          "runtime_ms": {
+            "mean": 36.38756000000285,
+            "low": 28.555912246993103,
+            "high": 43.51019950250702
+          }
+        },
+        "guarded_box_minus_practical_regularized_trace": {
+          "mse": {
+            "mean": 0.0004619315290412897,
+            "low": -0.00026194504249097263,
+            "high": 0.0011838655604647853
+          },
+          "conditional_mse": {
+            "mean": 0.00048808212614015066,
+            "low": 0.00017120339984401525,
+            "high": 0.0009197678803338331
+          },
+          "directional_variance": {
+            "mean": 1.753353077711809e-05,
+            "low": 1.3339745357515038e-05,
+            "high": 2.392262684956084e-05
+          },
+          "runtime_ms": {
+            "mean": 40.87875999684911,
+            "low": 31.931002242745308,
+            "high": 49.18083124555778
+          }
+        },
+        "guarded_box_minus_regularized_trace_reference": {
+          "mse": {
+            "mean": 0.0005149995339008454,
+            "low": -0.00014613444874549415,
+            "high": 0.0012052731002613183
+          },
+          "conditional_mse": {
+            "mean": 0.0004739498738588866,
+            "low": 0.00015888791324496343,
+            "high": 0.0009033198131993026
+          },
+          "directional_variance": {
+            "mean": 1.579648582241339e-05,
+            "low": 1.1875063444732131e-05,
+            "high": 2.177633751392697e-05
+          },
+          "runtime_ms": {
+            "mean": 28.598669997882098,
+            "low": 18.590304993995233,
+            "high": 38.44381700064332
+          }
+        },
+        "guarded_box_minus_practical_uniform": {
+          "mse": {
+            "mean": -0.0007542379753331522,
+            "low": -0.0013582697246709338,
+            "high": -0.00023660512944703838
+          },
+          "conditional_mse": {
+            "mean": -0.0005463268753624226,
+            "low": -0.0007339236353727395,
+            "high": -0.00032603943074724975
+          },
+          "directional_variance": {
+            "mean": -0.00010669002764319968,
+            "low": -0.000133487888369,
+            "high": -8.357220411523791e-05
+          },
+          "runtime_ms": {
+            "mean": 40.653999999631196,
+            "low": 34.76365324700964,
+            "high": 45.19605162638982
+          }
+        },
+        "guarded_box_minus_uniform_reference": {
+          "mse": {
+            "mean": -0.0008122812403558232,
+            "low": -0.0015645923331086568,
+            "high": -8.485389717516147e-05
+          },
+          "conditional_mse": {
+            "mean": -0.0006293458192145376,
+            "low": -0.0008110722309331282,
+            "high": -0.0004190548542806844
+          },
+          "directional_variance": {
+            "mean": -0.00011681819581420829,
+            "low": -0.00014602491995914589,
+            "high": -9.188651013796173e-05
+          },
+          "runtime_ms": {
+            "mean": 21.129484997072723,
+            "low": 17.856119866082736,
+            "high": 24.04708299745834
+          }
+        },
+        "static_weighted_minus_practical_regularized_trace": {
+          "mse": {
+            "mean": 0.00014274664574868206,
+            "low": -0.00013917079218528797,
+            "high": 0.00040441815965482346
+          },
+          "conditional_mse": {
+            "mean": 0.00011015940491895041,
+            "low": 4.989079628234692e-05,
+            "high": 0.00017546401552585405
+          },
+          "directional_variance": {
+            "mean": 1.1718432659392744e-05,
+            "low": 4.115199978572896e-06,
+            "high": 2.0064072362056366e-05
+          },
+          "runtime_ms": {
+            "mean": 4.491199996846262,
+            "low": 2.5926623715531605,
+            "high": 6.516499996359926
+          }
+        },
+        "static_weighted_minus_practical_uniform": {
+          "mse": {
+            "mean": -0.0010734228586257598,
+            "low": -0.0014760916372186432,
+            "high": -0.0007082922220791153
+          },
+          "conditional_mse": {
+            "mean": -0.0009242495965836228,
+            "low": -0.0012109675515231172,
+            "high": -0.0007134491137922663
+          },
+          "directional_variance": {
+            "mean": -0.00011250512576092505,
+            "low": -0.00014860255833932867,
+            "high": -8.542030961679117e-05
+          },
+          "runtime_ms": {
+            "mean": 4.266439999628346,
+            "low": 0.6280135002998578,
+            "high": 7.688546253357344
+          }
+        },
+        "practical_regularized_trace_minus_practical_uniform": {
+          "mse": {
+            "mean": -0.0012161695043744418,
+            "low": -0.001755256972462821,
+            "high": -0.0006931929450737837
+          },
+          "conditional_mse": {
+            "mean": -0.0010344090015025733,
+            "low": -0.0012938138526948635,
+            "high": -0.0008268876388620482
+          },
+          "directional_variance": {
+            "mean": -0.00012422355842031776,
+            "low": -0.00015711201331028045,
+            "high": -9.722474885843501e-05
+          },
+          "runtime_ms": {
+            "mean": -0.22475999721791595,
+            "low": -4.855084998616803,
+            "high": 4.405406248260983
+          }
+        }
+      }
+    }
+  }
+}

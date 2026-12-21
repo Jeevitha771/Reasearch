@@ -1,0 +1,51 @@
+{
+  "batch_size": 1,
+  "bootstrap": {
+    "level": 0.95,
+    "replicates": 20000,
+    "seed": 20020,
+    "unit": "whole training seed"
+  },
+  "budgets": [
+    5000
+  ],
+  "clients": 3,
+  "design": "paired end-to-end WDBC training on disjoint train / val_proxy / val_eval splits",
+  "evaluation_draw": 4294967295,
+  "evaluation_size": 60,
+  "exposure_disclosure": "Earlier Phases 15-19 already exposed WDBC rows across development splits. All Phase 20B evaluations use validation splits only (split.test is never transformed or scored) and must be interpreted as exploratory retrospective evidence.",
+  "forward_shots": 32,
+  "label_skew_alpha": 0.1,
+  "learning_rate": 0.1,
+  "locked_test_access": false,
+  "methods": [
+    "guarded_box",
+    "static_weighted",
+    "practical_regularized_trace",
+    "practical_uniform"
+  ],
+  "min_production_per_sign": 2,
+  "mode": "smoke",
+  "partition": "dirichlet",
+  "phase": "20B",
+  "pilot_shots_per_sign": 8,
+  "primary_endpoint": "final_round_validation_average_precision",
+  "proxy_examples": 2,
+  "proxy_forward_shots": 16,
+  "proxy_shots_per_sign": 3,
+  "rounds": 3,
+  "secondary_endpoints": [
+    "macro_f1",
+    "malignant_recall",
+    "loss",
+    "mean_directional_variance",
+    "certificate_violations",
+    "fallback_rate",
+    "total_shots",
+    "training_seconds"
+  ],
+  "seeds": [
+    101
+  ],
+  "selection_rule": "none (predeclared retrospective exploratory comparison; no tuning on outcomes)"
+}

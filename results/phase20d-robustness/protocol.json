@@ -1,0 +1,71 @@
+{
+  "bootstrap": {
+    "level": 0.95,
+    "replicates": 20000,
+    "seed": 20022
+  },
+  "budget": 5000,
+  "conditions": [
+    {
+      "alpha": 0.1,
+      "name": "iid_ideal",
+      "noise": null,
+      "partition": "iid"
+    },
+    {
+      "alpha": 0.5,
+      "name": "mod_noniid_ideal",
+      "noise": null,
+      "partition": "dirichlet"
+    },
+    {
+      "alpha": 0.1,
+      "name": "strong_noniid_ideal",
+      "noise": null,
+      "partition": "dirichlet"
+    },
+    {
+      "alpha": 0.1,
+      "name": "oncology_ideal",
+      "noise": null,
+      "partition": "oncology"
+    },
+    {
+      "alpha": 0.1,
+      "name": "oncology_noise_aligned",
+      "noise": "aligned",
+      "partition": "oncology"
+    },
+    {
+      "alpha": 0.1,
+      "name": "oncology_noise_reversed",
+      "noise": "reversed",
+      "partition": "oncology"
+    }
+  ],
+  "locked_test_access": false,
+  "methods": [
+    "guarded_box",
+    "static_weighted",
+    "practical_regularized_trace",
+    "practical_uniform"
+  ],
+  "mode": "full",
+  "noise_model": {
+    "diag_reference": "exact expectations in the matching ideal or heterogeneous noisy channel",
+    "high_depolarizing": 0.02,
+    "low_depolarizing": 0.005,
+    "proxy_channel": "low_depolarizing (0.005) + readout_flip (0.02)",
+    "readout_flip": 0.02,
+    "val_eval_reference": "ideal readout model (evaluates learned parameters cleanly)"
+  },
+  "phase": "20D",
+  "rounds": 20,
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ]
+}

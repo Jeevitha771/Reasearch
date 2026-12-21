@@ -1,0 +1,79 @@
+{
+  "manifest": {
+    "phase": "20E",
+    "title": "Statistical, multiple-comparison, and certificate audit",
+    "new_sampled_shots": 0,
+    "test_scoring_calls": 0,
+    "verified_ci_recomputations": 88,
+    "max_ci_tolerance": 1e-11
+  },
+  "certificate_summary": {
+    "total_guarded_rounds_audited": 2700,
+    "total_covered_families": 2700,
+    "coverage_rate": 1.0,
+    "total_covered_violations": 0,
+    "total_fallbacks": 2,
+    "fallback_rate": 0.0007407407407407407,
+    "nominal_round_delta": 0.05,
+    "nominal_cell_delta": 0.0010416666666666667,
+    "naive_iid_cp_95_upper_bound_on_violation_rate": 0.0011089151703390643,
+    "non_independence_caveat": "The 2,700 rounds are NOT IID: they share seeds, batches, overlapping WDBC cohorts, and sequential parameter trajectories. Treat 0/2,700 as empirical verification rather than a tight IID binomial bound.",
+    "theoretical_vs_empirical": {
+      "guaranteed_by_proposition": "Conditional on simultaneous box coverage of all 48 Pauli variance coefficients, fresh independent production draws, the frozen estimated proxy direction a_hat, and the exact matched balanced uniform reference schedule (production = budget - 608).",
+      "not_guaranteed": [
+        "Protection of the true rare-class population direction",
+        "Protection relative to practical_uniform (512 extra production shots)",
+        "Simultaneous whole-run coverage over T=30 rounds (naive union bound T*0.05 = 1.5 > 1)",
+        "Superior gradient MSE vs. static_weighted or regularized trace",
+        "Improved downstream classification AP, Macro-F1, or malignant recall"
+      ]
+    }
+  },
+  "claims": [
+    {
+      "claim": "Guarded beats matched uniform in fixed-state gradient MSE across 1k-20k shots",
+      "status": "SUPPORTED",
+      "evidence": "Phase 19 & 20A4: 5/5 pointwise CIs < 0; Holm-adjusted t-p check in multiplicity-audit.csv"
+    },
+    {
+      "claim": "Guarded beats practical uniform in fixed-state gradient MSE at 5k-20k shots",
+      "status": "SUPPORTED",
+      "evidence": "Phase 19 & 20A4: wins at 5k, 10k, 20k; loses at 1k; 2k spans zero"
+    },
+    {
+      "claim": "Guarded beats strongest simple baselines (static_weighted, regularized trace) in MSE",
+      "status": "UNSUPPORTED",
+      "evidence": "Phase 20A2-20A4: loses in cond. MSE at all 5/5 budgets (0-1/10 seed wins)"
+    },
+    {
+      "claim": "Naive trace degradation at high budgets is caused by pilot-zero collapse at s=2",
+      "status": "SUPPORTED",
+      "evidence": "Phase 20A1 (0.02229 budget-invariant floor) & 20A3 (Laplace cuts 20k MSE by 70-71%)"
+    },
+    {
+      "claim": "Guarded preserves conditional directional variance vs. matched uniform",
+      "status": "SUPPORTED",
+      "evidence": "2,700/2,700 covered, 0/2,700 violations, 2/2,700 numerical fallbacks (19, 20B, 20D)"
+    },
+    {
+      "claim": "Guarded improves end-to-end classification AP, Macro-F1, or malignant recall",
+      "status": "UNSUPPORTED",
+      "evidence": "Phase 20B (5k, 10k): all paired AP/F1/recall/loss CIs span zero; locked 2k AP -0.10 pp [-0.34, +0.12]"
+    },
+    {
+      "claim": "Guarded outperforms DAQFL exactly as published",
+      "status": "UNSUPPORTED",
+      "evidence": "Phase 20C: DAQFL full text paywalled; lr_eff-matched proxy tied with Guarded (AP diff +0.0022 [-0.0048, +0.0092])"
+    },
+    {
+      "claim": "Certificate holds empirically under non-IID skew and heterogeneous depolarizing/readout noise",
+      "status": "SUPPORTED",
+      "evidence": "Phase 20D: 600/600 covered, 0/600 violations, 0/600 fallbacks across 6 conditions"
+    },
+    {
+      "claim": "Evidence generalizes beyond WDBC or to quantum hardware",
+      "status": "NEEDS_FURTHER_EVIDENCE",
+      "evidence": "All results are retrospective CPU simulations on WDBC (Phase 14 CTG used synthetic fallback)"
+    }
+  ]
+}

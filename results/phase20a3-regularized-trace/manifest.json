@@ -1,0 +1,36 @@
+{
+  "anchors": 30,
+  "budgets": [
+    1000,
+    2000,
+    5000,
+    10000,
+    20000
+  ],
+  "estimator": "q_hat = (k + 1) / (n + 2), var_smooth = 4 * q_hat * (1 - q_hat)",
+  "new_discarded_shots": 192000,
+  "new_measured_rounds": 3000,
+  "new_methods": [
+    "regularized_trace_reference",
+    "practical_regularized_trace"
+  ],
+  "new_sampled_shots": 22800000,
+  "new_stage_shots": {
+    "pilot": 1152000,
+    "production": 21168000,
+    "train_forward": 288000,
+    "validation_forward": 48000,
+    "validation_shift": 144000
+  },
+  "phase": "20A3",
+  "repeats": 10,
+  "reused_phase19_rounds": 7500,
+  "reused_phase20a2_rounds": 1500,
+  "runtime_caveat": "Regularized trace runtimes were collected in a separate execution session from Phase 19 and Phase 20A2.",
+  "source_phase19_manifest_sha256": "4a7350a6227cb3613ffde68a8e5398b16670c2b40edc4f20028c793a09846402",
+  "source_phase19_verified_sha256": "c9b66a1fa865140a76a423ed627e416be237f586b2cfa336a2be5a97b0a38335",
+  "source_phase20a2_manifest_sha256": "4627d846273b3172de77e4fa90264653e49e8d9609d70485bd45fdbf21eb5415",
+  "summed_round_runtime_seconds": 80.89014970017888,
+  "test_scoring_calls": 0,
+  "wall_seconds": 86.46545340000011
+}

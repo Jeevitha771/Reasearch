@@ -1,0 +1,10 @@
+claim,status,evidence
+Guarded beats matched uniform in fixed-state gradient MSE across 1k-20k shots,SUPPORTED,Phase 19 & 20A4: 5/5 pointwise CIs < 0; Holm-adjusted t-p check in multiplicity-audit.csv
+Guarded beats practical uniform in fixed-state gradient MSE at 5k-20k shots,SUPPORTED,"Phase 19 & 20A4: wins at 5k, 10k, 20k; loses at 1k; 2k spans zero"
+"Guarded beats strongest simple baselines (static_weighted, regularized trace) in MSE",UNSUPPORTED,Phase 20A2-20A4: loses in cond. MSE at all 5/5 budgets (0-1/10 seed wins)
+Naive trace degradation at high budgets is caused by pilot-zero collapse at s=2,SUPPORTED,Phase 20A1 (0.02229 budget-invariant floor) & 20A3 (Laplace cuts 20k MSE by 70-71%)
+Guarded preserves conditional directional variance vs. matched uniform,SUPPORTED,"2,700/2,700 covered, 0/2,700 violations, 2/2,700 numerical fallbacks (19, 20B, 20D)"
+"Guarded improves end-to-end classification AP, Macro-F1, or malignant recall",UNSUPPORTED,"Phase 20B (5k, 10k): all paired AP/F1/recall/loss CIs span zero; locked 2k AP -0.10 pp [-0.34, +0.12]"
+Guarded outperforms DAQFL exactly as published,UNSUPPORTED,"Phase 20C: DAQFL full text paywalled; lr_eff-matched proxy tied with Guarded (AP diff +0.0022 [-0.0048, +0.0092])"
+Certificate holds empirically under non-IID skew and heterogeneous depolarizing/readout noise,SUPPORTED,"Phase 20D: 600/600 covered, 0/600 violations, 0/600 fallbacks across 6 conditions"
+Evidence generalizes beyond WDBC or to quantum hardware,NEEDS_FURTHER_EVIDENCE,All results are retrospective CPU simulations on WDBC (Phase 14 CTG used synthetic fallback)

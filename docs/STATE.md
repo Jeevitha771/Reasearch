@@ -1,6 +1,8 @@
 # FOQFL handoff
 
-Project C:\CITY\Research\FOQFL on Windows x64. Completed phases 00–19. Phase 19 is DONE. The new fixed-state WDBC budget sweep is under results/phase19-sweep/ and the revised manuscript is results/phase19-manuscript/preview.pdf. Phase 17 is the final phase in the read-only kit. Phase 14 used the synthetic CTG fallback.
+Project C:\CITY\Research\FOQFL on Windows x64. Completed phases 00–19, **20A1–20A4**, **20B–20E**, **21A**, and **21B1 (Certification Cost Audit)**. Phase 21B1 is DONE; see docs/phases/21B1.md and results/phase21b1-cert-cost-audit/. Latest manuscript preview remains results/phase19-manuscript/preview.pdf (unmodified). Phase 17 is the final phase in the read-only kit. Phase 14 used the synthetic CTG fallback.
+
+Phase 21B1 quantified the cost of certification offline (`0` new shots, `0` test calls): at `m=8` pilot shots (`delta_cell=0.05/48`), **100% of cells (`300/300` blocks)** hit `var_hi=1.0` (mean variance CI width `0.925`). Decomposing conditional MSE gaps shows a clean crossover: **measurement overhead dominates at 1k–2k** (`98.7%–92.6%` vs. `static_weighted`; `78.5%–46.8%` vs. `practical_reg_trace`), while **allocation/guard conservatism dominates at 10k–20k** (`70.1%–84.3%` vs. `static_weighted`; `93.8%–97.1%` vs. `practical_reg_trace`, with plug-in vs. Laplace residual confounding noted). Verified primary arXiv metadata for `arXiv:2508.15998` and `arXiv:2606.09734`. Awaiting explicit instruction for next phase.
 
 Use PowerShell and C:\CITY\Research\FOQFL\.venv\Scripts\python.exe (CPython 3.12.16). Preserve uv.lock, prior results and the read-only kit. Keep the frozen WDBC holdout locked against retuning.
 

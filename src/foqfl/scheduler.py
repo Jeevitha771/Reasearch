@@ -403,3 +403,90 @@ def allocate_summary(summary: PilotSummary, total: int, **options) -> Allocation
     return allocate(summary.trace_point, total, lower=summary.L, upper=summary.U,
                     direction_defined=summary.direction_defined, **options)
 
+
+def _proportional_quotas(weights: np.ndarray, total: int, lower: np.ndarray,
+                         upper: np.ndarray, round_index: int) -> np.ndarray:
+    """Bounded proportional client quotas with deterministic largest-remainder rounding."""
+    clients = len(weights)
+    target = np.zeros(clients, dtype=np.float64)
+    active = np.ones(clients, dtype=bool)
+    remaining = float(total)
+    # Iteratively clamp clients hitting lower or upper bounds and renormalize active weights.
+    while True:
+        w = weights[active]
+        raw = remaining * (w / w.sum())
+        low_hit = raw < lower[active]
+        high_hit = raw > upper[active]
+        if not low_hit.any() and not high_hit.any():
+            target[active] = raw
+            break
+        active_idx = np.flatnonzero(active)
+        if low_hit.any():
+            clamped = active_idx[low_hit]
+            target[clamped] = lower[clamped]
+            remaining -= float(lower[clamped].sum())
+            active[clamped] = False
+        if high_hit.any():
+            clamped = active_idx[high_hit]
+            target[clamped] = upper[clamped]
+            remaining -= float(upper[clamped].sum())
+            active[clamped] = False
+        if not active.any():
+            break
+
+    quotas = np.clip(np.floor(target), lower, upper).astype(np.int64)
+    left = total - sum(map(int, quotas))
+    if left > 0:
+        frac = target - np.floor(target)
+        # Rotate tie-breaking deterministically across rounds in client order.
+        order = np.roll(np.arange(clients), -(round_index % clients))
+        eligible = [int(i) for i in order if quotas[i] < upper[i]]
+        eligible.sort(key=lambda i: -frac[i])
+        for i in eligible[:left]:
+            quotas[i] += 1
+    elif left < 0:
+        frac = target - np.floor(target)
+        order = np.roll(np.arange(clients), -(round_index % clients))
+        eligible = [int(i) for i in order if quotas[i] > lower[i]]
+        eligible.sort(key=lambda i: frac[i])
+        for i in eligible[:-left]:
+            quotas[i] -= 1
+    return quotas
+
+
+def static_weighted_counts(weights: ArrayLike, total: int, cells: int, *,
+                           minimum: int = 2, maximum: ArrayLike | None = None,
+                           round_index: int = 0) -> np.ndarray:
+    """Allocate production shots proportionally to client weights p_i, uniform within each client.
+
+    Uses only known positive client sample weights summing to 1. Never uses pilot
+    outcomes, forward residuals, or protected-direction estimates.
+    """
+    if type(round_index) is not int or round_index < 0:
+        raise ValueError("round_index must be a nonnegative integer")
+    raw_w = np.asarray(weights)
+    if raw_w.dtype.kind not in "iuf":
+        raise ValueError("weights must be a real vector")
+    w = np.array(weights, dtype=np.float64, copy=True)
+    if (w.ndim != 1 or not len(w) or not np.isfinite(w).all()
+            or np.any(w <= 0) or not np.isclose(w.sum(), 1.0, rtol=0.0, atol=1e-12)):
+        raise ValueError("weights must be positive, finite, and sum to one")
+    total, minimum, caps = _bounds(total, cells, minimum, maximum)
+    clients = len(w)
+    if cells % clients != 0:
+        raise ValueError("cells must divide evenly across clients")
+    cells_per_client = cells // clients
+    cap_matrix = caps.reshape(clients, cells_per_client)
+    lower_q = np.full(clients, cells_per_client * minimum, dtype=np.int64)
+    upper_q = np.array([sum(map(int, row)) for row in cap_matrix], dtype=np.int64)
+    quotas = _proportional_quotas(w, total, lower_q, upper_q, round_index)
+    groups = [
+        uniform_reference(int(quota), cells_per_client, minimum=minimum,
+                          maximum=cap_matrix[i], round_index=round_index)
+        for i, quota in enumerate(quotas)
+    ]
+    counts = np.concatenate(groups).astype(np.int64)
+    if sum(map(int, counts)) != total or np.any(counts < minimum) or np.any(counts > caps):
+        raise RuntimeError("static weighted allocation violated budget or bound constraints")
+    return counts
+

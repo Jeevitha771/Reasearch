@@ -1,0 +1,32 @@
+{
+  "budgets": [
+    5000
+  ],
+  "discarded_shots": 0,
+  "methods": [
+    "guarded_box",
+    "static_weighted",
+    "practical_regularized_trace",
+    "practical_uniform"
+  ],
+  "mode": "smoke",
+  "offline_diag_exact_settings": 576,
+  "offline_eval_exact_settings": 780,
+  "phase": "20B",
+  "protocol_sha256": "9aa3afba114b1514aac217e1287432be3342821bf715955ffc090397d2a68314",
+  "rounds": 3,
+  "seeds": [
+    101
+  ],
+  "stage_shots": {
+    "pilot": 2304,
+    "production": 56160,
+    "train_forward": 1152,
+    "validation_forward": 96,
+    "validation_shift": 288
+  },
+  "test_scoring_calls": 0,
+  "total_measured_rounds": 12,
+  "total_training_shots": 60000,
+  "wall_seconds": 0.48282749998907093
+}

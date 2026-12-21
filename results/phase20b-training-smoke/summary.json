@@ -1,0 +1,398 @@
+{
+  "manifest": {
+    "phase": "20B",
+    "mode": "smoke",
+    "protocol_sha256": "9aa3afba114b1514aac217e1287432be3342821bf715955ffc090397d2a68314",
+    "budgets": [
+      5000
+    ],
+    "methods": [
+      "guarded_box",
+      "static_weighted",
+      "practical_regularized_trace",
+      "practical_uniform"
+    ],
+    "seeds": [
+      101
+    ],
+    "rounds": 3,
+    "total_measured_rounds": 12,
+    "total_training_shots": 60000,
+    "stage_shots": {
+      "train_forward": 1152,
+      "validation_forward": 96,
+      "validation_shift": 288,
+      "pilot": 2304,
+      "production": 56160
+    },
+    "discarded_shots": 0,
+    "offline_eval_exact_settings": 780,
+    "offline_diag_exact_settings": 576,
+    "test_scoring_calls": 0,
+    "wall_seconds": 0.48282749998907093
+  },
+  "by_budget": {
+    "5000": {
+      "methods": {
+        "guarded_box": {
+          "metrics": {
+            "final_ap": {
+              "mean": 0.8211444606312828,
+              "low": 0.8211444606312828,
+              "high": 0.8211444606312828
+            },
+            "final_macro_f1": {
+              "mean": 0.7413049726933026,
+              "low": 0.7413049726933026,
+              "high": 0.7413049726933026
+            },
+            "final_recall": {
+              "mean": 0.7391304347826086,
+              "low": 0.7391304347826086,
+              "high": 0.7391304347826086
+            },
+            "final_loss": {
+              "mean": 0.2896227940959601,
+              "low": 0.2896227940959601,
+              "high": 0.2896227940959601
+            },
+            "mean_dir_var": {
+              "mean": 0.0009603105613669028,
+              "low": 0.0009603105613669028,
+              "high": 0.0009603105613669028
+            },
+            "training_seconds": {
+              "mean": 0.1566402000025846,
+              "low": 0.1566402000025846,
+              "high": 0.1566402000025846
+            }
+          },
+          "total_shots": 15000,
+          "discarded_shots": 0,
+          "fallbacks": 0,
+          "fallback_rate": 0.0,
+          "covered_events": 3,
+          "covered_eligible": 3,
+          "cert_violations": 0
+        },
+        "static_weighted": {
+          "metrics": {
+            "final_ap": {
+              "mean": 0.8228607077708707,
+              "low": 0.8228607077708707,
+              "high": 0.8228607077708707
+            },
+            "final_macro_f1": {
+              "mean": 0.7413049726933026,
+              "low": 0.7413049726933026,
+              "high": 0.7413049726933026
+            },
+            "final_recall": {
+              "mean": 0.7391304347826086,
+              "low": 0.7391304347826086,
+              "high": 0.7391304347826086
+            },
+            "final_loss": {
+              "mean": 0.28966830342521455,
+              "low": 0.28966830342521455,
+              "high": 0.28966830342521455
+            },
+            "mean_dir_var": {
+              "mean": 0.0009062622562320461,
+              "low": 0.0009062622562320461,
+              "high": 0.0009062622562320461
+            },
+            "training_seconds": {
+              "mean": 0.0393465999950422,
+              "low": 0.0393465999950422,
+              "high": 0.0393465999950422
+            }
+          },
+          "total_shots": 15000,
+          "discarded_shots": 0,
+          "fallbacks": 0,
+          "fallback_rate": 0.0,
+          "covered_events": 0,
+          "covered_eligible": 0,
+          "cert_violations": 0
+        },
+        "practical_regularized_trace": {
+          "metrics": {
+            "final_ap": {
+              "mean": 0.8228607077708707,
+              "low": 0.8228607077708707,
+              "high": 0.8228607077708707
+            },
+            "final_macro_f1": {
+              "mean": 0.7413049726933026,
+              "low": 0.7413049726933026,
+              "high": 0.7413049726933026
+            },
+            "final_recall": {
+              "mean": 0.7391304347826086,
+              "low": 0.7391304347826086,
+              "high": 0.7391304347826086
+            },
+            "final_loss": {
+              "mean": 0.28920737748537195,
+              "low": 0.28920737748537195,
+              "high": 0.28920737748537195
+            },
+            "mean_dir_var": {
+              "mean": 0.0009318402197875836,
+              "low": 0.0009318402197875836,
+              "high": 0.0009318402197875836
+            },
+            "training_seconds": {
+              "mean": 0.044494700006907806,
+              "low": 0.044494700006907806,
+              "high": 0.044494700006907806
+            }
+          },
+          "total_shots": 15000,
+          "discarded_shots": 0,
+          "fallbacks": 0,
+          "fallback_rate": 0.0,
+          "covered_events": 0,
+          "covered_eligible": 0,
+          "cert_violations": 0
+        },
+        "practical_uniform": {
+          "metrics": {
+            "final_ap": {
+              "mean": 0.8211444606312828,
+              "low": 0.8211444606312828,
+              "high": 0.8211444606312828
+            },
+            "final_macro_f1": {
+              "mean": 0.76,
+              "low": 0.76,
+              "high": 0.76
+            },
+            "final_recall": {
+              "mean": 0.782608695652174,
+              "low": 0.782608695652174,
+              "high": 0.782608695652174
+            },
+            "final_loss": {
+              "mean": 0.290489413358118,
+              "low": 0.290489413358118,
+              "high": 0.290489413358118
+            },
+            "mean_dir_var": {
+              "mean": 0.0010554828650270675,
+              "low": 0.0010554828650270675,
+              "high": 0.0010554828650270675
+            },
+            "training_seconds": {
+              "mean": 0.030348500004038215,
+              "low": 0.030348500004038215,
+              "high": 0.030348500004038215
+            }
+          },
+          "total_shots": 15000,
+          "discarded_shots": 0,
+          "fallbacks": 0,
+          "fallback_rate": 0.0,
+          "covered_events": 0,
+          "covered_eligible": 0,
+          "cert_violations": 0
+        }
+      },
+      "paired": {
+        "guarded_box_minus_static_weighted": {
+          "final_ap": {
+            "mean": -0.0017162471395879564,
+            "low": -0.0017162471395879564,
+            "high": -0.0017162471395879564
+          },
+          "final_macro_f1": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "final_recall": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "final_loss": {
+            "mean": -4.5509329254456166e-05,
+            "low": -4.5509329254456166e-05,
+            "high": -4.5509329254456166e-05
+          },
+          "mean_dir_var": {
+            "mean": 5.4048305134856626e-05,
+            "low": 5.4048305134856626e-05,
+            "high": 5.4048305134856626e-05
+          },
+          "training_seconds": {
+            "mean": 0.11729360000754241,
+            "low": 0.11729360000754241,
+            "high": 0.11729360000754241
+          }
+        },
+        "guarded_box_minus_practical_regularized_trace": {
+          "final_ap": {
+            "mean": -0.0017162471395879564,
+            "low": -0.0017162471395879564,
+            "high": -0.0017162471395879564
+          },
+          "final_macro_f1": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "final_recall": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "final_loss": {
+            "mean": 0.0004154166105881374,
+            "low": 0.0004154166105881374,
+            "high": 0.0004154166105881374
+          },
+          "mean_dir_var": {
+            "mean": 2.847034157931914e-05,
+            "low": 2.847034157931914e-05,
+            "high": 2.847034157931914e-05
+          },
+          "training_seconds": {
+            "mean": 0.1121454999956768,
+            "low": 0.1121454999956768,
+            "high": 0.1121454999956768
+          }
+        },
+        "guarded_box_minus_practical_uniform": {
+          "final_ap": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "final_macro_f1": {
+            "mean": -0.018695027306697365,
+            "low": -0.018695027306697365,
+            "high": -0.018695027306697365
+          },
+          "final_recall": {
+            "mean": -0.0434782608695653,
+            "low": -0.0434782608695653,
+            "high": -0.0434782608695653
+          },
+          "final_loss": {
+            "mean": -0.0008666192621579194,
+            "low": -0.0008666192621579194,
+            "high": -0.0008666192621579194
+          },
+          "mean_dir_var": {
+            "mean": -9.517230366016475e-05,
+            "low": -9.517230366016475e-05,
+            "high": -9.517230366016475e-05
+          },
+          "training_seconds": {
+            "mean": 0.1262916999985464,
+            "low": 0.1262916999985464,
+            "high": 0.1262916999985464
+          }
+        },
+        "static_weighted_minus_practical_uniform": {
+          "final_ap": {
+            "mean": 0.0017162471395879564,
+            "low": 0.0017162471395879564,
+            "high": 0.0017162471395879564
+          },
+          "final_macro_f1": {
+            "mean": -0.018695027306697365,
+            "low": -0.018695027306697365,
+            "high": -0.018695027306697365
+          },
+          "final_recall": {
+            "mean": -0.0434782608695653,
+            "low": -0.0434782608695653,
+            "high": -0.0434782608695653
+          },
+          "final_loss": {
+            "mean": -0.0008211099329034632,
+            "low": -0.0008211099329034632,
+            "high": -0.0008211099329034632
+          },
+          "mean_dir_var": {
+            "mean": -0.00014922060879502138,
+            "low": -0.00014922060879502138,
+            "high": -0.00014922060879502138
+          },
+          "training_seconds": {
+            "mean": 0.008998099991003983,
+            "low": 0.008998099991003983,
+            "high": 0.008998099991003983
+          }
+        },
+        "practical_regularized_trace_minus_practical_uniform": {
+          "final_ap": {
+            "mean": 0.0017162471395879564,
+            "low": 0.0017162471395879564,
+            "high": 0.0017162471395879564
+          },
+          "final_macro_f1": {
+            "mean": -0.018695027306697365,
+            "low": -0.018695027306697365,
+            "high": -0.018695027306697365
+          },
+          "final_recall": {
+            "mean": -0.0434782608695653,
+            "low": -0.0434782608695653,
+            "high": -0.0434782608695653
+          },
+          "final_loss": {
+            "mean": -0.0012820358727460568,
+            "low": -0.0012820358727460568,
+            "high": -0.0012820358727460568
+          },
+          "mean_dir_var": {
+            "mean": -0.0001236426452394839,
+            "low": -0.0001236426452394839,
+            "high": -0.0001236426452394839
+          },
+          "training_seconds": {
+            "mean": 0.014146200002869591,
+            "low": 0.014146200002869591,
+            "high": 0.014146200002869591
+          }
+        },
+        "static_weighted_minus_practical_regularized_trace": {
+          "final_ap": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "final_macro_f1": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "final_recall": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "final_loss": {
+            "mean": 0.00046092593984259356,
+            "low": 0.00046092593984259356,
+            "high": 0.00046092593984259356
+          },
+          "mean_dir_var": {
+            "mean": -2.5577963555537485e-05,
+            "low": -2.5577963555537485e-05,
+            "high": -2.5577963555537485e-05
+          },
+          "training_seconds": {
+            "mean": -0.005148100011865608,
+            "low": -0.005148100011865608,
+            "high": -0.005148100011865608
+          }
+        }
+      }
+    }
+  }
+}

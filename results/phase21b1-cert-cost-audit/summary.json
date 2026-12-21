@@ -1,0 +1,47 @@
+{
+  "phase": "21B1",
+  "title": "Certification cost, constraint binding, and CI-width audit",
+  "new_sampled_shots": 0,
+  "test_scoring_calls": 0,
+  "ci_width_summary": {
+    "pilot_shots_per_cell": 8,
+    "family_size": 48,
+    "round_delta": 0.05,
+    "cell_delta": 0.0010416666666666667,
+    "paired_blocks_audited": 300,
+    "prob_width_mean": 0.8303099627308445,
+    "prob_width_median": 0.8743340297809322,
+    "prob_width_min": 0.6113243384673561,
+    "prob_width_max": 0.8907875358947364,
+    "var_width_mean": 0.9245818965871616,
+    "var_width_median": 0.915431228611363,
+    "var_width_min": 0.7935024341054162,
+    "var_width_max": 1.0,
+    "frac_cells_var_hi_eq_1": 1.0,
+    "rounds_all_48_cells_var_hi_eq_1": 300
+  },
+  "unavailable_information": [
+    "Per-round guard worst_change, tolerance, and pilot CI widths were not persisted to disk in Phases 20B and 20D (only aggregate coverage/violation/fallback counts were stored).",
+    "No exact-gradient (infinite-shot) end-to-end training curve exists in the repository; do NOT infer an expressivity ceiling from similar AP across finite-shot methods.",
+    "Guarded vs. regularized_trace_reference at matched production budget differs in BOTH the directional box guard AND plug-in vs. Laplace variance objective.",
+    "Phase 20A2/20A3 runtimes were recorded in separate non-interleaved sessions from Phase 19 (use Phase 20B for interleaved runtime ratios)."
+  ],
+  "new_literature_verified_metadata": [
+    {
+      "id": "arXiv:2508.15998",
+      "title": "Quantum Federated Learning: A Comprehensive Survey",
+      "authors": "Dinh C. Nguyen, Md Raihan Uddin, Shaba Shaon, Ratun Rahman, Octavia Dobre, Dusit Niyato",
+      "submitted": "2025-08-21",
+      "url": "https://arxiv.org/abs/2508.15998",
+      "access": "primary arXiv abstract metadata verified; full PDF not downloaded locally"
+    },
+    {
+      "id": "arXiv:2606.09734",
+      "title": "Adaptive directional gradients for parameterised quantum circuits",
+      "authors": "Brian Coyle, Snehal Raj, Virag Umathe, El Amine Cherrat, Elham Kashefi",
+      "submitted": "2026-06-08",
+      "url": "https://arxiv.org/abs/2606.09734",
+      "access": "primary arXiv abstract metadata verified; full PDF not downloaded locally"
+    }
+  ]
+}

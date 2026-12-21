@@ -21,6 +21,12 @@ class AdaptiveMethod(StrEnum):
     WITHIN_CLIENT = "within_client_trace"
 
 
+class BaselineMethod(StrEnum):
+    STATIC_WEIGHTED = "static_weighted"
+    REGULARIZED_TRACE_REFERENCE = "regularized_trace_reference"
+    PRACTICAL_REGULARIZED_TRACE = "practical_regularized_trace"
+
+
 @dataclass(frozen=True)
 class Budget:
     cells: int
@@ -85,9 +91,13 @@ class RunConfig:
         # The matched methods have the largest overhead. Validate the whole suite.
         self.budget(Method.GUARDED)
 
-    def budget(self, method: Method | AdaptiveMethod) -> Budget:
-        if method == AdaptiveMethod.COORDINATE_EMA:
+    def budget(self, method: Method | AdaptiveMethod | BaselineMethod) -> Budget:
+        if method in (AdaptiveMethod.COORDINATE_EMA, BaselineMethod.STATIC_WEIGHTED):
             method = Method.PRACTICAL_UNIFORM
+        elif method == BaselineMethod.REGULARIZED_TRACE_REFERENCE:
+            method = Method.TRACE_REFERENCE
+        elif method == BaselineMethod.PRACTICAL_REGULARIZED_TRACE:
+            method = Method.PRACTICAL_TRACE
         elif method == AdaptiveMethod.WITHIN_CLIENT:
             method = Method.PRACTICAL_TRACE
         else:
